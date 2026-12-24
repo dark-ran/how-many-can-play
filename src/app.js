@@ -33,7 +33,7 @@ markOwned();
 document.addEventListener('click', (e) => {
   if (e.target.id !== 'choose') return;
   const all = [...document.querySelectorAll('#result li.y')], mine = all.filter((li) => li.classList.contains('owned')), from = mine.length ? mine : $('only-own')?.checked ? [] : all;
-  if (!from.length) return;
+  if (!from.length) { live('집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.'); return; }
   const pool = from.filter((li) => !li.classList.contains('chosen'));
   const li = pool[Math.floor(Math.random() * pool.length)] || from[0];
   for (const x of all) x.classList.toggle('chosen', x === li);
@@ -59,7 +59,7 @@ if (pad) {
     document.querySelector('h1').textContent = `${n}명이 한 판에 할 수 있는 보드게임`;
     document.title = `${title(n)} — 몇 명 돼요`;
     history.replaceState(null, '', `${base}n/${n}/`);
-    for (const a of document.querySelectorAll('.ns a')) a.toggleAttribute('aria-current', a.textContent === `${n}명`);
+    for (const a of document.querySelectorAll('.ns a')) a.textContent === `${n}명` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
     markOwned();
     $('step-note').textContent = '−\u00a0+\u00a0단추로도 바꿀 수 있습니다';
     if (!byTouch) live('');
@@ -68,8 +68,10 @@ if (pad) {
   const want = location.pathname.match(/\/n\/(\d+)\/?$/);
   if (want) show(+want[1]);
 
-  $('less').addEventListener('click', () => show(n - 1));
-  $('more').addEventListener('click', () => show(n + 1));
+  // − +를 누르면 뽑기를 그만둔다
+  const unpick = () => { if (!picking) return; picking = false; clearTimeout(timer); pad.classList.remove('picking'); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; };
+  $('less').addEventListener('click', () => { unpick(); show(n - 1); });
+  $('more').addEventListener('click', () => { unpick(); show(n + 1); });
 
   // ---------- 손가락 세기 ----------
   const fingers = new Map(); // pointerId → 고리

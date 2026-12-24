@@ -99,7 +99,7 @@ h1 { margin: 0; font-size: clamp(1.5rem, 5.6vw, 2.25rem); line-height: 1.3; font
 .pad.picking { background: var(--ink); outline-color: var(--sub); }
 .pad .tops { max-width: 100%; font-size: 0.9375rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pad.picking .big, .pad.picking .tops { visibility: hidden; }
-.home .pad:not(.counted) .big { opacity: 0.6; } /* 아직 세지 않은 첫 화면의 4명은 보기로 든 값 */
+.home .pad:not(.counted) .big { opacity: 0.6; } /* 아직 세지 않은 첫 화면의 4명은 예시로 든 값 */
 .ring {
   position: absolute; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem; border: 5px solid var(--paper); border-radius: 50%;
   pointer-events: none; animation: land 0.4s var(--ease);

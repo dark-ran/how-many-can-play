@@ -117,7 +117,13 @@ async (page) => {
   await touch('touchStart', four);
   check(await page.textContent('#n') === '4', '뽑기에 실패한 뒤 손가락 세기가 안 됨: ' + await page.textContent('#n'));
   await touch('touchEnd', []);
-  await page.click('#less');
+  // − +를 누르면 뽑기를 그만두고 다시 센다
+  await page.click('#pick');
+  await page.click('#more');
+  await touch('touchStart', four.slice(0, 2));
+  check(await page.textContent('#n') === '2', '뽑기 중 +를 누른 뒤 손가락 세기가 안 됨: ' + await page.textContent('#n'));
+  await touch('touchEnd', []);
+  await page.click('#more');
 
   // 7. 결과 보내기(공유 창이 없는 브라우저는 복사)
   await page.evaluate(() => { delete Navigator.prototype.share; });

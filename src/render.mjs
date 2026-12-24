@@ -54,12 +54,12 @@ export function result(games, n, base, total) {
   const row = ({ g, differ, others }) => `<li class="y" data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.box, n)}
 <span class="facts">${facts(g.box)}</span>${by(g)}
-${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했습니다. 상자는 ${label(g.box)}입니다.</span>` : ''}${others.length ? `<span class="warn">이름이 비슷한 ${others.map((s) => `${esc(s.name)}(${label(s.box)})`).join(', ')}${josa(others.at(-1).name, '은', '는').slice(others.at(-1).name.length)} ${n}명이 안 됩니다. 상자에 적힌 이름을 확인하세요.</span>` : ''}
+${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했지만 상자는 ${label(g.box)}이라 ${n}명이 됩니다.</span>` : ''}${others.length ? `<span class="warn">이름이 비슷한 ${others.map((s) => `${esc(s.name)}(${label(s.box)})`).join(', ')}${josa(others.at(-1).name, '은', '는').slice(others.at(-1).name.length)} ${n}명이 안 됩니다. 상자에 적힌 이름을 확인하세요.</span>` : ''}
 ${own(g)}</li>`;
   const nearRow = ({ g, differ, instead }) => `<li data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.box, n, 'out')}
 <span class="facts">상자 ${label(g.box)} · ${n}명은 안 됩니다</span>
-${instead.length ? `<span class="warn">이름이 비슷한 ${instead.map((s) => `<a href="${base}game/${encodeURIComponent(s.slug)}/">${esc(s.name)}</a>(${label(s.box)})`).join(', ')}${josa(instead.at(-1).name, '은', '는').slice(instead.at(-1).name.length)} ${n}명이 됩니다.</span>` : ''}${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했지만 상자와 다릅니다.</span>` : ''}
+${instead.length ? `<span class="warn">이름이 비슷한 ${instead.map((s) => `<a href="${base}game/${encodeURIComponent(s.slug)}/">${esc(s.name)}</a>(${label(s.box)})`).join(', ')}${josa(instead.at(-1).name, '은', '는').slice(instead.at(-1).name.length)} ${n}명이 됩니다.</span>` : ''}${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했지만 상자는 ${label(g.box)}입니다.</span>` : ''}
 </li>`;
   const aiRow = (g) => `<li data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.said[0], n, 'said')}
@@ -74,8 +74,8 @@ ${own(g)}</li>`;
 ${yes.length > 1 ? '<button type="button" id="choose">하나 골라 주기</button>' : ''}
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}
-${near.length ? `<section class="grp"><h3>인원을 헷갈리기 쉬운 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
-${ai.length ? `<section class="grp"><h3>AI가 ${n}명도 된다고 했지만 상자를 확인하지 못한 게임</h3>
+${near.length ? `<section class="grp"><h3>${n}명은 안 되지만 헷갈리기 쉬운 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
+${ai.length ? `<section class="grp"><h3>상자는 확인하지 못했고 AI 답변에는 ${n}명도 된다고 나온 게임</h3>
 <p class="how">코리아보드게임즈 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원과 점선 동그라미는 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
 ${list(ai.map(aiRow))}</section>` : ''}`;
 }
@@ -85,5 +85,5 @@ export const tops = (games, n) => { const y = split(games, n).yes; return y.leng
 export const title = (n) => `${n}명이 할 수 있는 보드게임`;
 export const shareText = (games, n) => {
   const names = split(games, n).yes.slice(0, 6).map(({ g }) => g.name);
-  return names.length ? `${n}명이 한 판에 할 수 있는 보드게임: ${names.join(', ')}` : `${n}명이 한 판에 할 수 있는 보드게임을 찾는 중`;
+  return names.length ? `${n}명이 한 판에 할 수 있는 보드게임: ${names.join(', ')}` : `${n}명이 한 판에 할 수 있는 보드게임은 찾지 못했습니다`;
 };
