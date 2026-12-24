@@ -340,7 +340,9 @@ out('404.html', page({
 
 cpSync(new URL('src/style.css', root), new URL('style.css', dist));
 mkdirSync(new URL('js/', dist), { recursive: true });
-for (const f of ['app.js', 'render.mjs']) cpSync(new URL(`src/${f}`, root), new URL(`js/${f}`, dist));
+cpSync(new URL('src/render.mjs', root), new URL('js/render.mjs', dist));
+// 화면과 서로 다른 판의 스크립트·자료가 섞이지 않게, 불러오는 주소에 판 번호를 붙인다
+out('js/app.js', read('src/app.js').replace("'./render.mjs'", `'./render.mjs?v=${VERSION}'`).replace("'./data.mjs'", `'./data.mjs?v=${VERSION}'`));
 out('js/data.mjs', `export default ${JSON.stringify(lite)};\n`);
 cpSync(new URL('src/fonts/', root), new URL('fonts/', dist), { recursive: true });
 cpSync(new URL('licenses/', root), new URL('licenses/', dist), { recursive: true }); // 글꼴을 함께 내보내므로 라이선스 전문도 함께 둔다
@@ -353,7 +355,7 @@ out('manifest.webmanifest', JSON.stringify({
 out('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${abs('sitemap.xml')}\n`);
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `<url><loc>${abs(p.path)}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // 한 번 열면 전파 없이도 세고 거를 수 있게, 화면을 움직이는 파일을 모두 미리 저장한다
-const shell = ['', 'games/', 'found/', `style.css?v=${VERSION}`, `js/app.js?v=${VERSION}`, 'js/render.mjs', 'js/data.mjs', 'fonts/barlow-condensed-600-latin.woff2'].map((p) => BASE + p);
+const shell = ['', 'games/', 'found/', `style.css?v=${VERSION}`, `js/app.js?v=${VERSION}`, `js/render.mjs?v=${VERSION}`, `js/data.mjs?v=${VERSION}`, 'fonts/barlow-condensed-600-latin.woff2'].map((p) => BASE + p);
 out('sw.js', read('src/sw.js').replace('__VERSION__', VERSION).replace('__BASE__', BASE).replace('__SHELL__', JSON.stringify(shell)));
 out('.nojekyll', '');
 
