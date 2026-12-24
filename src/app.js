@@ -1,5 +1,5 @@
 // 손가락 수를 세어 결과를 다시 그린다. 첫 HTML에 이미 결과가 들어 있으므로 이 코드가 없어도 읽을 수 있다.
-import { result, title, shareText, MAX_N } from './render.mjs';
+import { result, title, tops, shareText, MAX_N } from './render.mjs';
 
 const $ = (id) => document.getElementById(id);
 const base = document.body.dataset.base, total = +document.body.dataset.total;
@@ -52,6 +52,7 @@ if (pad) {
     n = next;
     pad.dataset.n = n;
     $('n').textContent = n;
+    $('tops').textContent = tops(games, n);
     $('result').innerHTML = result(games, n, base, total);
     document.querySelector('h1').textContent = `${n}명이 한 판에 할 수 있는 보드게임`;
     document.title = `${title(n)} — 몇 명 돼요`;

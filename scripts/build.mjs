@@ -2,7 +2,7 @@
 // 모든 화면 내용이 첫 HTML에 들어 있고, 브라우저 쪽 코드는 손가락 수가 바뀔 때만 같은 함수(src/render.mjs)로 다시 그린다.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { Resvg } from '@resvg/resvg-js';
-import { result, seats, fits, label, minutes, josa, title as nTitle, MAX_N } from '../src/render.mjs';
+import { result, seats, fits, label, minutes, josa, tops, title as nTitle, MAX_N } from '../src/render.mjs';
 
 const root = new URL('../', import.meta.url);
 const SITE = (process.env.SITE_URL || 'https://dark-ran.github.io').replace(/\/$/, '');
@@ -146,11 +146,12 @@ const ogs = [];
 
 // ---------- 첫 화면과 인원별 화면 ----------
 function finder(n, home) {
-  return `<h1>${home ? '손가락을 올린 만큼, 같이 할 수 있는 보드게임' : `${n}명이 한 판에 할 수 있는 보드게임`}</h1>
+  return `<h1>${home ? '“이거 일곱 명 돼?” 손가락으로 세는 보드게임' : `${n}명이 한 판에 할 수 있는 보드게임`}</h1>
 <section class="count" aria-label="인원 세기">
   <div class="pad" id="pad" data-n="${n}">
     <p class="ask" id="ask">한 사람에 손가락 하나씩, 다 같이 올리세요</p>
     <p class="big"><output id="n" class="num" aria-live="polite">${n}</output><span>명</span></p>
+    <p class="tops" id="tops">${esc(tops(lite, n))}</p>
   </div>
   <div class="step">
     <button type="button" id="less" aria-label="한 명 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>

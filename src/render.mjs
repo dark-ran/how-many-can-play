@@ -80,6 +80,8 @@ ${ai.length ? `<section class="grp"><h3>AI가 ${n}명도 된다고 했지만 상
 ${list(ai.map(aiRow))}</section>` : ''}`;
 }
 
+// 세는 판 안에 바로 보이는 한 줄: 그 인원이 되는 게임 가운데 AI 답변에 가장 많이 나온 셋
+export const tops = (games, n) => { const y = split(games, n).yes; return y.length ? `${y.slice(0, 3).map(({ g }) => g.name).join(' · ')}${y.length > 3 ? ` 등 ${y.length}개` : ''}` : '상자 인원이 맞는 게임 없음'; };
 export const title = (n) => `${n}명이 할 수 있는 보드게임`;
 export const shareText = (games, n) => {
   const names = split(games, n).yes.slice(0, 6).map(({ g }) => g.name);
