@@ -1,0 +1,1082 @@
+{
+ "source": "코리아보드게임즈 상품 페이지의 「상품 주요 정보」",
+ "source_url": "https://www.koreaboardgames.com/",
+ "games": [
+  {
+   "name": "할리갈리",
+   "aliases": [
+    "Halli Galli",
+    "할리 갈리",
+    "할리갈리"
+   ],
+   "box": {
+    "min": 2,
+    "max": 6,
+    "age": 6,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "할리갈리",
+    "line": "인원 2~6명 연령 만 6세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002349EJR9",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "할리갈리 주니어",
+   "aliases": [
+    "할리갈리 주니어",
+    "할리갈리주니어"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 4,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "할리갈리 주니어",
+    "line": "인원 2~4명 연령 만 4세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002639IRRN",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "할리갈리 컵스",
+   "aliases": [
+    "Halli Galli Cups",
+    "할리갈리 컵스 딜럭스",
+    "할리갈리 컵스"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 6,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "할리갈리 컵스 딜럭스",
+    "line": "인원 2~4명 연령 만 6세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002340GOCV",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "도블",
+   "aliases": [
+    "Spot It",
+    "Dobble",
+    "스팟 잇",
+    "도블"
+   ],
+   "box": {
+    "min": 2,
+    "max": 8,
+    "age": 6,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "도블",
+    "line": "인원 2~8명 연령 만 6세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002341AMTX",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "다빈치 코드",
+   "aliases": [
+    "Da Vinci Code",
+    "다빈치 코드",
+    "다빈치코드"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 7,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "다빈치 코드",
+    "line": "인원 2~4명 연령 만 7세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002346M4NG",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "루미큐브",
+   "aliases": [
+    "Rummikub",
+    "루미큐브 클래식",
+    "류미큐브",
+    "루미큐브"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     20,
+     20
+    ],
+    "product": "루미큐브 클래식",
+    "line": "인원 2~4명 연령 만 8세+ 소요시간 20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20240023487G4G",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "스플렌더",
+   "aliases": [
+    "Splendor",
+    "스플렌더"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 10,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "스플렌더",
+    "line": "인원 2~4명 연령 만 10세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20260000566GZK",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "펭귄 얼음 깨기",
+   "aliases": [
+    "펭귄 얼음 깨기",
+    "펭귄 얼음깨기",
+    "펭귄얼음깨기",
+    "펭귄 트랩"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "펭귄 얼음 깨기",
+    "line": "인원 2~4명 연령 만 8세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002322K9AS",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "우노",
+   "aliases": [
+    "우노 카드게임",
+    "UNO",
+    "우노"
+   ],
+   "box": {
+    "min": 2,
+    "max": 10,
+    "age": 7,
+    "minutes": [
+     20,
+     20
+    ],
+    "product": "우노 카드게임",
+    "line": "인원 2~10명 연령 만 7세+ 소요시간 20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002345GPQK",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "딕싯",
+   "aliases": [
+    "Dixit",
+    "딕싯"
+   ],
+   "box": {
+    "min": 3,
+    "max": 8,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "딕싯",
+    "line": "인원 3~8명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002321NY8U",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "딕싯 키즈",
+   "aliases": [
+    "딕싯 키즈"
+   ],
+   "box": {
+    "min": 3,
+    "max": 6,
+    "age": 6,
+    "minutes": [
+     25,
+     25
+    ],
+    "product": "딕싯 키즈",
+    "line": "인원 3~6명 연령 만 6세+ 소요시간 25분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2026000017TKNU",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "우봉고",
+   "aliases": [
+    "Ubongo",
+    "우봉고"
+   ],
+   "box": {
+    "min": 1,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     25,
+     25
+    ],
+    "product": "우봉고",
+    "line": "인원 1~4명 연령 만 8세+ 소요시간 25분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20240023397QCL",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "우봉고 미니",
+   "aliases": [
+    "우봉고 미니"
+   ],
+   "box": {
+    "min": 1,
+    "max": 4,
+    "age": 7,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "우봉고 미니",
+    "line": "인원 1~4명 연령 만 7세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002307WA7Q",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "블로커스",
+   "aliases": [
+    "Blokus",
+    "블로커스",
+    "블로쿠스"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 7,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "블로커스",
+    "line": "인원 2~4명 연령 만 7세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002843IXO0",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "치킨 차차",
+   "aliases": [
+    "치킨 차차",
+    "치킨차차"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 4,
+    "minutes": [
+     15,
+     20
+    ],
+    "product": "치킨차차",
+    "line": "인원 2~4명 연령 만 4세+ 소요시간 15~20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20240023200CLR",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "루핑루이",
+   "aliases": [
+    "Looping Louie",
+    "루핑 루이",
+    "루핑루이"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 5,
+    "minutes": [
+     10,
+     10
+    ],
+    "product": "루핑루이",
+    "line": "인원 2~4명 연령 만 5세+ 소요시간 10분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002347XFMV",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "카탄",
+   "aliases": [
+    "Catan",
+    "카탄"
+   ],
+   "box": {
+    "min": 3,
+    "max": 4,
+    "age": 10,
+    "minutes": [
+     75,
+     75
+    ],
+    "product": "카탄(5판)",
+    "line": "인원 3~4명 연령 만 10세+ 소요시간 75분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002306HNSS",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "카탄 주니어",
+   "aliases": [
+    "카탄 주니어"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "카탄 주니어",
+    "line": "인원 2~4명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002147RYN7",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "카르카손",
+   "aliases": [
+    "Carcassonne",
+    "카르카손"
+   ],
+   "box": {
+    "min": 2,
+    "max": 5,
+    "age": 7,
+    "minutes": [
+     35,
+     35
+    ],
+    "product": "카르카손",
+    "line": "인원 2~5명 연령 만 7세+ 소요시간 35분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20240022104YTN",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "티켓 투 라이드",
+   "aliases": [
+    "Ticket to Ride",
+    "티켓 투 라이드",
+    "티켓투라이드"
+   ],
+   "box": {
+    "min": 2,
+    "max": 5,
+    "age": 8,
+    "minutes": [
+     30,
+     60
+    ],
+    "product": "티켓 투 라이드",
+    "line": "인원 2~5명 연령 만 8세+ 소요시간 30~60분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2026000884UXU1",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "달무티",
+   "aliases": [
+    "달무티"
+   ],
+   "box": {
+    "min": 4,
+    "max": 8,
+    "age": 8,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "달무티",
+    "line": "인원 4~8명 연령 만 8세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002332NAYI",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "아줄",
+   "aliases": [
+    "Azul",
+    "아줄"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     30,
+     45
+    ],
+    "product": "아줄",
+    "line": "인원 2~4명 연령 만 8세+ 소요시간 30~45분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002161QTU7",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "서펜티나",
+   "aliases": [
+    "서펜티나"
+   ],
+   "box": {
+    "min": 2,
+    "max": 5,
+    "age": 4,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "서펜티나",
+    "line": "인원 2~5명 연령 만 4세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002295DXGF",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "퍼니 버니",
+   "aliases": [
+    "퍼니 버니",
+    "퍼니버니"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 4,
+    "minutes": [
+     20,
+     20
+    ],
+    "product": "퍼니 버니",
+    "line": "인원 2~4명 연령 만 4세+ 소요시간 20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2025000082JLTT",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "러브레터",
+   "aliases": [
+    "러브 레터",
+    "러브레터"
+   ],
+   "box": {
+    "min": 2,
+    "max": 6,
+    "age": 7,
+    "minutes": [
+     10,
+     10
+    ],
+    "product": "러브레터",
+    "line": "인원 2~6명 연령 만 7세+ 소요시간 10분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002257YA6J",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "팬데믹",
+   "aliases": [
+    "Pandemic",
+    "팬데믹",
+    "판데믹"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     45,
+     45
+    ],
+    "product": "팬데믹",
+    "line": "인원 2~4명 연령 만 8세+ 소요시간 45분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002198YJ8N",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "상어 아일랜드",
+   "aliases": [
+    "상어 아일랜드",
+    "상어아일랜드"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 6,
+    "minutes": [
+     10,
+     10
+    ],
+    "product": "상어 아일랜드",
+    "line": "인원 2~4명 연령 만 6세+ 소요시간 10분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD20240023294XYT",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "젝스님트",
+   "aliases": [
+    "젝스님트"
+   ],
+   "box": {
+    "min": 2,
+    "max": 10,
+    "age": 8,
+    "minutes": [
+     20,
+     20
+    ],
+    "product": "젝스님트",
+    "line": "인원 2~10명 연령 만 8세+ 소요시간 20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002261FGQV",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "꼬마돼지 서커스",
+   "aliases": [
+    "꼬마돼지 서커스"
+   ],
+   "box": {
+    "min": 2,
+    "max": 7,
+    "age": 4,
+    "minutes": [
+     15,
+     25
+    ],
+    "product": "꼬마돼지 서커스",
+    "line": "인원 2~7명 연령 만 4세+ 소요시간 15~25분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002281X11E",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "텔레스트레이션",
+   "aliases": [
+    "텔레스트레이션"
+   ],
+   "box": {
+    "min": 4,
+    "max": 8,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "텔레스트레이션",
+    "line": "인원 4~8명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2026000810IL2L",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "쏙쏙 키재기 벌레",
+   "aliases": [
+    "쏙쏙 키재기 벌레",
+    "키재기 벌레"
+   ],
+   "box": {
+    "min": 2,
+    "max": 5,
+    "age": 4,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "쏙쏙 키재기 벌레",
+    "line": "인원 2~5명 연령 만 4세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002264FAMQ",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "코코너츠",
+   "aliases": [
+    "코코너츠"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 6,
+    "minutes": [
+     20,
+     20
+    ],
+    "product": "코코너츠",
+    "line": "인원 2~4명 연령 만 6세+ 소요시간 20분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002267UJTE",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "텀블링 몽키",
+   "aliases": [
+    "텀블링 몽키",
+    "텀블링몽키"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 5,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "텀블링몽키",
+    "line": "인원 2~4명 연령 만 5세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002305WSX9",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "로보77",
+   "aliases": [
+    "로보 77",
+    "로보77"
+   ],
+   "box": {
+    "min": 2,
+    "max": 8,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "로보77",
+    "line": "인원 2~8명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002287CFAJ",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "로스트 시티",
+   "aliases": [
+    "로스트 시티"
+   ],
+   "box": {
+    "min": 2,
+    "max": 2,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "로스트 시티",
+    "line": "인원 2명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002255CSOL",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "티켓 투 라이드: 퍼스트 저니",
+   "aliases": [
+    "티켓 투 라이드: 퍼스트 저니",
+    "티켓 투 라이드: 첫 여행",
+    "티켓 투 라이드: 첫 여정",
+    "First Journey",
+    "퍼스트 저니",
+    "첫 여정"
+   ]
+  },
+  {
+   "name": "티켓 투 라이드: 유럽",
+   "aliases": [
+    "티켓 투 라이드: 유럽",
+    "티켓 투 라이드 유럽",
+    "티켓투라이드 유럽"
+   ]
+  },
+  {
+   "name": "마이 퍼스트 카르카손",
+   "aliases": [
+    "마이 퍼스트 카르카손"
+   ]
+  },
+  {
+   "name": "도블 키즈",
+   "aliases": [
+    "Dobble Kids",
+    "도블 키즈"
+   ]
+  },
+  {
+   "name": "킹도미노",
+   "aliases": [
+    "Kingdomino",
+    "킹도미노"
+   ]
+  },
+  {
+   "name": "코드네임",
+   "aliases": [
+    "Codenames",
+    "코드네임"
+   ]
+  },
+  {
+   "name": "젠가",
+   "aliases": [
+    "Jenga",
+    "젠가"
+   ]
+  },
+  {
+   "name": "첫 과수원",
+   "aliases": [
+    "First Orchard",
+    "마이 퍼스트 오차드",
+    "퍼스트 오차드",
+    "첫 과수원"
+   ]
+  },
+  {
+   "name": "징고",
+   "aliases": [
+    "Zingo",
+    "징고"
+   ]
+  },
+  {
+   "name": "아웃폭스드",
+   "aliases": [
+    "Outfoxed",
+    "여우와 탐정",
+    "아웃폭스드"
+   ]
+  },
+  {
+   "name": "스파팅톤",
+   "aliases": [
+    "스파팅톤"
+   ]
+  },
+  {
+   "name": "꼬치의 달인",
+   "aliases": [
+    "꼬치의 달인"
+   ]
+  },
+  {
+   "name": "러시아워",
+   "aliases": [
+    "Rush Hour",
+    "러시아워"
+   ]
+  },
+  {
+   "name": "쿼클",
+   "aliases": [
+    "Qwirkle",
+    "쿼클"
+   ]
+  },
+  {
+   "name": "패치워크",
+   "aliases": [
+    "패치워크"
+   ]
+  },
+  {
+   "name": "슬리핑 퀸즈",
+   "aliases": [
+    "슬리핑 퀸즈"
+   ]
+  },
+  {
+   "name": "스컬킹",
+   "aliases": [
+    "스컬킹"
+   ]
+  },
+  {
+   "name": "셈셈 피자가게",
+   "aliases": [
+    "셈셈 피자가게"
+   ]
+  },
+  {
+   "name": "포비든 아일랜드",
+   "aliases": [
+    "포비든 아일랜드"
+   ]
+  },
+  {
+   "name": "더 마인드",
+   "aliases": [
+    "The Mind",
+    "더 마인드"
+   ]
+  },
+  {
+   "name": "동물 위의 동물",
+   "aliases": [
+    "Animal Upon Animal",
+    "동물 위의 동물"
+   ]
+  },
+  {
+   "name": "타코 캣 고트 치즈 피자",
+   "aliases": [
+    "타코 캣 고트 치즈 피자"
+   ]
+  },
+  {
+   "name": "스킵피티",
+   "aliases": [
+    "스킵피티"
+   ]
+  },
+  {
+   "name": "햄버거 타이쿤",
+   "aliases": [
+    "햄버거 타이쿤"
+   ]
+  },
+  {
+   "name": "원카드",
+   "aliases": [
+    "원카드"
+   ]
+  },
+  {
+   "name": "할리갈리 딜럭스",
+   "aliases": [
+    "할리갈리 디럭스",
+    "할리갈리 딜럭스"
+   ],
+   "box": {
+    "min": 2,
+    "max": 7,
+    "age": 6,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "할리갈리 딜럭스",
+    "line": "인원 2~7명 연령 만 6세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002337BNG2",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "스플렌더 대결",
+   "aliases": [
+    "Splendor Duel",
+    "스플렌더 듀얼",
+    "스플렌더 대결"
+   ],
+   "box": {
+    "min": 2,
+    "max": 2,
+    "age": 10,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "스플렌더 대결",
+    "line": "인원 2명 연령 만 10세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002239IXDT",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "도블 포켓몬",
+   "aliases": [
+    "도블 포켓몬"
+   ],
+   "box": {
+    "min": 2,
+    "max": 8,
+    "age": 6,
+    "minutes": [
+     15,
+     15
+    ],
+    "product": "도블 포켓몬",
+    "line": "인원 2~8명 연령 만 6세+ 소요시간 15분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002300K6TV",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "우봉고 3D",
+   "aliases": [
+    "우봉고 3D"
+   ],
+   "box": {
+    "min": 1,
+    "max": 4,
+    "age": 8,
+    "minutes": [
+     25,
+     25
+    ],
+    "product": "우봉고 3D",
+    "line": "인원 1~4명 연령 만 8세+ 소요시간 25분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002227WFMB",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "티켓 투 라이드: 유령 열차",
+   "aliases": [
+    "티켓 투 라이드: 유령 열차",
+    "티켓 투 라이드 유령 열차",
+    "유령 열차"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 6,
+    "minutes": [
+     15,
+     30
+    ],
+    "product": "티켓 투 라이드: 유령 열차",
+    "line": "인원 2~4명 연령 만 6세+ 소요시간 15~30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002002DMXF",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "라비린스",
+   "aliases": [
+    "Labyrinth",
+    "라비린스"
+   ],
+   "box": {
+    "min": 2,
+    "max": 4,
+    "age": 7,
+    "minutes": [
+     20,
+     30
+    ],
+    "product": "라비린스",
+    "line": "인원 2~4명 연령 만 7세+ 소요시간 20~30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002283LISY",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "사보타지",
+   "aliases": [
+    "Saboteur",
+    "사보타지",
+    "사보타주"
+   ],
+   "box": {
+    "min": 3,
+    "max": 10,
+    "age": 8,
+    "minutes": [
+     30,
+     30
+    ],
+    "product": "사보타지",
+    "line": "인원 3~10명 연령 만 8세+ 소요시간 30분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002263BXSK",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "보난자",
+   "aliases": [
+    "Bohnanza",
+    "보난자"
+   ],
+   "box": {
+    "min": 3,
+    "max": 5,
+    "age": 10,
+    "minutes": [
+     45,
+     45
+    ],
+    "product": "보난자",
+    "line": "인원 3~5명 연령 만 10세+ 소요시간 45분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002276JXLD",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "뱅",
+   "aliases": [
+    "Bang!",
+    "뱅 카드",
+    "뱅!",
+    "뱅"
+   ],
+   "box": {
+    "min": 4,
+    "max": 7,
+    "age": 8,
+    "minutes": [
+     20,
+     40
+    ],
+    "product": "뱅",
+    "line": "인원 4~7명 연령 만 8세+ 소요시간 20~40분",
+    "url": "https://www.koreaboardgames.com/product/detail?prdCd=PD2024002335QIBA",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "name": "블로커스 듀오",
+   "aliases": [
+    "블로커스 듀오"
+   ]
+  },
+  {
+   "name": "러시아워 주니어",
+   "aliases": [
+    "러시아워 주니어"
+   ]
+  },
+  {
+   "name": "라비린스 주니어",
+   "aliases": [
+    "라비린스 주니어"
+   ]
+  }
+ ]
+}

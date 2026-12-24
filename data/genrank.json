@@ -1,0 +1,9394 @@
+{
+ "source": "GenRank.com API v2",
+ "category": {
+  "key": "products-baby-boardgames",
+  "name": "보드게임 및 퍼즐"
+ },
+ "weeks": [
+  "2026-10-25",
+  "2026-11-01",
+  "2026-11-08",
+  "2026-11-15",
+  "2026-11-22",
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "latest_week": "2026-12-20",
+ "questions": [
+  {
+   "slug": "board-games-families-kids-ko",
+   "text": "아이와 가족이 함께 즐기기 좋은 보드게임은?"
+  },
+  {
+   "slug": "baby-boardgames-best-general",
+   "text": "초등학생이랑 하기 좋은 보드게임 추천해 줘"
+  },
+  {
+   "slug": "baby-boardgames-best-toddler-boardgames-2",
+   "text": "5세 아이랑 하기 좋은 보드게임 뭐 있어?"
+  },
+  {
+   "slug": "baby-boardgames-best-toddler-boardgames",
+   "text": "3세 4세 아이 첫 보드게임으로 좋은 거 추천해 줘"
+  },
+  {
+   "slug": "board-games-offer-value-price-ko",
+   "text": "가성비 좋은 보드게임은?"
+  },
+  {
+   "slug": "baby-boardgames-transactional-toddler-boardgames",
+   "text": "2만원 이하로 살 만한 어린이 보드게임 추천해 줘"
+  },
+  {
+   "slug": "baby-boardgames-best-memory-games",
+   "text": "아이 기억력 키워주는 카드 게임 추천해 줘"
+  },
+  {
+   "slug": "baby-boardgames-best-educational-games",
+   "text": "아이 두뇌 발달과 창의력에 좋은 보드게임 추천해 줘"
+  }
+ ],
+ "models": {
+  "openai/gpt-6-luna": "GPT-6 Luna",
+  "serpapi/naver-ai-overview": "Naver AI Briefing",
+  "anthropic/claude-haiku-5.5": "Claude Haiku 5.5",
+  "google/gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite",
+  "serpapi/google-ai-overview": "Google AI Overviews",
+  "serpapi/naver-ai-mode": "Naver AI Tab",
+  "google/gemini-3.6-flash": "Gemini 3.6 Flash",
+  "serpapi/bing-copilot": "Microsoft Copilot",
+  "serpapi/google-ai-mode": "Google AI Mode"
+ },
+ "entities": {
+  "할리갈리": "할리갈리",
+  "블로커스": "blokus-2",
+  "우노": "우노",
+  "티켓 투 라이드": "티켓-투-라이드",
+  "딕싯": "딕싯",
+  "스플렌더": "스플렌더",
+  "루미큐브": "루미큐브",
+  "코드네임": "코드네임",
+  "도블": "스팟-잇",
+  "아웃폭스드": "outfoxed-2",
+  "마이 퍼스트 카르카손": "마이-퍼스트-카르카손",
+  "티켓 투 라이드: 퍼스트 저니": "티켓-투-라이드-퍼스트-저니",
+  "킹도미노": "킹도미노",
+  "치킨 차차": "치킨-차차",
+  "다빈치 코드": "다빈치-코드",
+  "카탄": "카탄",
+  "젠가": "젠가",
+  "티켓 투 라이드: 유럽": "티켓투라이드-유럽",
+  "루핑루이": "루핑루이",
+  "아줄": "아줄",
+  "팬데믹": "팬데믹",
+  "펭귄 얼음 깨기": "펭귄-얼음-깨기",
+  "텀블링 몽키": "텀블링-몽키",
+  "더 마인드": "the-mind",
+  "우봉고": "우봉고",
+  "포비든 아일랜드": "포비든-아일랜드",
+  "카탄 주니어": "카탄-주니어",
+  "할리갈리 컵스": "halli-galli-cups",
+  "셈셈 피자가게": "셈셈-피자가게",
+  "스컬킹": "스컬킹",
+  "텔레스트레이션": "텔레스트레이션",
+  "꼬치의 달인": "꼬치의-달인",
+  "로보77": "로보77",
+  "할리갈리 주니어": "할리갈리-주니어",
+  "젝스님트": "젝스님트",
+  "도블 키즈": "dobble-kids",
+  "동물 위의 동물": "animal-upon-animal-2",
+  "첫 과수원": "first-orchard-2",
+  "서펜티나": "서펜티나",
+  "퍼니 버니": "퍼니-버니",
+  "징고": "zingo-2",
+  "러시아워 주니어": "러시아워-주니어",
+  "스킵피티": "스킵피티",
+  "상어 아일랜드": "shark-island-board-game",
+  "사보타지": "사보타지",
+  "달무티": "달무티",
+  "카르카손": "카르카손",
+  "러브레터": "러브레터",
+  "스플렌더 대결": "스플렌더-대결",
+  "패치워크": "패치워크",
+  "보난자": "보난자-bohnanza",
+  "원카드": "원카드",
+  "슬리핑 퀸즈": "슬리핑-퀸즈",
+  "우봉고 미니": "우봉고-미니",
+  "쏙쏙 키재기 벌레": "쏙쏙-키재기-벌레",
+  "타코 캣 고트 치즈 피자": "타코-캣-고트-치즈-피자",
+  "라비린스": "라비린스",
+  "코코너츠": "코코너츠",
+  "도블 포켓몬": "도블-포켓몬",
+  "할리갈리 딜럭스": "할리갈리-딜럭스",
+  "스파팅톤": "스파팅톤",
+  "햄버거 타이쿤": "햄버거-타이쿤",
+  "꼬마돼지 서커스": "꼬마돼지-서커스",
+  "블로커스 듀오": "블로커스-듀오",
+  "딕싯 키즈": "딕싯-키즈",
+  "쿼클": "qwirkle-2",
+  "로스트 시티": "로스트-시티",
+  "뱅": "뱅-카드",
+  "티켓 투 라이드: 유령 열차": "티켓-투-라이드-유령-열차"
+ },
+ "answers": [
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "블로커스",
+    "우노",
+    "티켓 투 라이드",
+    "딕싯",
+    "스플렌더",
+    "루미큐브",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "아웃폭스드",
+    "딕싯",
+    "루미큐브",
+    "블로커스",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "마이 퍼스트 카르카손",
+    "아웃폭스드",
+    "티켓 투 라이드: 퍼스트 저니",
+    "킹도미노",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "마이 퍼스트 카르카손",
+     "min": 2,
+     "max": 4,
+     "quote": "- 4세 이상 — 마이 퍼스트 카르카손 : 타일을 맞춰 길을 만들고 말을 놓는 방식이라 규칙이 단순해요. 2~4명이 할 수 있고, 한 판은 약 30분이에요. (zmangames.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 6세 이상 — 티켓 투 라이드: 퍼스트 저니 : 기차 노선을 연결하는 게임이에요. 규칙이 간단한 편이라 보드게임을 처음 접하는 가족에게 좋아요. 2~4명, 약 30분입니다. (store.asmodee.com)"
+    },
+    {
+     "game": "킹도미노",
+     "min": 2,
+     "max": 4,
+     "quote": "- 8세 이상 — 킹도미노 : 땅 타일을 연결해 나만의 왕국을 만드는 게임이에요. 짧은 시간 안에 공간 감각과 선택의 재미를 느낄 수 있어요. 2~4명, 약 15분입니다. (blueorangegames.eu)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "치킨 차차",
+    "루미큐브",
+    "킹도미노",
+    "딕싯",
+    "다빈치 코드",
+    "카탄",
+    "티켓 투 라이드",
+    "젠가",
+    "코드네임",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "다빈치 코드",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 대상 연령: 8세 이상 / 인원: 2 ~4명"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 대상 연령: 7세 이상 / 인원: 2 ~4명"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 대상 연령: 6세 이상 / 인원: 2 ~6명"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "티켓 투 라이드: 유럽"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "도블",
+    "할리갈리",
+    "우노",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "루핑루이 | 5세 이상 | 2 ~ 4명 | 15분 이내 | 스포츠 테마의 빠른 진행"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 6세 이상 | 2 ~ 8명 | 15분 이내 | 같은 그림을 찾는 순발력 게임"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 6세 이상 | 2 ~ 6명 | 15분 이내 | 과일 그림을 빠르게 찾아 반응하는 게임"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 | 7세 이상 | 2명 ~ 10명 이상 | 30분 이내 | 색과 숫자를 맞춰 내는 카드 게임"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 루미큐브 클래식: 8세 이상, 2 ~ 4명, 30분 이내의 전략 게임으로 숫자 배열을 고민하는 재미가 있어요. [9]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "티켓 투 라이드",
+    "카탄",
+    "아줄",
+    "코드네임",
+    "팬데믹",
+    "킹도미노",
+    "우노"
+   ],
+   "claims": [
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "티켓 투 라이드 | 8세+ | 2 ~ 5인 | 직관적인 규칙으로 세계 지리 학습에 도움을 주며, 가족 모두가 즐기기 완벽합니다."
+    },
+    {
+     "game": "카탄",
+     "min": 3,
+     "max": 4,
+     "quote": "카탄 | 10세+ | 3 ~ 4인 | 자원 교역과 도시 개척을 통해 협상과 전략을 즐길 수 있는 고전 게임입니다."
+    },
+    {
+     "game": "아줄",
+     "min": 2,
+     "max": 4,
+     "quote": "아줄 | 8세+ | 2 ~ 4인 | 규칙은 단순하나 전략적 깊이가 있어 아름다운 타일 수집을 즐길 수 있습니다."
+    },
+    {
+     "game": "코드네임",
+     "min": 4,
+     "max": 8,
+     "quote": "코드네임 | 14세+ | 4 ~ 8인 | 두 팀이 단어 추리 게임을 하며, 많은 인원이 짧은 시간 동안 즐기기 좋습니다."
+    },
+    {
+     "game": "팬데믹",
+     "min": 2,
+     "max": 4,
+     "quote": "팬데믹 | 8세+ | 2 ~ 4인 | 경쟁 없이 모두가 협력하여 바이러스를 막는 게임으로 가족 유대감 형성에 좋습니다."
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 | 5세 이상 | 2 ~ 10인 | 설명이 필요 없는 국민 카드게임으로, 규칙이 단순하여 어린아이도 함께 즐길 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "펭귄 얼음 깨기",
+    "텀블링 몽키",
+    "우노",
+    "루미큐브",
+    "스플렌더",
+    "다빈치 코드",
+    "카탄",
+    "젠가",
+    "우봉고 3D",
+    "더 마인드",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "블로커스",
+    "아웃폭스드",
+    "스플렌더",
+    "루미큐브",
+    "티켓 투 라이드: 유럽",
+    "티켓 투 라이드: 퍼스트 저니",
+    "티켓 투 라이드",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "티켓 투 라이드: 퍼스트 저니",
+    "카탄 주니어",
+    "카탄",
+    "루미큐브",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "아웃폭스드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 아웃폭스드! — 다 같이 단서를 모아 범인을 찾는 협력 게임이에요. 서로 경쟁하지 않아도 돼서, 지면 속상해하는 아이와 하기 좋아요. 5세 이상, 2~4명, 약 20분이에요. (gamewright.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 티켓 투 라이드: 퍼스트 저니 — 기차 노선을 이어 목적지를 완성하는 게임이에요. 규칙이 간단하면서도 계획하는 재미가 있어요. 6세 이상, 2~4명용이에요. (store.asmodee.com)"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 루미큐브 — 숫자 타일을 같은 숫자나 연속된 숫자로 묶는 게임이에요. 숫자 조합을 좋아하는 아이라면 특히 재미있어할 수 있어요. 공식 안내 기준 7세 이상, 2~4명용이에요. (rummikub.com)"
+    },
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 8,
+     "quote": "- 딕싯 — 그림 카드를 보고 떠오르는 말을 한 뒤, 어떤 카드인지 맞히는 게임이에요. 상상력과 말하기를 즐기는 아이에게 잘 맞아요. 8세 이상, 3~8명용이에요. (libellud.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 컵스",
+    "우노",
+    "펭귄 얼음 깨기",
+    "셈셈 피자가게",
+    "루미큐브",
+    "우봉고",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "할리갈리",
+    "스컬킹",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "셈셈 피자가게",
+    "루미큐브",
+    "스플렌더",
+    "다빈치 코드",
+    "텔레스트레이션",
+    "우노",
+    "원카드"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "- 장점: 최대 10명까지 참여 가능하며, 공격 카드가 오갈 때의 팽팽한 긴장감이 일품입니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "꼬치의 달인",
+    "아줄",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "우봉고",
+    "블로커스",
+    "티켓 투 라이드",
+    "할리갈리",
+    "다빈치 코드",
+    "로보77"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블",
+    "펭귄 얼음 깨기",
+    "루미큐브",
+    "젠가",
+    "블로커스",
+    "딕싯",
+    "다빈치 코드",
+    "티켓 투 라이드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "젠가",
+    "펭귄 얼음 깨기",
+    "도블 키즈",
+    "도블",
+    "할리갈리 주니어",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블 키즈",
+    "아웃폭스드",
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블",
+    "펭귄 얼음 깨기",
+    "서펜티나",
+    "첫 과수원",
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "도블",
+    "징고",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "징고",
+    "퍼니 버니",
+    "도블",
+    "할리갈리 주니어",
+    "할리갈리",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "러시아워 주니어",
+    "할리갈리",
+    "스킵피티",
+    "도블",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "러시아워 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "치킨 차차",
+    "상어 아일랜드",
+    "도블",
+    "할리갈리",
+    "동물 위의 동물",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "할리갈리 주니어",
+    "첫 과수원",
+    "징고",
+    "도블",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "징고",
+    "퍼니 버니",
+    "상어 아일랜드",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "펭귄 얼음 깨기",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "텀블링 몽키",
+    "젠가"
+   ],
+   "claims": [
+    {
+     "game": "텀블링 몽키",
+     "min": 2,
+     "max": 4,
+     "quote": "텀블링몽키 | 4세부터 | 2 ~ 4명 | 파티형·순발력 | 여러 명이 함께 놀기에 적합"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "킹도미노",
+    "아줄",
+    "할리갈리",
+    "도블",
+    "러시아워 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "사보타지",
+    "달무티",
+    "우노",
+    "티켓 투 라이드",
+    "카르카손",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "달무티",
+    "러브레터",
+    "스플렌더",
+    "루미큐브",
+    "코드네임",
+    "스플렌더 대결",
+    "패치워크"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "처음 입문하신다면 스플렌더 (2~4인)나 스컬킹 (4~6인)으로 시작해 보시는 것을 가장 추천합니다."
+    },
+    {
+     "game": "스컬킹",
+     "min": 4,
+     "max": 6,
+     "quote": "처음 입문하신다면 스플렌더 (2~4인)나 스컬킹 (4~6인)으로 시작해 보시는 것을 가장 추천합니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "패치워크",
+    "코드네임",
+    "러브레터"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "다빈치 코드",
+    "원카드",
+    "루미큐브",
+    "스플렌더",
+    "카르카손",
+    "티켓 투 라이드",
+    "아줄",
+    "패치워크",
+    "꼬치의 달인"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "- 패치워크(2인 전용) — 웹 결과엔 없지만 일반적으로 가성비 높음"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "러브레터",
+    "다빈치 코드",
+    "보난자"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "스플렌더 | 2 ~ 4명 | 30분 | 높은 리플레이성, 검증된 전략성"
+    },
+    {
+     "game": "러브레터",
+     "min": 2,
+     "max": 4,
+     "quote": "러브레터 | 2 ~ 4명 | 15분 | 극강의 휴대성, 빠른 템포의 심리전"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "다빈치 코드 | 2 ~ 4명 | 20분 | 쉬운 룰, 남녀노소 누구나 가능한 추리"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "다빈치 코드",
+    "포비든 아일랜드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "달무티",
+    "우노",
+    "다빈치 코드",
+    "루핑루이",
+    "루미큐브",
+    "꼬치의 달인"
+   ],
+   "claims": [
+    {
+     "game": "꼬치의 달인",
+     "min": null,
+     "max": 4,
+     "quote": "3만 원대 | 꼬치의달인 | 최소 2명, 최대 4명 | 빠른 손놀림 중심의 퍼즐"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "다빈치 코드는 숫자 추리에 관심 있는 2 ~ 4명 모임에 어울려요. 플라멩코는 전략 카드 게임을 찾는 팀에, 루핑루이는 5세 이상이 즐길 수 있는 짧은 가족용 스포츠 게임을 원하는 팀에 적합합니다. 마인드노크는 승패보다 대화와 관계 탐색을 중시할 때 선택하기 좋아요. [4, 5, 8, 9]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "도블",
+    "원카드",
+    "우노",
+    "다빈치 코드",
+    "카르카손"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "할리갈리 주니어",
+    "슬리핑 퀸즈",
+    "우봉고 미니",
+    "우봉고",
+    "루미큐브",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우봉고 미니",
+    "우노",
+    "할리갈리",
+    "도블",
+    "슬리핑 퀸즈"
+   ],
+   "claims": [
+    {
+     "game": "우봉고 미니",
+     "min": 1,
+     "max": 4,
+     "quote": "우봉고 미니 | 약 8,400~8,600원 | 퍼즐 조각을 맞추는 게임. 혼자서도 할 수 있어요. 1~4명, 만 7세 이상 . (koreaboardgames.com)"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 카드게임 | 약 11,050원 | 규칙이 익숙하고 여럿이 하기 좋아요. 2~10명, 만 7세 이상 . (koreaboardgames.com)"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 약 12,350원 | 같은 과일이 5개면 종을 치는 순발력 게임. 2~6명, 만 6세 이상 . (koreaboardgames.com)"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 약 15,400원 | 카드 사이에서 같은 그림을 먼저 찾는 관찰력 게임. 여러 가지 방식으로 즐길 수 있어요. 2~8명, 만 6세 이상 . (koreaboardgames.com)"
+    },
+    {
+     "game": "슬리핑 퀸즈",
+     "min": 2,
+     "max": 5,
+     "quote": "슬리핑 퀸즈 | 약 16,000원 | 여왕을 깨우고 카드 능력을 쓰는 전략·기억력 게임. 2~5명, 만 8세 이상 . (boardm.co.kr)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "원카드",
+    "젠가",
+    "할리갈리 주니어",
+    "쏙쏙 키재기 벌레"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 인원 / 연령: 2 ~6명 / 6세 이상"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 인원 / 연령: 2 ~10명 / 7세 이상"
+    },
+    {
+     "game": "타코 캣 고트 치즈 피자",
+     "min": 2,
+     "max": 8,
+     "quote": "- 인원 / 연령: 2 ~8명 / 8세 이상 (룰 변형 시 저학년 가능 )"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "다빈치 코드",
+    "우노",
+    "원카드",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "할리갈리",
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "1만원대 초반 | 우노 카드게임 | 7세 이상 | 2명 ~ 10명 이상 | 30분 이내"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블과 비슷한 방식으로 운영되며, 2명부터 8명까지 참여할 수 있어요. 이용 연령이 5세 이상으로 표시돼 있어 다섯 후보 가운데 가장 낮고, 동물을 주제로 한 구성이 필요한 경우 살펴볼 만합니다. [5]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우노",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "슬리핑 퀸즈",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "치킨 차차",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "루미큐브",
+    "블로커스",
+    "쿼클",
+    "딕싯",
+    "스플렌더",
+    "카탄 주니어",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "우봉고",
+    "러시아워",
+    "러시아워 주니어",
+    "블로커스",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "라비린스",
+    "딕싯",
+    "킹도미노",
+    "러시아워"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "젠가",
+    "할리갈리",
+    "우봉고",
+    "루미큐브",
+    "루핑루이",
+    "코코너츠",
+    "카르카손",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "블로커스",
+    "다빈치 코드",
+    "루미큐브",
+    "할리갈리 컵스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "루미큐브",
+    "도블",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-10-25",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블",
+    "블로커스",
+    "치킨 차차",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "도블",
+    "동물 위의 동물",
+    "슬리핑 퀸즈",
+    "블로커스",
+    "카르카손",
+    "티켓 투 라이드",
+    "아줄",
+    "카탄",
+    "스플렌더",
+    "텔레스트레이션",
+    "다빈치 코드",
+    "할리갈리",
+    "러브레터"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "코코너츠",
+    "할리갈리",
+    "라비린스",
+    "루미큐브",
+    "스플렌더",
+    "우봉고",
+    "카르카손",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "라비린스",
+    "아웃폭스드",
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 6세 이상: 도블 — 카드에서 같은 그림을 먼저 찾는 순발력 게임이에요. 인원이 많아도 함께 하기 좋고 한 판이 짧아요. 2~8명, 15분 이내입니다. (store.asmodee.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 6세 이상: 티켓 투 라이드: 퍼스트 저니 — 기차 노선을 연결하는 게임으로, 조금 더 차분하게 가족끼리 전략을 세우고 싶을 때 좋아요. 2~4명, 약 15~30분입니다. (daysofwonder.com)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "딕싯",
+    "텔레스트레이션",
+    "킹도미노",
+    "카르카손",
+    "스플렌더",
+    "팬데믹",
+    "루미큐브",
+    "우노",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "다빈치 코드",
+    "할리갈리",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "루미큐브",
+    "다빈치 코드",
+    "팬데믹",
+    "포비든 아일랜드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "러시아워 주니어",
+    "꼬치의 달인",
+    "도블 포켓몬",
+    "우노",
+    "다빈치 코드",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "색과 숫자를 맞추며 특수 카드를 사용하는 카드 게임이에요. 7세 이상 , 2명부터 10명 이상까지 참여할 수 있어 큰 가족이나 친구들이 함께 놀 때 특히 편리합니다. [6]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "젠가",
+    "도블",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "젠가",
+    "루미큐브",
+    "스플렌더",
+    "우봉고 3D",
+    "다빈치 코드",
+    "카탄",
+    "딕싯",
+    "원카드",
+    "우노",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "슬리핑 퀸즈",
+    "우봉고",
+    "아웃폭스드",
+    "스플렌더",
+    "루미큐브",
+    "블로커스",
+    "카르카손",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니",
+    "킹도미노",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 그림에서 같은 모양을 먼저 찾는 순발력 게임. 설명이 간단하고 여러 명이 함께하기 좋아요. 6세 이상, 2~8명 권장입니다. (images-fr-cdn.asmodee.com)"
+    },
+    {
+     "game": "킹도미노",
+     "min": 2,
+     "max": 4,
+     "quote": "- 킹도미노 — 타일을 붙여 나만의 왕국을 만드는 게임. 저학년보다는 전략을 조금씩 즐기는 아이에게 잘 맞아요. 8세 이상, 2~4명 권장입니다. (blueorangegames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "셈셈 피자가게",
+    "할리갈리 컵스",
+    "펭귄 얼음 깨기",
+    "우봉고",
+    "치킨 차차",
+    "루핑루이"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 컵스",
+    "스플렌더",
+    "킹도미노",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "아웃폭스드",
+    "루미큐브",
+    "스플렌더",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "아줄",
+    "할리갈리 딜럭스"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 딜럭스",
+     "min": 2,
+     "max": 7,
+     "quote": "할리갈리 딜럭스 | 6세 이상 | 2 ~ 7명 | 15분 이내 | 관찰·순발력"
+    },
+    {
+     "game": "할리갈리 딜럭스",
+     "min": null,
+     "max": 7,
+     "quote": "- 참여 인원에 맞춰 골라요. 탁구공 빙고는 최대 8명, 할리갈리 딜럭스는 최대 7명, 엄마의심부름은 최대 6명까지 지원하지만 아줄은 2명 전용입니다. [1, 3, 4, 6, 10]"
+    },
+    {
+     "game": "아줄",
+     "min": 2,
+     "max": 2,
+     "quote": "- 참여 인원에 맞춰 골라요. 탁구공 빙고는 최대 8명, 할리갈리 딜럭스는 최대 7명, 엄마의심부름은 최대 6명까지 지원하지만 아줄은 2명 전용입니다. [1, 3, 4, 6, 10]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "우봉고",
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "젠가",
+    "딕싯",
+    "달무티",
+    "블로커스",
+    "카탄 주니어",
+    "러시아워 주니어",
+    "루미큐브",
+    "우노",
+    "아웃폭스드",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "텀블링 몽키",
+    "펭귄 얼음 깨기",
+    "동물 위의 동물",
+    "할리갈리 주니어",
+    "할리갈리",
+    "도블 키즈",
+    "치킨 차차",
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "동물 위의 동물",
+    "아웃폭스드",
+    "마이 퍼스트 카르카손",
+    "카르카손"
+   ],
+   "claims": [
+    {
+     "game": "동물 위의 동물",
+     "min": 2,
+     "max": 4,
+     "quote": "- 아니말 업온 애니말 (Animal Upon Animal) — 동물 말을 차곡차곡 쌓는 게임. 규칙이 간단하고 한 판이 짧아서 첫 보드게임으로 무난해요. 4세 이상, 2~4인용으로 안내돼 있어요. (habausa.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "징고",
+    "서펜티나",
+    "러시아워 주니어",
+    "쏙쏙 키재기 벌레",
+    "젠가",
+    "도블",
+    "꼬치의 달인",
+    "펭귄 얼음 깨기",
+    "루핑루이",
+    "아웃폭스드",
+    "첫 과수원",
+    "할리갈리",
+    "젝스님트"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "징고",
+    "도블",
+    "퍼니 버니",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "서펜티나"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스파팅톤",
+     "min": 1,
+     "max": 6,
+     "quote": "- 스파팅톤 유아 보드게임 숨은그림찾기 1인-6인"
+    },
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "러시아워 주니어",
+    "도블 키즈",
+    "도블",
+    "서펜티나",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "동물 위의 동물",
+    "할리갈리 주니어",
+    "치킨 차차",
+    "상어 아일랜드",
+    "도블",
+    "할리갈리",
+    "셈셈 피자가게",
+    "도블 키즈",
+    "첫 과수원",
+    "딕싯",
+    "우노",
+    "우봉고",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "펭귄 얼음 깨기",
+    "서펜티나",
+    "동물 위의 동물"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "마이 퍼스트 카르카손",
+    "카르카손"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "도블",
+    "징고"
+   ],
+   "claims": [
+    {
+     "game": "첫 과수원",
+     "min": 1,
+     "max": 4,
+     "quote": "- 퍼스트 오차드(First Orchard) — 색 주사위를 보고 같은 색 과일을 바구니에 담는 협동 게임 1 . 2세 이상·10분·1~4인으로 규칙이 매우 단순해 첫 보드게임으로 가장 안정적입니다. 까마귀보다 먼저 과일을 모두 모으면 “같이 이겼다”는 경험을 줄 수 있어 승패 스트레스가 적습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "할리갈리 주니어",
+    "텀블링 몽키",
+    "치킨 차차",
+    "루핑루이",
+    "서펜티나",
+    "카르카손",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "퍼니 버니",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "서펜티나",
+    "징고",
+    "할리갈리",
+    "도블",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "서펜티나"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "아줄",
+    "스플렌더",
+    "카탄",
+    "티켓 투 라이드",
+    "코드네임",
+    "패치워크",
+    "할리갈리",
+    "도블",
+    "원카드",
+    "루미큐브",
+    "달무티"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "젝스님트",
+    "러브레터",
+    "달무티",
+    "원카드",
+    "더 마인드",
+    "스플렌더",
+    "루미큐브",
+    "카르카손",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우노",
+    "도블",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "원카드",
+    "러브레터",
+    "루미큐브",
+    "스플렌더",
+    "아줄",
+    "카르카손",
+    "티켓 투 라이드",
+    "패치워크"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "달무티",
+    "로보77",
+    "다빈치 코드",
+    "보난자",
+    "젝스님트"
+   ],
+   "claims": [
+    {
+     "game": "달무티",
+     "min": 4,
+     "max": 8,
+     "quote": "- 인원수: 4~8명 (최대 8명 이상 가능)"
+    },
+    {
+     "game": "로보77",
+     "min": 2,
+     "max": 8,
+     "quote": "- 인원수: 2~8명"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원수: 2~4명"
+    },
+    {
+     "game": "보난자",
+     "min": 2,
+     "max": 7,
+     "quote": "- 인원수: 2~7명"
+    },
+    {
+     "game": "젝스님트",
+     "min": 2,
+     "max": 10,
+     "quote": "- 인원수: 2~10명"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "도블 포켓몬",
+    "다빈치 코드",
+    "루핑루이",
+    "꼬치의 달인",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "1만 원대 | 우노 | 2명 ~ 10명 이상 | 7세 이상 | 카드 | 30분 이내"
+    },
+    {
+     "game": "도블 포켓몬",
+     "min": 2,
+     "max": 8,
+     "quote": "2만 원대 | 도블 포켓몬 | 2 ~ 8명 | 6세 이상 | 순발력 | 15분 이내"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "2만 원대 | 다빈치 코드 | 2 ~ 4명 | 7세 이상 | 가족 게임 | 30분 이내"
+    },
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "2만 원대 | 루핑루이 | 2 ~ 4명 | 5세 이상 | 스포츠·가족 | 15분 이내"
+    },
+    {
+     "game": "꼬치의 달인",
+     "min": 2,
+     "max": 4,
+     "quote": "3만 원대 | 꼬치의달인 | 2 ~ 4명 | 6세 이상 | 퍼즐·가족 | 15분 이내"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "5만 원대 | 스플렌더 | 2 ~ 4명 | 8세 이상 | 전략·카드 | 30분 이내"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "도블",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "셈셈 피자가게",
+    "코코너츠",
+    "상어 아일랜드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "텀블링 몽키",
+    "도블",
+    "슬리핑 퀸즈",
+    "할리갈리",
+    "다빈치 코드",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 약 1만 6천 원대 | 만 6세 이상, 2~8명. 그림에서 같은 모양을 빨리 찾는 게임이라 순발력·관찰력을 좋아하는 아이에게 추천해요. (prod.danawa.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "쏙쏙 키재기 벌레",
+    "할리갈리 주니어",
+    "할리갈리",
+    "젠가",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 추천 연령: 6세 이상 / 인원: 2 ~6인 / 가격대: 약 1만 8천 원대"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 추천 연령: 7세 이상 / 인원: 2 ~10인 / 가격대: 약 1만 3천 원 ~1만 5천 원대"
+    },
+    {
+     "game": "펭귄 얼음 깨기",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 연령: 5세 이상 / 인원: 2 ~4인 / 가격대: 약 8천 원 ~1만 2천 원대"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "우노",
+    "로보77"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "달무티",
+    "우노",
+    "할리갈리",
+    "도블 포켓몬",
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "서펜티나",
+     "min": 2,
+     "max": 5,
+     "quote": "서펜티나 | 4세 이상, 2 ~ 5명, 15분 이내 | 저연령 자녀와 간단하게 놀 때"
+    },
+    {
+     "game": "도블 포켓몬",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 포켓몬 | 6세 이상, 2 ~ 8명, 15분 이내 | 빠른 관찰과 반응 연습"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 6세 이상, 2 ~ 6명, 15분 이내 | 긴장감 있는 손놀림 경쟁"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 6세 이상, 2 ~ 8명, 15분 이내 | 비슷한 유형의 빠른 관찰 게임"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 | 7세 이상, 2 ~ 10명 이상, 30분 이내 | 많은 사람이 함께하는 카드 게임"
+    },
+    {
+     "game": "달무티",
+     "min": 4,
+     "max": 8,
+     "quote": "달무티 | 8세 이상, 4 ~ 8명, 15분 이내 | 여럿이 모인 가족 모임"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기",
+    "원카드",
+    "다빈치 코드",
+    "카탄 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블",
+    "슬리핑 퀸즈"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "징고",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "징고",
+    "쏙쏙 키재기 벌레",
+    "딕싯",
+    "루미큐브",
+    "스플렌더",
+    "카탄",
+    "우봉고 3D",
+    "아줄",
+    "팬데믹"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "블로커스",
+    "우봉고",
+    "아웃폭스드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "라비린스",
+    "딕싯",
+    "러시아워"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "젠가",
+    "할리갈리",
+    "우봉고",
+    "젝스님트",
+    "루핑루이",
+    "카르카손",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "블로커스",
+    "러시아워",
+    "딕싯",
+    "다빈치 코드",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 대상 연령: 6세 이상 (1인용 플레이 가능 )"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-01",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "우봉고",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "도블",
+    "첫 과수원",
+    "티켓 투 라이드",
+    "카르카손",
+    "아줄",
+    "카탄",
+    "스플렌더",
+    "할리갈리",
+    "코드네임",
+    "텔레스트레이션",
+    "다빈치 코드",
+    "루미큐브",
+    "젠가"
+   ],
+   "claims": [
+    {
+     "game": "아웃폭스드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 여우와 탐정(아웃폭스드) : 4세 이상, 2~4인, 20~30분입니다. 모두가 한편이 되어 도망치는 여우를 잡는 협동 추리 게임이라서 이기고 지는 부담이 적습니다."
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 : 6세 이상, 2~8인, 15분 정도입니다. 같은 그림 찾기로 규칙 설명이 거의 필요 없습니다."
+    },
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "- 티켓 투 라이드 : 8세 이상, 2~5인, 30~60분입니다. 기차 노선을 이어 목적지를 완성하는 게임으로, 여덟 살 아이가 가장 좋아하는 게임으로 자주 꼽힙니다. 규칙이 간단해 가족 게임의 대표작으로 많이 추천됩니다."
+    },
+    {
+     "game": "카르카손",
+     "min": 2,
+     "max": 5,
+     "quote": "- 카르카손 : 7세 이상, 2~5인입니다. 타일을 이어 붙여 도시와 길을 만드는 게임입니다."
+    },
+    {
+     "game": "아줄",
+     "min": 2,
+     "max": 4,
+     "quote": "- 아줄 : 8세 이상, 2~4인, 30~45분입니다. 규칙은 단순하지만 수 싸움이 꽤 치열합니다."
+    },
+    {
+     "game": "카탄",
+     "min": 3,
+     "max": 4,
+     "quote": "- 카탄 : 10세 이상, 3~4인, 약 75분입니다. 자원을 모아 마을과 도시를 짓는 무역 게임으로, 입문작으로 가장 많이 꼽힙니다."
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스플렌더 : 10세 이상, 2~4인, 30분입니다. 보석 토큰을 모아 카드를 사는 방식이며, 짧은 시간에 전략적 재미를 줍니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "아웃폭스드",
+    "할리갈리",
+    "텀블링 몽키",
+    "루미큐브",
+    "스플렌더",
+    "딕싯",
+    "티켓 투 라이드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니",
+    "딕싯",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "코코너츠",
+    "러시아워",
+    "우봉고 3D",
+    "카탄",
+    "카르카손",
+    "킹도미노",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우봉고",
+    "루미큐브",
+    "티켓 투 라이드",
+    "젠가",
+    "코코너츠",
+    "루핑루이",
+    "슬리핑 퀸즈"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 대상 연령: 6세 이상 / 인원: 2 ~6명"
+    },
+    {
+     "game": "우봉고",
+     "min": 1,
+     "max": 4,
+     "quote": "- 대상 연령: 8세 이상 (7세 이하도 부모 도움으로 가능 ) / 인원: 1 ~4명"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 대상 연령: 8세 이상 / 인원: 2 ~4명"
+    },
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "- 대상 연령: 8세 이상 / 인원: 2 ~5명"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "스플렌더",
+    "티켓 투 라이드: 유럽"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "꼬치의 달인",
+    "도블 포켓몬",
+    "햄버거 타이쿤",
+    "우노",
+    "루미큐브",
+    "달무티"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "스플렌더",
+    "우노",
+    "로보77",
+    "젠가",
+    "루미큐브",
+    "우봉고",
+    "카탄",
+    "딕싯",
+    "다빈치 코드",
+    "텔레스트레이션",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "다빈치 코드",
+    "할리갈리 컵스",
+    "할리갈리",
+    "루미큐브",
+    "스플렌더",
+    "카르카손",
+    "딕싯",
+    "코드네임",
+    "팬데믹"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "다빈치 코드",
+    "우봉고",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 그림 찾기·순발력 게임. 여러 명이 빠르게 즐기기 좋아요. 2~8명, 만 6세 이상 으로 안내돼 있어요. (mohazi.net)"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 다빈치 코드 — 숫자 타일을 보고 상대의 숫자를 추리해요. 차분하게 머리 쓰는 게임을 좋아한다면 추천! 2~4명, 만 7세 이상 으로 안내돼요. (boardm.co.kr)"
+    },
+    {
+     "game": "우봉고",
+     "min": 1,
+     "max": 4,
+     "quote": "- 우봉고 — 퍼즐 조각을 맞추는 공간 퍼즐 게임. 속도 경쟁을 곁들여서 여럿이 함께하기 좋아요. 미니판은 만 7세 이상, 1~4명 으로 안내돼 있어요. (prod.danawa.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "치킨 차차",
+    "셈셈 피자가게",
+    "우봉고",
+    "루미큐브",
+    "다빈치 코드",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "루미큐브",
+    "우봉고",
+    "도블",
+    "우노",
+    "원카드",
+    "텔레스트레이션"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "할리갈리",
+    "루미큐브",
+    "우봉고",
+    "할리갈리 컵스",
+    "러시아워"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 특징 : 차를 움직여서 탈출시키는 1인용 퍼즐 보드게임입니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 딜럭스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "우봉고",
+    "도블",
+    "우노",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "젠가",
+    "펭귄 얼음 깨기",
+    "러시아워 주니어",
+    "루핑루이",
+    "딕싯",
+    "블로커스",
+    "달무티",
+    "다빈치 코드",
+    "카탄 주니어",
+    "아웃폭스드",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "치킨 차차",
+    "도블 키즈",
+    "첫 과수원",
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "동물 위의 동물"
+   ],
+   "claims": [
+    {
+     "game": "동물 위의 동물",
+     "min": 2,
+     "max": 4,
+     "quote": "- 동물탑쌓기(Animal Upon Animal) — 동물 말을 차곡차곡 쌓는 게임이라 규칙 설명이 쉽고, 손으로 놓는 재미가 있어요. 2~4명, 4세 이상 권장입니다. (haba-play.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 딜럭스",
+    "징고",
+    "아웃폭스드",
+    "첫 과수원",
+    "서펜티나",
+    "쏙쏙 키재기 벌레",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "징고",
+    "도블",
+    "아웃폭스드",
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "우노",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "스킵피티 | 퍼즐과 간단한 전략 | 2 ~ 4명 | 15분 이내 | 생각과 행동을 함께 연습하기"
+    },
+    {
+     "game": "스파팅톤",
+     "min": 1,
+     "max": 6,
+     "quote": "- 스파팅톤 유아 보드게임 숨은그림찾기 1인-6인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "러시아워 주니어",
+    "도블 키즈",
+    "젠가",
+    "코코너츠"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "치킨 차차",
+    "상어 아일랜드",
+    "할리갈리 주니어",
+    "첫 과수원",
+    "쏙쏙 키재기 벌레",
+    "아웃폭스드",
+    "펭귄 얼음 깨기",
+    "동물 위의 동물"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물",
+    "마이 퍼스트 카르카손",
+    "카르카손"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블",
+    "첫 과수원",
+    "치킨 차차",
+    "상어 아일랜드",
+    "할리갈리",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "징고",
+    "꼬마돼지 서커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "티켓 투 라이드",
+    "코드네임",
+    "아줄",
+    "스플렌더",
+    "할리갈리",
+    "패치워크",
+    "팬데믹"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "- 패치워크, 자이푸르, 오카피 등이 2인용으로 인기가 많습니다. 자이푸르는 빠른 템포의 카드 교역 게임으로 30분 내외라 짧게 즐기기 좋습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "젝스님트",
+    "달무티",
+    "러브레터",
+    "스플렌더",
+    "루미큐브",
+    "카르카손",
+    "코드네임",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "우봉고 미니",
+    "도블",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "원카드",
+    "할리갈리",
+    "다빈치 코드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "우노",
+    "루미큐브",
+    "스플렌더",
+    "우봉고",
+    "패치워크",
+    "햄버거 타이쿤",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "- 특징: 예쁜 천 조각 (테트리스 모양 )을 가져와 나만의 퀼트판을 채우는 2인용 명작."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "우노",
+    "할리갈리",
+    "다빈치 코드",
+    "스플렌더",
+    "루미큐브",
+    "스컬킹"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 특징: 2명부터 최대 10명까지 함께 즐길 수 있는 국민 카드 게임. 규칙이 매우 단순하여 누구나 3분 만에 배우고 시끌벅적하게 놀기 좋습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "1만 원대 | 우노 | 2명·10명 이상 | 7세 이상 | 가족용 카드게임"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 딜럭스",
+    "우노",
+    "원카드",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "상어 아일랜드",
+    "블로커스 듀오",
+    "카탄 주니어",
+    "블로커스",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "도블",
+    "도블 키즈",
+    "할리갈리",
+    "할리갈리 주니어",
+    "슬리핑 퀸즈",
+    "우봉고 미니",
+    "우봉고",
+    "텀블링 몽키"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "할리갈리 딜럭스",
+    "도블 포켓몬",
+    "로보77",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "도블 포켓몬",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 포켓몬 | 약 15,900원 | 만 6세 이상 , 2~8명. 카드에서 같은 그림을 빨리 찾는 방식이라 규칙 설명이 쉽고, 여러 명이 함께하기 편해요. (prod.danawa.com)"
+    },
+    {
+     "game": "로보77",
+     "min": 2,
+     "max": 8,
+     "quote": "로보77 | 약 9,000~1만 원 | 만 8세 이상 , 2~8명. 숫자를 더해 77을 넘기지 않는 게임이라 계산을 좋아하는 초등학생에게 잘 맞아요. (prod.danawa.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "다빈치 코드",
+    "우노",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "우노",
+    "원카드",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "할리갈리",
+    "스플렌더",
+    "도블 포켓몬",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기",
+    "도블",
+    "다빈치 코드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블",
+    "슬리핑 퀸즈",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "코코너츠",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "젠가",
+    "루미큐브",
+    "블로커스",
+    "스플렌더",
+    "카탄",
+    "우봉고 3D",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "google/gemini-3.6-flash",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "러시아워",
+    "블로커스",
+    "도블",
+    "다빈치 코드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "딕싯 키즈",
+    "딕싯",
+    "러시아워",
+    "킹도미노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "우봉고 3D",
+    "다빈치 코드",
+    "할리갈리",
+    "루미큐브",
+    "카르카손",
+    "젠가",
+    "우봉고 미니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "블로커스",
+    "우봉고",
+    "러시아워",
+    "쿼클",
+    "도블",
+    "치킨 차차",
+    "할리갈리",
+    "다빈치 코드",
+    "로보77",
+    "젝스님트",
+    "할리갈리 주니어"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "러시아워 | 논리력 / 문제해결 | 8세 이상 | 1인용 단계별 퍼즐"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "러시아워",
+    "쿼클",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 러시아워(Rush Hour) : 다른 차들에 가로막힌 주인공 빨간색 자동차를 밖으로 탈출시키는 1인용 보드게임입니다. 단계별 미션을 해결하며 공간지각력과 인과관계를 파악하는 논리적 사고력을 기를 수 있어 부모님들에게 인기가 높습니다. (추천 연령: 5세 이상)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "다빈치 코드"
+   ],
+   "claims": [
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "다빈치코드 | 숫자 추리·논리 | 7세 이상 | 2 ~ 4명 | 30분 이내"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-08",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "딕싯",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "아웃폭스드",
+    "카르카손",
+    "티켓 투 라이드",
+    "우노",
+    "카탄",
+    "스플렌더",
+    "타코 캣 고트 치즈 피자",
+    "코드네임",
+    "포비든 아일랜드"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- UNO : 7세 이상, 2~10명까지 가능합니다. 여러 세대가 함께 하기 좋고 가방에 넣어 다니기도 편합니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "다빈치 코드",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니",
+    "카르카손",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "코코너츠",
+    "러시아워",
+    "우봉고 3D",
+    "루미큐브",
+    "카르카손",
+    "티켓 투 라이드",
+    "킹도미노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "루미큐브",
+    "다빈치 코드",
+    "스플렌더",
+    "팬데믹",
+    "로보77",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "루핑루이",
+    "루미큐브",
+    "스플렌더",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "햄버거 타이쿤",
+    "타코 캣 고트 치즈 피자",
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "햄버거 타이쿤"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우봉고",
+    "스플렌더",
+    "카탄",
+    "루미큐브",
+    "딕싯",
+    "우노",
+    "로보77",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 컵스",
+    "도블",
+    "우봉고 미니",
+    "우봉고",
+    "다빈치 코드",
+    "루미큐브",
+    "스플렌더",
+    "로보77",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "다빈치 코드",
+    "블로커스",
+    "우봉고",
+    "티켓 투 라이드"
+   ],
+   "claims": [
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 블로커스 — 도형 조각을 판에 놓으며 공간을 차지하는 게임. 규칙은 간단하지만 어디에 놓을지 고민하는 재미가 있어요. 만 7세 이상, 2~4명, 약 30분 이에요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "블로커스",
+    "우봉고",
+    "딕싯",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "다빈치 코드",
+    "블로커스",
+    "할리갈리",
+    "킹도미노",
+    "뱅",
+    "치킨 차차",
+    "팬데믹",
+    "라비린스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우봉고",
+    "다빈치 코드",
+    "블로커스",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 컵스",
+    "꼬치의 달인",
+    "로보77",
+    "우봉고",
+    "러시아워"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "젠가",
+    "펭귄 얼음 깨기",
+    "딕싯",
+    "아웃폭스드",
+    "우봉고",
+    "러시아워 주니어",
+    "루미큐브",
+    "라비린스",
+    "루핑루이"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "할리갈리 컵스",
+    "할리갈리",
+    "치킨 차차",
+    "도블 키즈",
+    "펭귄 얼음 깨기",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "꼬마돼지 서커스",
+    "징고",
+    "마이 퍼스트 카르카손"
+   ],
+   "claims": [
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 꼬마돼지 서커스 — 주사위로 돼지를 움직이고, 다른 돼지 등에 올라타기도 해요. 규칙이 쉽고 돼지 말을 쌓는 재미도 있어 처음 시작하기 좋아요. 2~7명, 만 4세 이상 . (koreaboardgames.com)"
+    },
+    {
+     "game": "징고",
+     "min": 2,
+     "max": 6,
+     "quote": "- 징고 — 그림 타일을 뽑아 내 판의 그림과 맞추는 게임이에요. 그림 찾기나 타일 뽑기를 좋아하는 아이에게 잘 맞아요. 2~6명, 만 4세 이상 . (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "펭귄 얼음 깨기",
+    "루핑루이",
+    "징고",
+    "도블",
+    "첫 과수원",
+    "치킨 차차",
+    "원카드",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "텀블링 몽키",
+    "루핑루이",
+    "징고",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스파팅톤",
+     "min": 1,
+     "max": 6,
+     "quote": "- 스파팅톤 유아 보드게임 숨은그림찾기 1인-6인"
+    },
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블 키즈",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "할리갈리 주니어",
+    "할리갈리 컵스",
+    "도블",
+    "할리갈리",
+    "쏙쏙 키재기 벌레",
+    "치킨 차차",
+    "상어 아일랜드",
+    "루핑루이",
+    "징고"
+   ],
+   "claims": [
+    {
+     "game": "쏙쏙 키재기 벌레",
+     "min": 2,
+     "max": 5,
+     "quote": "- 쏙쏙 키재기 벌레 : 4세 이상용이지만 4세 아이들이 무난하게 즐길 수 있다는 평이 있어요. 2~5명이 할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "젠가",
+    "징고",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "할리갈리 주니어",
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "도블",
+    "블로커스",
+    "징고"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 주니어",
+     "min": 2,
+     "max": 4,
+     "quote": "할리갈리 주니어 | 4세 이상 | 2 ~ 4명 | 약 15분 | 같은 그림 찾기, 종 치기 | 그림을 빨리 알아보는 4세"
+    },
+    {
+     "game": "서펜티나",
+     "min": 2,
+     "max": 5,
+     "quote": "서펜티나 | 4세 이상 | 2 ~ 5명 | 확인 필요 | 색깔 연결, 뱀 만들기 | 색깔 맞추기를 좋아하는 아이"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "펭귄 얼음 깨기",
+    "루핑루이",
+    "서펜티나"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "카탄",
+    "아줄",
+    "스플렌더",
+    "티켓 투 라이드",
+    "패치워크",
+    "할리갈리",
+    "다빈치 코드",
+    "코드네임",
+    "루미큐브",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "다빈치 코드",
+    "코드네임",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "타코 캣 고트 치즈 피자",
+    "스플렌더",
+    "러브레터"
+   ],
+   "claims": [
+    {
+     "game": "타코 캣 고트 치즈 피자",
+     "min": 2,
+     "max": 8,
+     "quote": "- 타코 캣 고트 치즈 피자 — 2~8명, 약 15분. 규칙이 간단하고 여러 명이 가볍게 놀기 좋아요. 현재 검색가 약 1만 2천 원대 예요. (m.popcone.co.kr)"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스플렌더 — 2~4명, 약 30분. 배우기는 쉽지만 전략성이 있어 반복해서 하기 좋아요. 검색가가 약 2만 7천 원대 로 확인돼요. (boardgamegeek.com)"
+    },
+    {
+     "game": "러브레터",
+     "min": 2,
+     "max": 6,
+     "quote": "- 러브레터 — 2~6명, 짧은 카드게임을 원할 때 괜찮아요. 현재 검색가 약 2만 7천 원대 예요. (catalog.11st.co.kr)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": false,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "우노",
+    "루미큐브",
+    "카르카손",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "다빈치 코드",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "스컬킹",
+     "min": 2,
+     "max": 6,
+     "quote": "- 인원: 2~6명"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원: 2~4명"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원: 2~4명"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원: 2~4명"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "루핑루이",
+    "도블",
+    "햄버거 타이쿤",
+    "꼬치의 달인",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "햄버거 타이쿤",
+     "min": 2,
+     "max": 2,
+     "quote": "3만 원대 | 햄버거 타이쿤 | 31,200원 | 2인용 빠른 진행 게임"
+    },
+    {
+     "game": "꼬치의 달인",
+     "min": 2,
+     "max": 4,
+     "quote": "2 ~ 4명 | 6세 이상 | 꼬치의달인 | 15분 이내"
+    },
+    {
+     "game": "햄버거 타이쿤",
+     "min": 2,
+     "max": 4,
+     "quote": "2 ~ 4명 | 6세 이상 | 햄버거 타이쿤 | 15분 이내"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "2 ~ 8명 | 6세 이상 | 도블 | 15분 이내"
+    },
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "2 ~ 4명 | 5세 이상 | 루핑루이 | 15분 이내"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "2 ~ 10명 이상 | 7세 이상 | 우노 | 30분 이내"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "2 ~ 4명 | 8세 이상 | 루미큐브 클래식 | 30분 이내"
+    },
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "여러 명이 함께하는 카드 게임을 찾는다면 활용도가 높습니다. 최대 10명 이상까지 참여할 수 있고 , 일곱 살 이상부터 이용할 수 있어 가족 모임이나 친구들과의 자리에도 잘 맞아요. [6]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "원카드",
+    "햄버거 타이쿤",
+    "달무티"
+   ],
+   "claims": [
+    {
+     "game": "햄버거 타이쿤",
+     "min": 2,
+     "max": 3,
+     "quote": "'햄버거 타이쿤'은 27,300원대의 가격으로 가족이 함께 즐기기 좋으며, 2 ~ 3인 플레이 시 재미가 높습니다.[9]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "펭귄 얼음 깨기",
+    "루핑루이",
+    "다빈치 코드",
+    "셈셈 피자가게",
+    "도블",
+    "상어 아일랜드",
+    "동물 위의 동물"
+   ],
+   "claims": [
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "- 루핑루이 : 만 5세 이상, 2~4명, 10분으로 짧게 즐길 수 있습니다. 가격 정보는 찾지 못했습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "도블",
+    "우노",
+    "펭귄 얼음 깨기",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우노",
+    "우봉고 미니",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 카드게임 | 약 15,170원 (상품 12,170원+배송비 3,000원) | 만 7세 이상, 2~10명. 규칙이 간단하고 여러 명이 함께하기 좋아요. (minishop.gmarket.co.kr)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "원카드",
+    "러시아워 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "달무티",
+    "루미큐브",
+    "다빈치 코드",
+    "루핑루이",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우노",
+    "서펜티나",
+    "사보타지"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "최소 2명부터 최대 10명 이상까지 참여할 수 있어 많은 인원이 모였을 때 유리 해요. 카드 규칙을 익히며 오래 즐길 수 있지만, 실제 난이도는 아이의 규칙 이해력에 따라 달라질 수 있습니다. [2]"
+    },
+    {
+     "game": "서펜티나",
+     "min": 2,
+     "max": 5,
+     "quote": "서펜티나 | 4세 이상 | 2 ~ 5명 | 15분 이내 | 카드·가족형"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 6세 이상 | 2 ~ 8명 | 15분 이내 | 관찰·스피드"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 6세 이상 | 2 ~ 6명 | 15분 이내 | 반응·경쟁"
+    },
+    {
+     "game": "사보타지",
+     "min": 3,
+     "max": 9,
+     "quote": "사보타지 | 8세 이상 | 3 ~ 9명 | 30분 이내 | 전략·역할·카드"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기",
+    "원카드",
+    "도블",
+    "다빈치 코드",
+    "루미큐브",
+    "꼬치의 달인"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "징고",
+    "도블",
+    "루미큐브",
+    "카탄",
+    "스플렌더",
+    "우봉고 3D",
+    "티켓 투 라이드: 퍼스트 저니",
+    "티켓 투 라이드",
+    "딕싯",
+    "팬데믹",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "블로커스",
+    "러시아워",
+    "할리갈리 컵스",
+    "할리갈리",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "러시아워 주니어",
+    "러시아워",
+    "딕싯 키즈",
+    "딕싯",
+    "티켓 투 라이드: 퍼스트 저니",
+    "킹도미노"
+   ],
+   "claims": [
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "티켓 투 라이드: 첫 여정 | 6세 이상 | 기차 노선을 연결하는 게임. 경로를 계획하고 선택하는 재미가 있어요. 공식 안내 기준 2–4명, 약 15–30분입니다. (daysofwonder.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "젠가",
+    "할리갈리",
+    "우봉고",
+    "러시아워 주니어",
+    "루핑루이",
+    "펭귄 얼음 깨기",
+    "카르카손",
+    "루미큐브",
+    "코코너츠"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "루미큐브",
+    "블로커스",
+    "할리갈리",
+    "치킨 차차",
+    "꼬마돼지 서커스",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "블로커스",
+    "우봉고",
+    "러시아워",
+    "다빈치 코드"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 특징: 초급부터 전문가 단계까지 점진적으로 난이도가 올라가는 1인용 두뇌 퍼즐로 집중력 향상에 좋습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-15",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "딕싯",
+    "우봉고",
+    "코코너츠"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "우노",
+    "카르카손",
+    "포비든 아일랜드",
+    "팬데믹",
+    "티켓 투 라이드",
+    "킹도미노",
+    "카탄",
+    "타코 캣 고트 치즈 피자",
+    "코드네임"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 우노 : 가장 무난한 카드 게임입니다. 2~10명, 7세 이상이며 가방에 쏙 들어가 여행이나 외식 때도 좋습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "다빈치 코드",
+    "할리갈리",
+    "우봉고",
+    "스플렌더",
+    "딕싯",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "티켓 투 라이드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "젠가",
+    "할리갈리",
+    "블로커스",
+    "우노",
+    "티켓 투 라이드",
+    "팬데믹"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "티켓 투 라이드",
+    "루미큐브",
+    "할리갈리",
+    "치킨 차차",
+    "딕싯",
+    "팬데믹"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원/연령: 2 ~4명 (8세 이상 )"
+    },
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "- 인원/연령: 2 ~5명 (8세 이상 )"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원/연령: 2 ~4명 (7세 이상 )"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 인원/연령: 2 ~6명 (6세 이상 )"
+    },
+    {
+     "game": "치킨 차차",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원/연령: 2 ~4명 (4세 이상 )"
+    },
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 6,
+     "quote": "- 인원/연령: 3 ~6명 (8세 이상 )"
+    },
+    {
+     "game": "팬데믹",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원/연령: 2 ~4명 (8세 이상 )"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "블로커스",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 연령 및 인원 : 만 4~6세 이상, 2~4명 플레이 가능."
+    },
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 연령 및 인원 : 만 7세 이상, 2~4명 플레이 가능."
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 연령 및 인원 : 만 8세 이상, 2~4명 플레이 가능."
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 연령 및 인원 : 만 10세 이상, 2~4명 플레이 가능."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "꼬치의 달인",
+    "루핑루이",
+    "햄버거 타이쿤",
+    "다빈치 코드",
+    "우노",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "슬리핑 퀸즈"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "루미큐브",
+    "우봉고",
+    "우노",
+    "스플렌더",
+    "카탄",
+    "딕싯",
+    "카탄 주니어",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "할리갈리",
+    "다빈치 코드",
+    "카탄 주니어",
+    "카탄",
+    "루미큐브",
+    "딕싯",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우봉고",
+    "다빈치 코드",
+    "블로커스",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 만 6세 이상, 2~8명, 약 15분. 그림 속 같은 모양을 빨리 찾는 게임이라 규칙 설명이 짧고, 여럿이 함께하기 좋아요. (koreaboardgames.com)"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 다빈치 코드 — 숫자 타일을 보고 상대 숫자를 추리하는 게임. 만 7세 이상, 2~4명, 약 15분이라 저학년 후반부터 고학년까지 두루 하기 좋아요. (koreaboardgames.com)"
+    },
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 블로커스 — 내 타일을 최대한 많이 놓는 공간 전략 게임. 규칙은 간단하지만 자리 잡기가 은근히 고민돼요. 만 7세 이상, 2~4명으로 안내돼 있어요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우봉고",
+    "루미큐브",
+    "블로커스",
+    "딕싯",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "루핑루이",
+    "루미큐브",
+    "블로커스",
+    "슬리핑 퀸즈",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루핑루이",
+    "우봉고",
+    "다빈치 코드",
+    "루미큐브",
+    "라비린스",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우노",
+    "루미큐브",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 컵스",
+    "루미큐브",
+    "카르카손",
+    "다빈치 코드",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "젠가",
+    "펭귄 얼음 깨기",
+    "딕싯",
+    "블로커스",
+    "달무티",
+    "루미큐브",
+    "우노",
+    "라비린스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블 키즈",
+    "퍼니 버니",
+    "펭귄 얼음 깨기",
+    "아웃폭스드",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "징고",
+    "퍼니 버니",
+    "텀블링 몽키"
+   ],
+   "claims": [
+    {
+     "game": "징고",
+     "min": 2,
+     "max": 6,
+     "quote": "- 징고 — 그림 빙고처럼 같은 그림을 찾아 가져오는 게임. 규칙이 간단해서 첫 보드게임으로 좋아요. 2~6명 . (koreaboardgames.com)"
+    },
+    {
+     "game": "퍼니 버니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 퍼니 버니 — 토끼를 움직여 결승점까지 가는 레이스 게임. 길에 구멍이 생기는 변수가 있어 어른도 같이 재미있게 할 수 있어요. 2~4명 . (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "킹도미노",
+    "도블",
+    "우노",
+    "아웃폭스드",
+    "동물 위의 동물",
+    "카르카손",
+    "티켓 투 라이드",
+    "티켓 투 라이드: 퍼스트 저니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "펭귄 얼음 깨기",
+    "도블",
+    "징고",
+    "치킨 차차",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블",
+    "치킨 차차",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 주니어",
+     "min": 2,
+     "max": 4,
+     "quote": "- 특징: 2~4인 플레이, 약 15분 소요, 종 치는 재미가 뛰어납니다."
+    },
+    {
+     "game": "치킨 차차",
+     "min": 2,
+     "max": 4,
+     "quote": "- 특징: 코리아보드게임즈 기준 만 4세 이상 권장, 2~4인용이며 귀여운 나무 말이 특징입니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스파팅톤",
+     "min": 1,
+     "max": 6,
+     "quote": "- 스파팅톤 유아 보드게임 숨은그림찾기 1인-6인"
+    },
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블 키즈",
+    "젠가",
+    "러시아워 주니어",
+    "스파팅톤"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "할리갈리 컵스",
+    "치킨 차차",
+    "상어 아일랜드",
+    "할리갈리",
+    "도블",
+    "펭귄 얼음 깨기",
+    "쏙쏙 키재기 벌레",
+    "루핑루이",
+    "젠가"
+   ],
+   "claims": [
+    {
+     "game": "쏙쏙 키재기 벌레",
+     "min": 2,
+     "max": 5,
+     "quote": "- 쏙쏙 키재기 벌레 : 벌레를 뽑고 길이를 비교하는 활동을 통해 아이들이 숫자 및 간단한 계산에 익숙해지도록 돕는 게임입니다. 대상은 4세 이상, 2~5명입니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "펭귄 얼음 깨기",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "꼬마돼지 서커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "치킨 차차",
+    "할리갈리 주니어",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "징고",
+    "꼬마돼지 서커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "코코너츠"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "코드네임",
+    "티켓 투 라이드",
+    "아줄",
+    "스플렌더",
+    "카탄",
+    "러브레터",
+    "카르카손"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "로스트 시티",
+    "우노",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "젝스님트",
+    "우노",
+    "로스트 시티",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "원카드",
+    "할리갈리",
+    "다빈치 코드",
+    "루미큐브",
+    "스플렌더",
+    "러브레터",
+    "티켓 투 라이드",
+    "패치워크",
+    "카르카손"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "2인 플레이 패치워크 2인 전용, 15~30분 플레이 1"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "원카드",
+    "텀블링 몽키",
+    "킹도미노"
+   ],
+   "claims": [
+    {
+     "game": "러브레터",
+     "min": 2,
+     "max": 6,
+     "quote": "- 인원: 2 ~6명"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "보난자",
+    "러브레터"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "다빈치 코드",
+    "도블",
+    "루핑루이",
+    "햄버거 타이쿤",
+    "꼬치의 달인"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "카드를 사용하는 가족·어린이용 게임으로, 최소 인원은 2명이지만 최대 10명 이상까지 참여할 수 있어요. 많은 사람이 모였을 때 간단하게 즐기기 좋습니다. [5]"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "1만 원대 | 우노 | 2명 ~ 10명 이상 | 다인원 카드 게임"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "1만 원대 | 다빈치 코드 | 2명 ~ 4명 | 가족용 추리 게임"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "2만 원대 | 도블 | 2명 ~ 8명 | 카드 기반 순발력 게임"
+    },
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "2만 원대 | 루핑루이 | 2명 ~ 4명 | 스포츠 소재 가족 게임"
+    },
+    {
+     "game": "꼬치의 달인",
+     "min": 2,
+     "max": 4,
+     "quote": "3만 원대 | 꼬치의달인 | 2명 ~ 4명 | 퍼즐과 순발력 결합"
+    },
+    {
+     "game": "햄버거 타이쿤",
+     "min": 2,
+     "max": null,
+     "quote": "- 둘이서만 즐긴다면: 햄버거 타이쿤은 딱 2명용이고, 나머지 제품은 2명부터 플레이할 수 있습니다. [1, 2, 3, 4, 5, 6, 7]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "도블",
+    "셈셈 피자가게",
+    "달무티"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "다빈치 코드",
+    "우노",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "할리갈리 딜럭스",
+    "달무티",
+    "젝스님트",
+    "보난자",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 딜럭스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 할리갈리 딜럭스 — 약 19,200원, 만 6세 이상, 2~7명"
+    },
+    {
+     "game": "달무티",
+     "min": 4,
+     "max": 8,
+     "quote": "- 달무티 — 약 13,700원, 만 8세 이상, 4~8명"
+    },
+    {
+     "game": "젝스님트",
+     "min": 2,
+     "max": 10,
+     "quote": "- 젝스님트 — 약 13,700원, 만 8세 이상, 2~10명"
+    },
+    {
+     "game": "보난자",
+     "min": 3,
+     "max": 5,
+     "quote": "- 보난자 — 약 12,670원, 만 10세 이상, 3~5명"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "우노",
+    "우봉고 미니",
+    "우봉고",
+    "꼬마돼지 서커스",
+    "상어 아일랜드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우노",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "서펜티나",
+    "우노",
+    "사보타지"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "- 많은 사람이 함께하는 카드 게임 을 원한다면 우노가 유리합니다. 7세 이상부터 10명 이상까지 참여할 수 있어요. [2]"
+    },
+    {
+     "game": "사보타지",
+     "min": 3,
+     "max": 9,
+     "quote": "- 역할을 나누고 전략을 짜는 게임 을 선호한다면 사보타지가 어울립니다. 8세 이상부터 3명에서 9명까지 플레이할 수 있어요. [6]"
+    },
+    {
+     "game": "서펜티나",
+     "min": 2,
+     "max": 5,
+     "quote": "서펜티나 | 4세 이상 | 2 ~ 5명 | 15분 이내 | 카드"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 | 7세 이상 | 2 ~ 10명 이상 | 30분 이내 | 카드"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기",
+    "원카드",
+    "도블",
+    "다빈치 코드",
+    "루미큐브",
+    "꼬치의 달인"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "블로커스",
+    "쿼클",
+    "루미큐브",
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니",
+    "티켓 투 라이드",
+    "딕싯",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "러시아워",
+    "우봉고",
+    "루미큐브",
+    "쿼클"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "딕싯 키즈",
+    "블로커스",
+    "우봉고"
+   ],
+   "claims": [
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "7세 이상 | 블로커스 | 도형 조각을 어디에 놓을지 고민하며 공간·배치 전략을 연습하기 좋아요. 2~4명이 할 수 있어요. (shop.mattel.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "도블",
+    "딕싯",
+    "루미큐브",
+    "러시아워",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "러시아워",
+    "루미큐브",
+    "다빈치 코드",
+    "딕싯",
+    "할리갈리",
+    "젠가"
+   ],
+   "claims": [
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 특징: 주차장처럼 뒤엉킨 자동차 퍼즐 속에서 내 빨간색 차를 탈출시키는 1인용 (혹은 협력 ) 퍼즐 게임입니다. 난이도별 카드가 있어 아이의 수준에 맞춰 단계적으로 창의적 해결법을 찾게 만듭니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "우봉고",
+    "우봉고 3D",
+    "우봉고 미니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-22",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "딕싯",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "도블",
+    "할리갈리",
+    "우노",
+    "타코 캣 고트 치즈 피자",
+    "카르카손",
+    "티켓 투 라이드",
+    "스플렌더",
+    "카탄",
+    "아줄",
+    "코드네임",
+    "팬데믹"
+   ],
+   "claims": [
+    {
+     "game": "아웃폭스드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 여우와 탐정(아웃폭스드) : 4세 이상, 2~4명, 20~30분입니다. 모두가 한편이 되어 도망치는 여우를 잡는 협동 추리 게임이라 승패로 다투지 않아 경쟁을 싫어하는 아이에게 좋습니다."
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 : 6세 이상, 2~8명, 15분입니다. 같은 그림 찾기 게임이라 규칙 설명이 거의 필요 없습니다."
+    },
+    {
+     "game": "카르카손",
+     "min": 2,
+     "max": 5,
+     "quote": "- 카르카손 : 7세 이상, 2~5명, 35분입니다. 타일을 이어 붙여 도시와 길을 만드는 게임으로, 전략 게임 입문용으로 좋습니다."
+    },
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "- 티켓 투 라이드 : 8세 이상, 2~5명, 30~60분입니다. 규칙이 복잡하지 않으면서도 다음 수를 계산하는 재미가 있다는 평이 많습니다. 해외 리뷰에서도 가족용 1순위로 꼽힙니다."
+    },
+    {
+     "game": "카탄",
+     "min": 3,
+     "max": 4,
+     "quote": "- 카탄 : 10세 이상, 3~4명, 75분입니다. 자원을 모아 마을과 도시를 짓는 무역 게임으로 보드게임 입문작으로 가장 많이 꼽힌다."
+    },
+    {
+     "game": "아줄",
+     "min": 2,
+     "max": 4,
+     "quote": "- 아줄 : 8세 이상, 2~4명, 30~45분입니다. 타일을 모아 무늬를 완성하는 게임입니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "동물 위의 동물",
+    "다빈치 코드",
+    "우봉고",
+    "할리갈리",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "꼬마돼지 서커스",
+    "퍼니 버니",
+    "도블",
+    "티켓 투 라이드: 퍼스트 저니",
+    "루미큐브",
+    "할리갈리 딜럭스",
+    "딕싯",
+    "텔레스트레이션"
+   ],
+   "claims": [
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 미취학 아이와 가볍게: 꼬마돼지 서커스 — 주사위를 굴리고 돼지 말을 움직이는 방식이라 규칙이 간단하고, 2~7명이 함께할 수 있어요. 퍼니 버니 도 토끼를 움직이는 재미가 있어 아이와 어른이 같이 하기 좋습니다. (koreaboardgames.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 가족끼리 협력·경쟁을 함께: 티켓 투 라이드: 첫 여행 — 기차 노선을 연결하는 입문용 게임입니다. 6세 이상, 2~4명, 약 15~30분으로 안내돼 있어요. (cdn.svc.asmodee.net)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "킹도미노",
+    "스플렌더",
+    "카르카손",
+    "텔레스트레이션",
+    "코드네임"
+   ],
+   "claims": [
+    {
+     "game": "코드네임",
+     "min": 4,
+     "max": 8,
+     "quote": "- 코드네임 (4~8인) 단어 연상 팀 대결 게임. 스파이마스터가 하나의 힌트로 여러 단어를 연결해야 해 소통·추리가 자연스럽게 생김 1 ."
+    },
+    {
+     "game": "킹도미노",
+     "min": 2,
+     "max": 4,
+     "quote": "- 킹도미노 (2~4인) 빠르고 직관적이며 아이 포함 가족 플레이에 최적 1 ."
+    },
+    {
+     "game": "텔레스트레이션",
+     "min": 4,
+     "max": 8,
+     "quote": "텔레스트레이션 4~8인 30분 하 폭소 보장, 그림 못 그려도 OK"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "스플렌더 2~4인 30분 중 전략 입문용"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "루미큐브",
+    "다빈치 코드",
+    "아웃폭스드",
+    "할리갈리",
+    "동물 위의 동물"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "스플렌더 (Splendor ) | 10세 이상 (초등 저학년 이상 ) | 2 ~4명 | 보석 카드를 모아 점수를 얻는 스테디셀러 전략 게임으로, 규칙이 단순해 배우기 쉽고 어른도 치열하게 경쟁할 수 있습니다."
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "루미큐브 (Rummikub ) | 6세 이상 | 2 ~4명 | 숫자를 조합해 족보를 만드는 타일 게임으로, 수 (數 ) 감각과 규칙 이해를 돕고 전 연령이 함께 즐기기 좋습니다."
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "다빈치 코드 (Da Vinci Code ) | 7세 이상 | 2 ~4명 | 상대방의 숫자 암호를 추리해 맞히는 마인드 스토밍 추리 게임으로, 긴장감과 몰입도가 높습니다."
+    },
+    {
+     "game": "아웃폭스드",
+     "min": 2,
+     "max": 4,
+     "quote": "아웃폭스드 (Outfoxed ! ) | 5세 이상 | 2 ~4명 | 협동하여 범인인 여우를 찾아내는 협동형 추리 게임으로, 아이와 부모가 편싸움 없이 힘을 합쳐 클리어할 수 있습니다."
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 4,
+     "quote": "할리갈리 (Halli Galli ) | 6세 이상 | 2 ~4명 | 과일 5개가 보이먼 먼저 종을 치는 반응속도 게임으로, 순발력과 집중력을 기르며 짧은 시간 안에 신나게 즐길 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 컵스",
+    "우노",
+    "스플렌더",
+    "라비린스"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 컵스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스펙 및 특징 : 만 6세 이상, 2~4인 플레이가 가능하며 직관적인 규칙 덕분에 남녀노소 금방 적응합니다."
+    },
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "- 스펙 및 특징 : 만 6세 이상, 최대 10명까지 참여할 수 있어 대가족 모임이나 여행 시 휴대하기 좋습니다."
+    },
+    {
+     "game": "라비린스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스펙 및 특징 : 만 7세 이상, 2~4인 플레이 가능하며 평균 20~30분 내외로 깔끔하게 한 판을 즐길 수 있습니다."
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스펙 및 특징 : 만 10세 이상, 2~4인용이며 규칙은 간단하지만 깊이 있는 전략 싸움이 가능해 부모님들도 매우 좋아합니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "슬리핑 퀸즈"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "루미큐브",
+    "우봉고",
+    "다빈치 코드",
+    "도블",
+    "스플렌더",
+    "카탄 주니어",
+    "우노",
+    "원카드",
+    "젠가",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "치킨 차차",
+    "스플렌더",
+    "다빈치 코드",
+    "로스트 시티",
+    "딕싯",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "우노",
+    "루미큐브",
+    "우봉고",
+    "딕싯 키즈"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 그림을 빠르게 찾아내는 관찰력 게임. 규칙이 간단해 온 가족이 가볍게 하기 좋아요. 만 6세 이상, 2~8명, 약 15분 이에요. (koreaboardgames.com)"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 우노 — 색이나 숫자를 맞춰 카드를 먼저 털어내는 게임. 인원이 많을 때 특히 편해요. 만 7세 이상, 2~10명, 약 20분 이에요. (koreaboardgames.com)"
+    },
+    {
+     "game": "우봉고",
+     "min": 1,
+     "max": 4,
+     "quote": "- 우봉고 — 제한 시간 안에 퍼즐 조각으로 판을 채우는 게임. 퍼즐이나 도형 맞추기를 좋아하는 아이에게 잘 맞아요. 만 8세 이상, 1~4명, 약 25분 이에요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "우봉고",
+    "블로커스",
+    "딕싯",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "타코 캣 고트 치즈 피자",
+    "우노",
+    "원카드",
+    "다빈치 코드",
+    "루미큐브",
+    "로보77",
+    "우봉고",
+    "아웃폭스드",
+    "더 마인드",
+    "스플렌더",
+    "카르카손",
+    "동물 위의 동물"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "꼬치의 달인",
+    "다빈치 코드",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우봉고",
+    "블로커스",
+    "루미큐브",
+    "다빈치 코드",
+    "스플렌더",
+    "꼬치의 달인"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "루핑루이",
+    "펭귄 얼음 깨기",
+    "젠가",
+    "딕싯",
+    "우봉고",
+    "루미큐브",
+    "아웃폭스드"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블(Dobble/Spot It!) : 카드에서 같은 그림을 빨리 찾는 게임이에요. 한 추천 글은 5세 이상 권장, 2~8명이라고 소개해요. 어른도 같이 열심히 하게 된다는 후기가 있어요."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 주니어",
+    "할리갈리",
+    "치킨 차차",
+    "아웃폭스드",
+    "징고",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "꼬마돼지 서커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "징고",
+    "퍼니 버니",
+    "도블",
+    "아웃폭스드",
+    "텀블링 몽키",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루핑루이",
+    "펭귄 얼음 깨기",
+    "러시아워 주니어"
+   ],
+   "claims": [
+    {
+     "game": "러시아워 주니어",
+     "min": 1,
+     "max": 1,
+     "quote": "- 러시아워 주니어: 도로를 가로막고 있는 자동차와 트럭들을 앞뒤로 움직여 아이스크림 트럭이 탈출하도록 길을 열어주는 1인용 논리 퍼즐입니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "도블",
+    "할리갈리 주니어",
+    "루핑루이",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "펭귄 얼음 깨기",
+    "젠가",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 주니어",
+    "펭귄 얼음 깨기",
+    "쏙쏙 키재기 벌레",
+    "젠가",
+    "상어 아일랜드",
+    "치킨 차차"
+   ],
+   "claims": [
+    {
+     "game": "쏙쏙 키재기 벌레",
+     "min": 2,
+     "max": 5,
+     "quote": "벌레를 뽑고 길이를 비교하면서 숫자와 간단한 계산에 익숙해지도록 돕는 게임입니다. 2~5명이 할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "꼬마돼지 서커스"
+   ],
+   "claims": [
+    {
+     "game": "첫 과수원",
+     "min": 1,
+     "max": 4,
+     "quote": "- 첫 게임다운 협동 놀이: 퍼스트 오차드(First Orchard) — 만 2세부터, 1~4명, 약 10분. 커다란 과일 말을 따서 까마귀보다 먼저 수확하는 게임이라 색깔 맞추기와 차례 기다리기를 연습하기 좋아요. (habausa.com)"
+    },
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 4세쯤, 경쟁하는 재미도 괜찮다면: 꼬마돼지 서커스 — 만 4세 이상, 2~7명. 주사위를 굴려 돼지를 움직이고, 돼지 말을 포개는 재미가 있어요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "할리갈리 주니어",
+    "상어 아일랜드",
+    "첫 과수원",
+    "징고",
+    "도블",
+    "할리갈리",
+    "동물 위의 동물",
+    "도블 키즈",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "꼬마돼지 서커스",
+    "도블",
+    "첫 과수원",
+    "스파팅톤"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "치킨 차차"
+   ],
+   "claims": [
+    {
+     "game": "펭귄 얼음 깨기",
+     "min": 2,
+     "max": 4,
+     "quote": "- 주요 특징: 만 4세 이상 권장, 2~4인 플레이, 귀여운 닭 말과 깃털 뺏기 요소 포함."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "팬데믹",
+    "티켓 투 라이드",
+    "아줄",
+    "카탄",
+    "패치워크"
+   ],
+   "claims": [
+    {
+     "game": "카탄",
+     "min": 3,
+     "max": 4,
+     "quote": "- 카탄: 온 더 로드 : 2026년 출시된 휴대용 버전으로, 약 10달러 수준이며 3~4인, 15분 정도에 즐길 수 있습니다. 여행용으로 좋습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "러브레터",
+    "로스트 시티",
+    "보난자",
+    "루미큐브",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우노",
+    "다빈치 코드",
+    "보난자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "패치워크",
+    "아줄",
+    "텔레스트레이션",
+    "코드네임",
+    "킹도미노"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "- 패치워크 (Patchwork) — 2인 전용, 20분, 난이도 하 1"
+    },
+    {
+     "game": "아줄",
+     "min": 2,
+     "max": 4,
+     "quote": "- 아줄 (Azul) — 2~4인 가능, 시각적 만족감 높음 1"
+    },
+    {
+     "game": "텔레스트레이션",
+     "min": 4,
+     "max": 8,
+     "quote": "- 텔레스트레이션 (Telestrations) — 4~8인, 30분, 난이도 하 1"
+    },
+    {
+     "game": "코드네임",
+     "min": 4,
+     "max": 8,
+     "quote": "- 코드네임 (Codenames) — 4~8인, 15분, 난이도 하 1"
+    },
+    {
+     "game": "킹도미노",
+     "min": 2,
+     "max": 4,
+     "quote": "- 킹도미노 (Kingdomino) — 2~4인, 10분 완결 1"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "스플렌더 대결",
+    "스플렌더",
+    "다빈치 코드",
+    "코드네임",
+    "텔레스트레이션"
+   ],
+   "claims": [
+    {
+     "game": "러브레터",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원: 2 ~4명 (확장에 따라 인원수 변형 )"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 인원: 2 ~4명"
+    },
+    {
+     "game": "코드네임",
+     "min": 2,
+     "max": 8,
+     "quote": "- 인원: 2 ~8명 이상 (팀전 )"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "젝스님트",
+    "스플렌더",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "다빈치 코드",
+    "도블",
+    "뱅",
+    "루핑루이",
+    "햄버거 타이쿤",
+    "꼬치의 달인"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "12,000원대 | 우노 | 2 ~ 10명 이상 | 7세 이상 | 30분 이내"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "19,000원대 | 다빈치 코드 | 2 ~ 4명 | 7세 이상 | 30분 이내"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "20,000원대 | 도블 | 2 ~ 8명 | 6세 이상 | 15분 이내"
+    },
+    {
+     "game": "뱅",
+     "min": 4,
+     "max": 7,
+     "quote": "24,000원대 | 뱅 카드 | 4 ~ 7명 | 8세 이상 | 1시간 이내"
+    },
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "24,000원대 | 루핑루이 | 2 ~ 4명 | 5세 이상 | 15분 이내"
+    },
+    {
+     "game": "꼬치의 달인",
+     "min": 2,
+     "max": 4,
+     "quote": "32,000원대 | 꼬치의달인 | 2 ~ 4명 | 6세 이상 | 15분 이내"
+    },
+    {
+     "game": "우노",
+     "min": null,
+     "max": 10,
+     "quote": "우노는 7세 이상부터 10명 이상까지 이용할 수 있어 다양한 연령대의 모임에 활용하기 쉬워요. 폴링몽키는 3세 이상부터 15분 이내로 즐길 수 있고, 꼬치의달인은 6세 이상 2 ~ 4명 구성에 맞으며, 모두의 마블 메가 디럭스는 8세 이상 2 ~ 4명을 대상으로 합니다. [1, 3, 4, 10]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "달무티",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "다빈치 코드",
+    "루미큐브",
+    "루핑루이",
+    "펭귄 얼음 깨기",
+    "햄버거 타이쿤",
+    "블로커스 듀오",
+    "블로커스"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "- 우노(UNO) 카드게임 : 만 7세 이상, 2~10명, 20분 기준입니다. 같은 자료에서 정가 17,000원, 할인가 11,900원으로 소개됐습니다."
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 루미큐브 클래식 : 만 8세 이상, 2~4명 기준으로 어린이를 위한 게임으로 특히 추천된다고 합니다. 가격 정보는 검색 결과에 없었습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "다빈치 코드",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "서펜티나",
+    "꼬마돼지 서커스",
+    "도블",
+    "우노",
+    "할리갈리"
+   ],
+   "claims": [
+    {
+     "game": "서펜티나",
+     "min": 2,
+     "max": 5,
+     "quote": "서펜티나 | 만 4세+, 2~5명 | 9,000원 | 색깔·그림을 맞추며 쉽게 시작하고 싶은 어린아이. 짧고 규칙이 단순해요. (koreaboardgames.com)"
+    },
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "꼬마돼지 서커스 | 만 4세+, 2~7명 | 14,250원 | 주사위를 굴리고 돼지를 쌓는 손재주·운 게임. 여럿이 함께하기 좋아요. (koreaboardgames.com)"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 동물 | 만 4세+, 2~8명 | 16,500원 | 그림을 빠르게 찾아내는 순발력 게임. 가족이나 친구 여럿이 하기 좋아요. 배송비 포함 약 19,500원으로 예산에 들어옵니다. (koreaboardgames.com)"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 카드게임 | 만 7세+, 2~10명 | 12,750원 | 규칙 배우기 쉽고 인원이 많아도 즐기기 좋은 카드게임. (koreaboardgames.com)"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 만 6세+, 2~6명 | 약 16,500원 | 과일 개수를 세고 종을 치는 빠르고 시끌벅적한 게임. (gollara.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "우노",
+    "원카드",
+    "텀블링 몽키"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "달무티",
+    "우노",
+    "꼬마돼지 서커스",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "도블",
+    "할리갈리",
+    "다빈치 코드"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "많은 사람이 함께 즐길 수 있다는 점이 가장 큰 장점입니다. 2명부터 10명 이상까지 참여할 수 있어 가족 모임이나 또래 모임에 활용하기 좋아요. [3]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "꼬치의 달인",
+    "할리갈리",
+    "우노",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "루미큐브",
+    "쿼클",
+    "블로커스",
+    "도블",
+    "카탄",
+    "스플렌더",
+    "코드네임",
+    "딕싯",
+    "텔레스트레이션"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "우봉고",
+    "러시아워",
+    "쿼클",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물",
+    "쿼클",
+    "라비린스",
+    "러시아워"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "serpapi/bing-copilot",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "도블",
+    "할리갈리",
+    "루미큐브",
+    "러시아워",
+    "우봉고",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-mode",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "블로커스",
+    "러시아워",
+    "딕싯",
+    "다빈치 코드",
+    "쿼클",
+    "할리갈리",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "블로커스",
+    "라비린스",
+    "러시아워",
+    "다빈치 코드",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 대상: 7세 이상, 2~4인 플레이"
+    },
+    {
+     "game": "라비린스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 대상: 7세 이상, 2~4인 플레이"
+    },
+    {
+     "game": "러시아워",
+     "min": 1,
+     "max": 1,
+     "quote": "- 추천 대상: 8세 이상, 1인용 퍼즐 게임"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 추천 대상: 7세 이상, 2~4인 플레이"
+    },
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 8,
+     "quote": "- 추천 대상: 8세 이상, 3~8인 플레이"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-11-29",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "블로커스",
+    "루미큐브",
+    "스플렌더",
+    "카탄 주니어",
+    "딕싯",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "젠가",
+    "도블",
+    "쿼클",
+    "티켓 투 라이드",
+    "블로커스",
+    "카르카손",
+    "코드네임",
+    "카탄",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "티켓 투 라이드",
+     "min": 2,
+     "max": 5,
+     "quote": "- 티켓 투 라이드(Ticket to Ride) : 가족 게임으로 가장 많이 추천되는 게임입니다. 8세 이상, 2~5인용이고, 규칙이 쉬우면서도 전략 요소가 있어 어른도 함께 즐길 수 있습니다."
+    },
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 블로커스(Blokus) : 7세 이상, 2~4인이 가능하고 어린 아이에게 좋은 선택입니다."
+    },
+    {
+     "game": "카르카손",
+     "min": 2,
+     "max": 5,
+     "quote": "- 카르카손(Carcassonne) : 7세 이상, 2~5인, 타일을 놓아 지역을 만드는 게임입니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "꼬치의 달인",
+    "코코너츠",
+    "루미큐브",
+    "우봉고",
+    "다빈치 코드",
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "도블",
+    "티켓 투 라이드: 유령 열차",
+    "우봉고",
+    "티켓 투 라이드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "도블",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "루미큐브",
+    "우봉고",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "쿼클",
+    "타코 캣 고트 치즈 피자",
+    "원카드",
+    "사보타지"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "쿼클",
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "젠가",
+    "블로커스",
+    "루미큐브",
+    "카탄 주니어",
+    "카탄",
+    "딕싯",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우봉고",
+    "다빈치 코드",
+    "스플렌더",
+    "로스트 시티",
+    "딕싯",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "라비린스 주니어",
+    "다빈치 코드",
+    "티켓 투 라이드: 유령 열차",
+    "우봉고 미니"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 만 6세 이상, 2~8명, 약 15분. 카드에서 같은 그림을 빨리 찾는 순발력 게임이라 설명이 아주 간단해요. 단, 빠른 게임을 부담스러워하는 아이라면 다른 게임이 더 잘 맞을 수 있어요. (boardgamemate.com)"
+    },
+    {
+     "game": "라비린스 주니어",
+     "min": 2,
+     "max": 4,
+     "quote": "- 라비린스 주니어 — 만 4세 이상, 2~4명, 약 15분. 미로를 바꿔가며 보물을 찾는 게임이라 저학년도 함께하기 좋아요. (koreaboardgames.com)"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 다빈치 코드 — 만 7세 이상, 2~4명. 숫자 타일을 놓고 상대의 숫자와 순서를 추리해요. 생각하는 게임을 좋아하는 아이라면 추천해요. (lib.paju.go.kr)"
+    },
+    {
+     "game": "티켓 투 라이드: 유령 열차",
+     "min": 2,
+     "max": 4,
+     "quote": "- 티켓 투 라이드: 유령 열차 — 만 6세 이상, 2~4명, 15~30분. 기차 노선을 연결하는 게임으로, 목적지를 잇는 재미가 있고 점수 계산도 간편한 편이에요. (koreaboardgames.com)"
+    },
+    {
+     "game": "우봉고 미니",
+     "min": 1,
+     "max": 4,
+     "quote": "- 우봉고 미니 — 만 7세 이상, 1~4명, 약 15분. 퍼즐 조각으로 빈칸을 채우는 게임이라 퍼즐을 좋아하는 아이에게 잘 맞아요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "스플렌더",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 전 학년 (저학년 강추) 2~6명 약 10~20분 순발력, 빠른 덧셈"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "루미큐브 중학년~고학년 2~4명 약 20분 수 배열, 패턴 인식"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "스플렌더 고학년 2~4명 약 30분 자원 관리, 전략 설계"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "스플렌더 는 보석을 모아 카드를 사 나가는 게임으로, 8세 이상 2 ~ 4명이 즐길 수 있어요. 어떤 카드를 먼저 살지, 어떤 보석을 모을지 고민하는 재미가 있어 고학년 아이와 함께하기 좋습니다. [5, 6]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블",
+    "우노",
+    "쿼클",
+    "블로커스",
+    "할리갈리",
+    "꼬치의 달인",
+    "다빈치 코드",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "우노",
+    "동물 위의 동물",
+    "젠가",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "할리갈리 주니어",
+    "할리갈리",
+    "아웃폭스드",
+    "징고",
+    "펭귄 얼음 깨기",
+    "꼬치의 달인"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "꼬마돼지 서커스",
+    "징고",
+    "퍼니 버니"
+   ],
+   "claims": [
+    {
+     "game": "첫 과수원",
+     "min": 1,
+     "max": 4,
+     "quote": "- 첫 과수원 — 다 같이 과일을 따서 까마귀보다 먼저 수확하는 협력 게임이에요. 지는 아이가 속상해하거나 보드게임이 처음이면 특히 좋아요. 1~4명, 약 10분, 2세 이상이에요. (cdn.svc.asmodee.net)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "텀블링 몽키",
+    "우노",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스파팅톤",
+    "루미큐브",
+    "러시아워 주니어",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "도블 키즈",
+    "펭귄 얼음 깨기",
+    "러시아워 주니어",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "쏙쏙 키재기 벌레",
+    "펭귄 얼음 깨기",
+    "상어 아일랜드",
+    "할리갈리 주니어",
+    "징고",
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "동물 위의 동물",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "코코너츠",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "스플렌더",
+    "아줄",
+    "블로커스",
+    "팬데믹",
+    "카탄",
+    "티켓 투 라이드"
+   ],
+   "claims": [
+    {
+     "game": "카탄",
+     "min": 3,
+     "max": 4,
+     "quote": "- 카탄 온 더 로드(CATAN: On the Road) : 카탄의 휴대용 버전으로, 약 10달러 정도로 3~4명이 15분 정도 즐길 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "달무티",
+    "다빈치 코드",
+    "로스트 시티",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "다빈치 코드",
+    "젝스님트",
+    "보난자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "스컬킹",
+    "다빈치 코드",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "도블",
+    "펭귄 얼음 깨기",
+    "달무티",
+    "셈셈 피자가게",
+    "상어 아일랜드",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "우노",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우노",
+    "할리갈리",
+    "도블",
+    "서펜티나",
+    "펭귄 얼음 깨기",
+    "우봉고 미니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 주니어",
+    "우노",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 덧셈 기초 및 순발력 향상 초등학생 이상 / 2~6명"
+    },
+    {
+     "game": "할리갈리 주니어",
+     "min": 2,
+     "max": 4,
+     "quote": "할리갈리 주니어 색깔 인지 및 직관적인 규칙 4세 이상 / 2~4명"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 카드게임 색상·숫자 매칭 및 특수 카드 전략 7세 이상 / 2~10명"
+    },
+    {
+     "game": "펭귄 얼음 깨기",
+     "min": 2,
+     "max": 4,
+     "quote": "펭귄 얼음 깨기 간단한 조작과 스릴 넘치는 균형 잡기 유아~초등 저학년 / 2~4명"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "사보타지",
+    "서펜티나",
+    "우노"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "6세 이상 이 즐길 수 있는 크리스마스 테마의 도블이에요. 2명부터 8명까지 함께할 수 있고, 한 판은 15분 이내로 즐길 수 있습니다. [9]"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "7세 이상 이 즐길 수 있는 카드 게임이에요. 2명부터 10명 이상까지 함께할 수 있고, 한 판은 30분 이내로 즐길 수 있습니다. [10]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우노",
+    "할리갈리 딜럭스",
+    "다빈치 코드",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 딜럭스",
+     "min": 2,
+     "max": 7,
+     "quote": "할리갈리 딜럭스 | 같은 과일 5개 모으면 종을 누르는 순발력 게임 | 6세 이상 / 2 ~ 7명 | 19,200원"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "러브레터"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "치킨 차차",
+    "코코너츠"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "쿼클",
+    "블로커스",
+    "아웃폭스드",
+    "카르카손",
+    "할리갈리",
+    "카탄",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 12,
+     "quote": "- Dixit(딕싯) : 그림 카드로 자기 생각을 표현하는 게임입니다. 3~12명의 플레이어가 참여할 수 있는 상상력과 표현력을 발달시키는 게임입니다. 다만 어린이에게는 다소 어렵게 느껴질 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "러시아워",
+    "쿼클"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "동물 위의 동물",
+    "아웃폭스드",
+    "딕싯 키즈",
+    "딕싯",
+    "라비린스",
+    "러시아워",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "라비린스",
+    "다빈치 코드",
+    "카르카손"
+   ],
+   "claims": [
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 8,
+     "quote": "딕싯 만 8세 이상 3~8명 약 30분 창의력, 상상력, 언어 표현"
+    },
+    {
+     "game": "라비린스",
+     "min": 2,
+     "max": 4,
+     "quote": "라비린스 만 8세 이상 2~4명 약 20분 공간 지각력, 길 찾기, 판단력"
+    },
+    {
+     "game": "카르카손",
+     "min": 2,
+     "max": 5,
+     "quote": "카르카손 만 7세 이상 2~5명 약 35분 공간 구성력, 전략적 계획"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "다빈치 코드 만 7세 이상 2~4명 약 15분 논리적 추리, 기억력, 수리 감각"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-06",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "스플렌더",
+    "카탄 주니어",
+    "우봉고",
+    "블로커스",
+    "할리갈리",
+    "딕싯",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "젠가",
+    "루미큐브",
+    "블로커스",
+    "아웃폭스드",
+    "카르카손",
+    "킹도미노",
+    "티켓 투 라이드",
+    "아줄",
+    "카탄",
+    "스플렌더",
+    "포비든 아일랜드",
+    "팬데믹",
+    "코드네임",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "블로커스",
+     "min": 2,
+     "max": 4,
+     "quote": "- 블로커스 : 7세 이상, 2~4명이 가능한 타일 게임입니다. Best for young kids: Blokus — ages 7+, 2–4 players"
+    },
+    {
+     "game": "카르카손",
+     "min": 2,
+     "max": 5,
+     "quote": "- 카르카손 : 타일을 이어 붙여 도시와 길을 만드는 게임으로 일곱 살부터 가능하고 2~5명이 할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "루미큐브",
+    "킹도미노",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "티켓 투 라이드: 퍼스트 저니",
+    "딕싯 키즈",
+    "우봉고",
+    "킹도미노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "티켓 투 라이드",
+    "루핑루이",
+    "달무티",
+    "포비든 아일랜드",
+    "카탄",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "도블",
+    "우노",
+    "할리갈리",
+    "달무티",
+    "다빈치 코드",
+    "텔레스트레이션",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "텔레스트레이션",
+     "min": 4,
+     "max": 8,
+     "quote": "8세 이상, 4 ~ 8명 이 30분 이내로 즐기는 퀴즈형 가족 게임이에요. 최소 인원이 4명이므로, 아이와 둘이서만 한다면 다른 후보가 더 잘 맞습니다. [9]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "쿼클",
+    "스파팅톤",
+    "우봉고",
+    "할리갈리",
+    "도블",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "펭귄 얼음 깨기",
+    "꼬치의 달인",
+    "루미큐브",
+    "스플렌더",
+    "다빈치 코드",
+    "딕싯",
+    "스컬킹",
+    "우노",
+    "원카드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "치킨 차차",
+    "스플렌더",
+    "다빈치 코드",
+    "로스트 시티",
+    "스컬킹",
+    "라비린스",
+    "코드네임"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "딕싯 키즈",
+    "티켓 투 라이드: 유령 열차",
+    "우봉고",
+    "루미큐브"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 그림에서 같은 모양을 먼저 찾는 순발력 게임. 규칙이 간단하고 여러 명이 함께하기 좋아요. 만 6세 이상, 2~8명, 약 15분 입니다. (koreaboardgames.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 유령 열차",
+     "min": 2,
+     "max": 4,
+     "quote": "- 티켓 투 라이드: 유령 열차 — 목적지까지 노선을 연결하는 게임이에요. 가벼운 전략 게임을 처음 접할 때 좋아요. 만 6세 이상, 2~4명, 약 15~30분 입니다. (koreaboardgames.com)"
+    },
+    {
+     "game": "우봉고",
+     "min": 1,
+     "max": 4,
+     "quote": "- 우봉고 — 퍼즐 조각으로 판의 빈칸을 채우는 게임이에요. 퍼즐이나 공간 맞추기를 좋아하는 아이에게 잘 맞아요. 만 8세 이상, 1~4명, 약 25분 입니다. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "도블",
+    "텔레스트레이션",
+    "우봉고",
+    "셈셈 피자가게",
+    "블로커스",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "상어 아일랜드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "다빈치 코드",
+    "블로커스",
+    "루미큐브",
+    "우봉고",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "치킨 차차",
+    "징고",
+    "도블",
+    "펭귄 얼음 깨기",
+    "꼬치의 달인",
+    "아웃폭스드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "꼬마돼지 서커스",
+    "퍼니 버니",
+    "징고"
+   ],
+   "claims": [
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 꼬마돼지 서커스 — 2~7명. 주사위를 굴려 돼지를 움직이고, 다른 돼지 등에 올라타 함께 달리는 게임이에요. 규칙이 단순하고 여럿이 하기 좋아요."
+    },
+    {
+     "game": "퍼니 버니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 퍼니 버니 — 2~4명. 토끼를 움직여 당근 언덕에 먼저 도착하면 이겨요. 길에 구멍이 생기는 깜짝 요소가 재미있어요."
+    },
+    {
+     "game": "징고",
+     "min": 2,
+     "max": 6,
+     "quote": "- 징고 — 2~6명. 나온 그림 타일을 자기 판에서 찾아 채우는 게임이라, 글을 몰라도 쉽게 참여할 수 있어요."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "도블",
+    "루핑루이",
+    "펭귄 얼음 깨기",
+    "상어 아일랜드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "젠가",
+    "펭귄 얼음 깨기",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "치킨 차차",
+    "상어 아일랜드",
+    "할리갈리 주니어",
+    "할리갈리 컵스",
+    "펭귄 얼음 깨기",
+    "쏙쏙 키재기 벌레"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "징고",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원",
+    "징고",
+    "꼬마돼지 서커스"
+   ],
+   "claims": [
+    {
+     "game": "꼬마돼지 서커스",
+     "min": 2,
+     "max": 7,
+     "quote": "- 꼬마돼지 서커스 — 만 4세 추천작, 2~7명. 주사위로 돼지를 움직이고 서로 등에 태우는 재미가 있어 가족이 여럿 함께 놀기 좋아요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리 주니어",
+    "도블 키즈"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "코드네임",
+    "티켓 투 라이드",
+    "팬데믹",
+    "패치워크",
+    "아줄",
+    "스플렌더",
+    "카탄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "젝스님트",
+    "다빈치 코드",
+    "로스트 시티",
+    "패치워크",
+    "텔레스트레이션"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "우노",
+    "루미큐브",
+    "할리갈리",
+    "로스트 시티"
+   ],
+   "claims": [
+    {
+     "game": "로스트 시티",
+     "min": 2,
+     "max": 2,
+     "quote": "- 로스트 시티 — 주로 둘이 할 때 추천. 규칙이 가벼운 2인 전용 카드게임이라 부담 없이 여러 판 하기 좋아요. (lefttable.com)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "다빈치 코드",
+    "도블",
+    "뱅",
+    "텔레스트레이션",
+    "스플렌더",
+    "루핑루이",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "1만 원대 | 우노 | 2명 이상, 최대 10명 이상"
+    },
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "1만 원대 | 다빈치 코드 | 2 ~ 4명, 추리"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "1만 원대 | 도블 | 2 ~ 8명, 같은 그림 찾기"
+    },
+    {
+     "game": "뱅",
+     "min": 4,
+     "max": 7,
+     "quote": "2만 원대 | 뱅 | 4 ~ 7명, 전략"
+    },
+    {
+     "game": "텔레스트레이션",
+     "min": 4,
+     "max": 8,
+     "quote": "3만 원대 | 텔레스트레이션 | 4 ~ 8명, 퀴즈"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "4만 원대 | 스플렌더 | 2 ~ 4명, 전략"
+    },
+    {
+     "game": "뱅",
+     "min": 4,
+     "max": null,
+     "quote": "다빈치 코드 는 상대의 숫자를 추리하는 게임이고, 스플렌더 는 카드를 모아 전략을 짜는 게임이에요. 뱅 은 4명부터 즐길 수 있어, 2 ~ 3명이 자주 모인다면 다빈치 코드나 스플렌더가 더 잘 맞습니다. [2, 6, 4]"
+    },
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "스킵피티 쉬운 보드게임은 33,150원대의 가격이지만, 룰이 직관적이고 2인부터 4인까지 유연하게 플레이 가능하여 가성비가 좋다는 평가가 있습니다.[6]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "원카드",
+    "펭귄 얼음 깨기",
+    "다빈치 코드",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "다빈치 코드",
+    "펭귄 얼음 깨기",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "서펜티나",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "할리갈리 딜럭스",
+    "우노",
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리 딜럭스",
+     "min": null,
+     "max": 7,
+     "quote": "- 할리갈리 딜럭스: 기존 할리갈리에 새로운 과일과 동물 카드가 추가되어 최대 7명까지 다 함께 더욱 긴장감 넘치는 게임을 즐길 수 있습니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "우노",
+    "사보타지"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "짧게 한 판 즐길 게임 을 찾는다면 도블이 잘 맞아요. 상품 정보에는 2명부터 8명까지, 15분 이내로 즐기는 게임으로 소개돼 있습니다. [1]"
+    },
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "아이들이 빠르게 반응하는 게임 을 좋아한다면 할리갈리가 잘 맞아요. 2명부터 6명까지 즐길 수 있고, 상품 정보에는 15분 이내로 소개돼 있습니다. [2]"
+    },
+    {
+     "game": "사보타지",
+     "min": 3,
+     "max": 9,
+     "quote": "세 명 이상이 모여 전략을 짜는 카드게임 을 찾는다면 사보타지가 잘 맞아요. 최소 3명부터 9명까지 즐길 수 있다고 안내돼 있습니다. [7]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "우봉고 미니",
+    "펭귄 얼음 깨기",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "타코 캣 고트 치즈 피자",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "- 도블 — 같은 그림을 빠르게 찾는 게임이라 기억력뿐 아니라 관찰력과 반응 속도도 함께 쓰게 돼요. 만 6세 이상, 2~8명이 즐길 수 있어요. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "치킨 차차"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "도블",
+    "징고",
+    "루미큐브",
+    "카탄",
+    "스플렌더",
+    "우봉고 3D",
+    "팬데믹"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "딕싯",
+    "우봉고",
+    "우봉고 3D",
+    "러시아워",
+    "다빈치 코드",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "딕싯",
+    "킹도미노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "슬리핑 퀸즈",
+    "스킵피티"
+   ],
+   "claims": [
+    {
+     "game": "스킵피티",
+     "min": 2,
+     "max": 4,
+     "quote": "- 스킵피티 쉬운 보드게임 2인-4인"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-13",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "스플렌더",
+    "블로커스",
+    "딕싯",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "아웃폭스드",
+    "젠가",
+    "카르카손",
+    "티켓 투 라이드",
+    "스플렌더",
+    "카탄",
+    "우노",
+    "코드네임",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "꼬치의 달인",
+    "할리갈리",
+    "할리갈리 컵스",
+    "아웃폭스드",
+    "스플렌더",
+    "딕싯",
+    "루미큐브"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "할리갈리",
+    "딕싯 키즈",
+    "티켓 투 라이드: 퍼스트 저니",
+    "루미큐브",
+    "스플렌더"
+   ],
+   "claims": [
+    {
+     "game": "딕싯 키즈",
+     "min": 3,
+     "max": 6,
+     "quote": "- 만 6세 이상, 협력·상상력: 딕싯 키즈 — 그림과 감정을 바탕으로 함께하는 게임이라, 승패 경쟁보다 이야기를 나누는 놀이를 좋아하는 가족에게 잘 맞아요. 3~6명이 약 25분 즐길 수 있어요. (koreaboardgames.com)"
+    },
+    {
+     "game": "티켓 투 라이드: 퍼스트 저니",
+     "min": 2,
+     "max": 4,
+     "quote": "- 만 6세 이상, 차근차근 전략 세우기: 티켓 투 라이드: 퍼스트 저니 — 기차 노선을 연결하는 게임으로, 2~4명용이고 약 15~30분 걸려요. 일반판보다 간단한 규칙으로 입문하기 좋습니다. (daysofwonder.com)"
+    },
+    {
+     "game": "루미큐브",
+     "min": 2,
+     "max": 4,
+     "quote": "- 만 8세 전후부터, 오래 즐길 게임: 루미큐브 — 숫자 타일을 조합해 내려놓는 방식이라 규칙은 비교적 직관적이면서도 생각할 거리가 있어요. 보통 2~4명이 즐기고 한 판은 약 30분입니다. (koreaboardgames.com)"
+    },
+    {
+     "game": "스플렌더",
+     "min": 2,
+     "max": 4,
+     "quote": "- 초등 고학년 이상, 전략을 더 좋아한다면: 스플렌더 — 보석을 모아 카드를 사는 방식이라 전략 게임 입문용으로 좋아요. 2~4명, 약 30분이며 공식 추천 연령은 만 10세 이상입니다. (koreaboardgames.com)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "할리갈리 컵스",
+    "징고",
+    "도블",
+    "루미큐브",
+    "다빈치 코드"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "- 추천 대상: 만 6세 이상 온 가족 (2~6인)"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "도블 포켓몬",
+    "꼬치의 달인",
+    "햄버거 타이쿤",
+    "달무티",
+    "우노",
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "7세 이상 2명부터 10명 이상 까지 즐길 수 있는 카드 게임이에요. [6]"
+    },
+    {
+     "game": "루핑루이",
+     "min": 2,
+     "max": 4,
+     "quote": "루핑루이 | 5세 이상 | 2 ~ 4명 | 스포츠 테마"
+    },
+    {
+     "game": "달무티",
+     "min": 4,
+     "max": 8,
+     "quote": "달무티 | 8세 이상 | 4 ~ 8명 | 카드 게임"
+    },
+    {
+     "game": "도블 포켓몬",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 포켓몬 | 6세 이상 | 2 ~ 8명 | 빠른 진행"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 | 6세 이상 | 2 ~ 8명 | 카드형 빠른 진행"
+    },
+    {
+     "game": "꼬치의 달인",
+     "min": 2,
+     "max": 4,
+     "quote": "꼬치의 달인 | 6세 이상 | 2 ~ 4명 | 퍼즐형"
+    }
+   ]
+  },
+  {
+   "q": "board-games-families-kids-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "쿼클",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "꼬치의 달인",
+    "루미큐브",
+    "우봉고",
+    "스플렌더",
+    "카탄",
+    "딕싯",
+    "스컬킹",
+    "더 마인드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "다빈치 코드",
+    "로보77",
+    "할리갈리",
+    "할리갈리 컵스",
+    "젝스님트",
+    "스플렌더",
+    "블로커스"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "도블",
+    "라비린스",
+    "티켓 투 라이드: 퍼스트 저니",
+    "킹도미노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "우봉고",
+    "다빈치 코드",
+    "스플렌더"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "상어 아일랜드"
+   ],
+   "claims": [
+    {
+     "game": "상어 아일랜드",
+     "min": 2,
+     "max": 4,
+     "quote": "상어를 소재로 한 빠른 진행의 가족 게임 을 찾는다면 상어 아일랜드가 잘 맞아요. 2명부터 4명까지 즐길 수 있고, 게임 시간은 15분 이내입니다. [3]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-general",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "스킵피티",
+    "꼬치의 달인",
+    "다빈치 코드",
+    "루미큐브",
+    "할리갈리",
+    "우봉고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "루핑루이",
+    "도블",
+    "할리갈리",
+    "달무티",
+    "루미큐브",
+    "딕싯",
+    "블로커스",
+    "다빈치 코드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "퍼니 버니",
+    "치킨 차차",
+    "아웃폭스드",
+    "도블",
+    "할리갈리 주니어",
+    "할리갈리",
+    "펭귄 얼음 깨기",
+    "징고"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "꼬마돼지 서커스",
+    "징고",
+    "퍼니 버니"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "징고",
+    "할리갈리 주니어",
+    "텀블링 몽키",
+    "러시아워 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames-2",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "도블",
+    "펭귄 얼음 깨기",
+    "젠가"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "쏙쏙 키재기 벌레",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "첫 과수원"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "도블",
+    "할리갈리 주니어"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "코드네임",
+    "할리갈리",
+    "팬데믹",
+    "더 마인드",
+    "패치워크",
+    "스플렌더",
+    "아줄"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "러브레터",
+    "다빈치 코드",
+    "로스트 시티",
+    "패치워크"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "보난자",
+    "카르카손",
+    "할리갈리"
+   ],
+   "claims": []
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "패치워크",
+    "킹도미노"
+   ],
+   "claims": [
+    {
+     "game": "패치워크",
+     "min": 2,
+     "max": 2,
+     "quote": "- 패치워크 : 2인용 타일 배치 게임으로 부피가 작고 전략적 고민거리가 탄탄해 해외 커뮤니티(r/boardgames)에서도 단골 가성비 추천작입니다."
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "달무티",
+    "우노",
+    "다빈치 코드",
+    "도블 포켓몬",
+    "루핑루이",
+    "햄버거 타이쿤",
+    "스플렌더",
+    "우봉고"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "2명부터 10명 이상 까지 함께할 수 있는 카드 게임이에요. 인원이 많아도 한 판이 30분 이내라 여러 명이 모였을 때 부담이 적습니다. [2]"
+    }
+   ]
+  },
+  {
+   "q": "board-games-offer-value-price-ko",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "펭귄 얼음 깨기",
+    "할리갈리",
+    "원카드",
+    "우노",
+    "다빈치 코드",
+    "서펜티나"
+   ],
+   "claims": [
+    {
+     "game": "다빈치 코드",
+     "min": 2,
+     "max": 4,
+     "quote": "- 다빈치 코드 : 숫자를 추리하는 게임으로, 코리아보드게임즈 표기 2~4명·만 7세 이상·15분입니다. 한 매체는 아이들이 어렸을 때 즐기고 나서 좀 더 자란 뒤 부모님과 함께 즐겨도 재미있게 할 수 있는 게임이라고 평가했어요."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "다빈치 코드",
+    "우노",
+    "펭귄 얼음 깨기",
+    "서펜티나"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "우노",
+    "도블"
+   ],
+   "claims": [
+    {
+     "game": "할리갈리",
+     "min": 2,
+     "max": 6,
+     "quote": "할리갈리 | 6세 이상, 2~6명 | 약 15,400원 | 과일 카드에 같은 과일이 5개 보이면 종을 치는 순발력 게임. 규칙이 간단해 가족이 같이 하기 좋아요. (yes24.com)"
+    },
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "우노 | 7세 이상, 2~10명 | 약 11,900원 | 숫자와 색을 맞추는 카드게임. 인원이 많아도 즐기기 좋고, 가격도 부담이 적어요. (yes24.com)"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "도블 동물 | 4세 이상, 2~8명 | 최저가 약 15,760원 + 배송비 | 카드에서 같은 그림을 먼저 찾는 게임. 어린아이와 짧게 여러 판 하기 좋아요. 배송비를 더해도 예산 안에 들어오는 판매처가 있어요. (price.enuri.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "우노",
+    "도블",
+    "할리갈리 주니어",
+    "젝스님트"
+   ],
+   "claims": [
+    {
+     "game": "젝스님트",
+     "min": null,
+     "max": 10,
+     "quote": "- 추천 이유 : 최대 10명까지 함께할 수 있어 형제·자매나 친구들이 모였을 때 분위기가 가장 크게 살아납니다."
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "우노",
+    "도블",
+    "도블 포켓몬"
+   ],
+   "claims": [
+    {
+     "game": "우노",
+     "min": 2,
+     "max": 10,
+     "quote": "카드 게임 을 좋아한다면 우노가 잘 맞아요. 2명부터 10명 이상까지 함께할 수 있습니다. [1]"
+    },
+    {
+     "game": "도블",
+     "min": 2,
+     "max": 8,
+     "quote": "같은 그림을 빨리 찾는 게임 을 원한다면 도블이 좋아요. 2명부터 8명까지 함께할 수 있고, 한 판은 15분 이내입니다. [3]"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-transactional-toddler-boardgames",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "할리갈리",
+    "도블",
+    "펭귄 얼음 깨기",
+    "우노"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블 키즈",
+    "할리갈리",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "치킨 차차",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "타코 캣 고트 치즈 피자"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-memory-games",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "anthropic/claude-haiku-5.5",
+   "ok": true,
+   "names": [
+    "도블",
+    "할리갈리",
+    "쿼클",
+    "블로커스",
+    "루미큐브",
+    "딕싯",
+    "아줄",
+    "티켓 투 라이드"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "google/gemini-3.5-flash-lite",
+   "ok": true,
+   "names": [
+    "우봉고",
+    "러시아워",
+    "다빈치 코드",
+    "블로커스",
+    "도블"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "openai/gpt-6-luna",
+   "ok": true,
+   "names": [
+    "아웃폭스드",
+    "쿼클",
+    "블로커스",
+    "러시아워",
+    "딕싯"
+   ],
+   "claims": [
+    {
+     "game": "아웃폭스드",
+     "min": 2,
+     "max": 4,
+     "quote": "아웃폭스드! (Outfoxed!) | 5세 이상 | 단서를 모아 범인을 찾는 협동 추리 게임. 관찰력과 근거를 바탕으로 추론하기를 연습하기 좋아요. 2–4명, 약 20분이에요. (gamewright.com)"
+    },
+    {
+     "game": "딕싯",
+     "min": 3,
+     "max": 8,
+     "quote": "딕싯 (Dixit) | 8세 이상 | 그림 카드에 어울리는 단서나 이야기를 만들어요. 상상력과 표현력을 키우고, 다른 사람이 그림을 어떻게 해석하는지도 들어볼 수 있어요. 3–8명이 함께할 수 있어요. (libellud.com)"
+    }
+   ]
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "serpapi/google-ai-overview",
+   "ok": true,
+   "names": [
+    "러시아워",
+    "우봉고",
+    "딕싯"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-mode",
+   "ok": true,
+   "names": [
+    "러시아워 주니어",
+    "우봉고",
+    "루핑루이",
+    "다빈치 코드",
+    "러시아워"
+   ],
+   "claims": []
+  },
+  {
+   "q": "baby-boardgames-best-educational-games",
+   "week": "2026-12-20",
+   "model": "serpapi/naver-ai-overview",
+   "ok": true,
+   "names": [
+    "루미큐브",
+    "딕싯",
+    "스플렌더",
+    "할리갈리",
+    "블로커스",
+    "카탄 주니어",
+    "러시아워",
+    "징고"
+   ],
+   "claims": []
+  }
+ ]
+}
