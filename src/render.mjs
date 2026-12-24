@@ -47,12 +47,14 @@ const facts = (b) => `상자 ${label(b)} · 만 ${b.age}세부터 · ${minutes(b
 const own = (g) => `<label class="own"><input type="checkbox" data-own="${esc(g.name)}"><span>집에 있음</span></label>`;
 const link = (g, base) => `<a class="name" href="${base}game/${encodeURIComponent(g.slug)}/">${esc(g.name)}</a>`;
 const count = (list) => list.reduce((s, c) => s + c.n, 0);
+// AI가 그 게임의 인원을 적은 문장 가운데 상자와 같은 것이 몇 개인지
+const agree = (g) => { const k = count(g.said), same = count(g.said.filter((c) => (c.min == null || c.min === g.box.min) && (c.max == null || c.max === g.box.max))); return k ? ` · 인원을 적은 문장 ${k}개 중 ${same}개가 상자와 같음` : ' · 인원을 적은 문장은 없음'; };
 
 export function result(games, n, base, total) {
   const { yes, near, ai } = split(games, n);
   const row = ({ g, differ, others }) => `<li data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.box, n)}
-<span class="facts">${facts(g.box)}</span><span class="by">AI 답변 ${g.named}편에 나옴</span>
+<span class="facts">${facts(g.box)}</span><span class="by">AI 답변 ${g.named}편에 나옴${agree(g)}</span>
 ${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했습니다. 상자는 ${label(g.box)}입니다.</span>` : ''}${others.length ? `<span class="warn">${others.map((s) => `${esc(josa(s.name, '은', '는'))} ${label(s.box)}`).join(', ')}이라 ${n}명은 안 됩니다. 상자 이름을 확인하세요.</span>` : ''}
 ${own(g)}</li>`;
   const nearRow = ({ g, differ, instead }) => `<li data-game="${esc(g.name)}">
