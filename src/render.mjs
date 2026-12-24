@@ -61,7 +61,7 @@ ${link(g, base)}${seats(g.box, n, 'out')}
 <span class="facts">상자 ${label(g.box)} · ${n}명은 안 됩니다</span>
 ${instead.length ? `<span class="warn">이름이 비슷한 ${instead.map((s) => `<a href="${base}game/${encodeURIComponent(s.slug)}/">${esc(s.name)}</a>(${label(s.box)})`).join(', ')}${josa(instead.at(-1).name, '은', '는').slice(instead.at(-1).name.length)} ${n}명이 됩니다.</span>` : ''}${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했지만 상자는 ${label(g.box)}입니다.</span>` : ''}
 </li>`;
-  const aiRow = (g) => `<li data-game="${esc(g.name)}">
+  const aiRow = (g) => `<li class="a" data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.said[0], n, 'said')}
 <span class="facts">AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 했습니다</span>${by(g)}
 ${own(g)}</li>`;
@@ -70,7 +70,7 @@ ${own(g)}</li>`;
   const list = (rows) => rows.length <= SHOW ? `<ul class="games">${rows.join('')}</ul>`
     : `<ul class="games">${rows.slice(0, SHOW).join('')}</ul><details class="more"><summary>${rows.length - SHOW}개 더 보기</summary><ul class="games">${rows.slice(SHOW).join('')}</ul></details>`;
   return `<h2 id="h-yes" tabindex="-1"><b class="num">${n}</b>명이 할 수 있는 게임 <b class="num">${yes.length}</b>개</h2>
-<p class="how">AI 답변 ${total}편에 나온 보드게임 가운데 한국어판 상자 인원에 ${n}명이 들어가는 게임입니다. 답변에 많이 나온 순서입니다. 줄 끝의 점 열 개는 1~10명이고, 까만 점이 그 게임을 할 수 있는 인원, 초록 고리가 지금 인원입니다.${n > 10 ? ' 점은 10명까지만 그립니다.' : ''}</p>
+<p class="how">아이·가족 보드게임을 주로 물은 AI 답변 ${total}편에 나온 게임 가운데 한국어판 상자 인원에 ${n}명이 들어가는 게임입니다. 답변에 많이 나온 순서입니다. 줄 끝의 점 열 개는 1~10명이고, 까만 점이 그 게임을 할 수 있는 인원, 초록 고리가 지금 인원입니다.${n > 10 ? ' 점은 10명까지만 그립니다.' : ''}</p>
 ${yes.length > 1 ? '<button type="button" id="choose">하나 골라 주기</button>' : ''}
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}

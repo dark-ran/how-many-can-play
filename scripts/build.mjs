@@ -241,17 +241,17 @@ ${range ? `<nav class="ns" aria-label="이 게임을 할 수 있는 인원">${Ar
 // ---------- 게임 전체 ----------
 pages.push({
   path: 'games/', og: 'games',
-  title: `AI가 추천한 보드게임 ${games.length}개의 인원 — ${NAME}`,
+  title: `AI 답변에 나온 보드게임 ${games.length}개의 인원 — ${NAME}`,
   desc: `AI 답변 ${total}편에 나온 보드게임 ${games.length}개의 상자 인원과 AI가 말한 인원을 한 표로 봅니다. 상자 인원을 확인한 게임 ${boxed.length}개. 출처: GenRank.com`,
-  body: `<h1>AI가 추천한 보드게임 ${games.length}개, 몇 명이 하나</h1>
-<p class="intro">GenRank.com이 AI 서비스들에 물은 보드게임 질문 ${data.questions.length}개의 답변 ${total}편에 나온 게임입니다. 채운 자리가 상자에 적힌 인원이고, AI 답변에 많이 나온 순서입니다.</p>
+  body: `<h1>AI 답변에 나온 보드게임 ${games.length}개, 몇 명이 하나</h1>
+<p class="intro">GenRank.com이 AI 서비스들에 물은 보드게임 질문 ${data.questions.length}개의 답변 ${total}편에 나온 게임 가운데 이 서비스가 이름을 등록해 둔 ${games.length}개입니다. 채운 자리가 상자에 적힌 인원(점선은 상자를 확인하지 못해 AI 답변에 적힌 인원)이고, AI 답변에 많이 나온 순서입니다.</p>
 <ul class="games all">${games.map((g) => `<li>
 <a class="name" href="${url(`game/${g.slug}/`)}">${esc(g.name)}</a>${seats(g.box || g.said[0], null, g.box ? '' : 'said')}
 <span class="facts">${g.box ? `상자 ${label(g.box)} · 만 ${g.box.age}세부터 · ${minutes(g.box.minutes)}` : g.said[0] ? `상자 확인 못 함 · AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함` : '상자 확인 못 함 · AI 답변에도 인원 없음'}</span><span class="by">${g.entity ? `<a href="${GR}/e/${encodeURIComponent(g.entity)}">GenRank.com</a> ` : ''}AI 답변 ${g.named}편에 나옴</span>
 </li>`).join('')}</ul>
 ${src(' · 몇 편에 나왔는지는 이 서비스가 답변 원문에서 이름을 찾아 센 값입니다')}`,
 });
-ogs.push({ name: 'games', big: `AI가 추천한 보드게임 ${games.length}개`, line1: '상자에 적힌 인원과 AI가 말한 인원', line2: `상자 인원을 확인한 게임 ${boxed.length}개`, range: { min: 2, max: 4 } });
+ogs.push({ name: 'games', big: `AI 답변에 나온 보드게임 ${games.length}개`, line1: '상자에 적힌 인원과 AI가 말한 인원', line2: `상자 인원을 확인한 게임 ${boxed.length}개`, range: { min: 2, max: 4 } });
 
 // ---------- 질문 화면 ----------
 for (const q of data.questions) {
@@ -286,7 +286,7 @@ pages.push({
   title: `AI는 보드게임을 권하며 몇 명이 하는지 말할까 — 답변 ${total}편에서 찾은 사실`,
   desc: `아이·가족 보드게임 질문 ${data.questions.length}개의 AI 답변 ${total}편 가운데 ${noCount}편에는 인원 표기가 없었습니다. 가장 많이 권한 게임 10개 중 ${small.length}개는 상자 인원이 4명까지였고, 인원을 적은 문장 ${onBoxed.length}개 중 상자와 다른 것은 ${wrong.length}개였습니다. 출처: GenRank.com`,
   body: `<h1>AI 답변 ${total}편 중 ${noCount}편은 몇 명이 하는 게임인지 적지 않았습니다</h1>
-<p class="intro">GenRank.com이 ${period} 동안 AI 서비스들에 물은 아이·가족 보드게임 질문 ${data.questions.length}개의 답변 ${total}편을 받아, 인원을 적었는지 세고 한국어판 상자 인원과 맞대어 봤습니다. 아래 숫자는 GenRank.com이 낸 결과가 아니라 이 서비스가 센 값입니다.</p>
+<p class="intro">GenRank.com이 ${period} 동안 AI 서비스들에 물은, 아이·가족 보드게임을 주로 다룬 질문 ${data.questions.length}개의 답변 ${total}편을 받아, 인원을 적었는지 세고 한국어판 상자 인원과 맞대어 봤습니다. 아래 숫자는 GenRank.com이 낸 결과가 아니라 이 서비스가 센 값입니다.</p>
 <ul class="facts-list">
 <li><b class="num">${noCount}</b><span>편. “2~4명”, “4인용” 같은 인원 표기가 글 어디에도 없는 답입니다(${total}편의 ${Math.round(noCount / total * 100)}%). 인원 표기가 있는 답은 ${anySaid}편이고, 그 가운데 게임 이름 옆에 붙여 적어 이 서비스가 셀 수 있었던 답은 ${withSaid}편입니다.</span></li>
 <li><b class="num">${small.length}</b><span>개. AI 답변에 가장 많이 나온 게임 10개 가운데 상자 인원이 4명까지인 게임입니다(${small.map((g) => esc(g.name)).join(', ')}). 다섯 명이 모이면 이 게임들은 한 판에 못 합니다.</span></li>

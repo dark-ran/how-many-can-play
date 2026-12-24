@@ -16,8 +16,9 @@ function markOwned() {
   const only = $('only-own');
   if (!only) return;
   const mine = document.querySelectorAll('#result li.y.owned').length; // 상자 인원으로 된다고 확인한 줄만 센다
+  const maybe = document.querySelectorAll('#result li.a.owned').length; // 상자는 못 봤고 AI 답변으로는 되는 줄
   $('result').classList.toggle('only-own', only.checked);
-  $('own-note').textContent = !owned.size ? ownHelp : !mine ? '집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.' : `집에 있다고 표시한 게임 ${owned.size}개 가운데 이 인원이 되는 것은 ${mine}개입니다.`;
+  $('own-note').textContent = !owned.size ? ownHelp : (!mine && !maybe ? '집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.' : `집에 있다고 표시한 게임 ${owned.size}개 가운데 이 인원이 되는 것은 ${mine}개입니다.`) + (maybe ? ` 상자를 확인하지 못한 ${maybe}개는 AI 답변으로는 됩니다.` : '');
 }
 document.addEventListener('change', (e) => {
   const name = e.target.dataset?.own;
@@ -33,12 +34,12 @@ markOwned();
 document.addEventListener('click', (e) => {
   if (e.target.id !== 'choose') return;
   const all = [...document.querySelectorAll('#result li.y')], mine = all.filter((li) => li.classList.contains('owned')), from = mine.length ? mine : $('only-own')?.checked ? [] : all;
-  if (!from.length) { live('집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.'); return; }
+  if (!from.length) { live($('own-note').textContent); return; }
   const pool = from.filter((li) => !li.classList.contains('chosen'));
   const li = pool[Math.floor(Math.random() * pool.length)] || from[0];
   for (const x of all) x.classList.toggle('chosen', x === li);
   li.closest('details')?.setAttribute('open', '');
-  e.target.textContent = '다른 게임으로 다시 고르기';
+  e.target.textContent = from.length === 1 ? '집에 있는 게임 가운데 되는 것은 이것뿐입니다' : mine.length ? '집에 있는 게임 중에서 다시 고르기' : '다른 게임으로 다시 고르기';
   li.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   li.querySelector('a').focus({ preventScroll: true });
 });
@@ -68,8 +69,8 @@ if (pad) {
   const want = location.pathname.match(/\/n\/(\d+)\/?$/);
   if (want) show(+want[1]);
 
-  // − +를 누르면 뽑기를 그만둔다
-  const unpick = () => { if (!picking) return; picking = false; clearTimeout(timer); pad.classList.remove('picking'); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; };
+  // − +를 누르면 뽑기와 앞서 센 고리를 치운다
+  const unpick = () => { picking = hold = false; clearTimeout(timer); fingers.clear(); pad.classList.remove('picking'); pad.querySelectorAll('.ring').forEach((r) => r.remove()); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; };
   $('less').addEventListener('click', () => { unpick(); show(n - 1); });
   $('more').addEventListener('click', () => { unpick(); show(n + 1); });
 
@@ -115,7 +116,7 @@ if (pad) {
     if (!ring) return;
     fingers.delete(e.pointerId);
     if (!fingers.size) hold = false;
-    if (picking) { ring.remove(); return; }
+    if (picking) { ring.remove(); if (!fingers.size) clearTimeout(timer); return; } // 다 떼면 뽑지 않고 기다린다
     if (!fingers.size) pad.classList.remove('picking');
     if (!fingers.size && peak && !settled) { clearTimeout(timer); ring.remove(); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; return; } // 스치기만 한 손가락
     ring.classList.add('left'); // 뗀 자리는 흐리게 남겨 몇 명이 셌는지 보이게 한다
@@ -130,6 +131,7 @@ if (pad) {
 
   // ---------- 먼저 할 사람 뽑기 ----------
   $('pick').addEventListener('click', () => {
+    clearTimeout(timer); // 앞선 뽑기의 2초가 새 뽑기를 끊지 않게
     picking = true;
     hold = false;
     peak = 0;

@@ -88,6 +88,10 @@ async (page) => {
   check(await page.locator('#result .games li input').first().isChecked(), '집에 있음 표시가 새로 열면 사라짐');
   await page.locator('#choose').click();
   check(await page.evaluate(() => { const c = document.querySelectorAll('#result li.chosen'); return c.length === 1 && c[0].classList.contains('owned'); }), '하나만 골라 주기: 집에 있는 게임을 고르지 않음');
+  check((await page.locator('#choose').innerText()).includes('이것뿐'), '집에 있는 게임이 하나일 때 골라 주기 단추 글');
+  // 상자를 확인하지 못한 게임을 집에 있음으로 두면 안내가 따로 센다
+  const tick = () => page.evaluate(() => document.querySelector('#result li.a input[data-own]')?.click());
+  if (await page.locator('#result li.a').count()) { await tick(); check(/AI 답변으로는 됩니다/.test(await page.locator('#own-note').innerText()), '상자 미확인 게임의 집에 있음 안내'); await tick(); }
   await page.locator('label.switch').click();
   const shown = await page.evaluate(() => [...document.querySelectorAll('#result .games li')].filter((e) => e.getBoundingClientRect().height > 0).map((e) => e.dataset.game));
   check(shown.length === 1 && shown[0] === first, '집에 있는 게임만 보기: ' + shown.join(','));
@@ -117,6 +121,14 @@ async (page) => {
   await touch('touchStart', four);
   check(await page.textContent('#n') === '4', '뽑기에 실패한 뒤 손가락 세기가 안 됨: ' + await page.textContent('#n'));
   await touch('touchEnd', []);
+  // 뽑기 중에 손을 다 떼고 다시 눌러도 앞선 2초가 새 뽑기를 끊지 않는다
+  await page.click('#pick');
+  await touch('touchStart', four.slice(0, 3));
+  await page.waitForTimeout(300);
+  await touch('touchEnd', []);
+  await page.click('#pick');
+  await page.waitForTimeout(2200);
+  check(await page.evaluate(() => document.querySelector('#pad').classList.contains('picking') && document.querySelector('#ask').textContent.includes('2초')), '다시 누른 뽑기가 앞선 타이머로 끝남');
   // − +를 누르면 뽑기를 그만두고 다시 센다
   await page.click('#pick');
   await page.click('#more');
