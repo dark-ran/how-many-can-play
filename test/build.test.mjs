@@ -33,7 +33,7 @@ test('API 키와 답변 전문은 싣지 않는다', { skip }, () => {
 test('첫 화면: 세는 판과 결과가 첫 HTML에 있다', { skip }, () => {
   const t = html.find((h) => h.f === 'index.html').t;
   assert.match(t, /id="pad" data-n="4"/);
-  assert.match(t, /<b class="num">4<\/b>명이 한 판에 할 수 있는 게임 <b class="num">\d+<\/b>개/);
+  assert.match(t, /<b class="num">4<\/b>명이 할 수 있는 게임 <b class="num">\d+<\/b>개/);
   assert.ok(t.includes(`측정 주 ${+data.weeks[0].slice(5, 7)}월`));
 });
 

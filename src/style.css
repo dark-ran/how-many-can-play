@@ -87,7 +87,7 @@ h1 { margin: 0; font-size: clamp(1.5rem, 5.6vw, 2.25rem); line-height: 1.3; font
 .pad {
   position: relative; overflow: hidden;
   display: grid; grid-template-rows: auto 1fr; justify-items: center;
-  height: clamp(13.5rem, 42vh, 23rem); padding: 1.5rem 1.25rem 1rem; /* 작은 전화기에서도 결과 제목이 첫 화면에 걸리게 */
+  height: clamp(13.5rem, 40vh, 23rem); padding: 1.5rem 1.25rem 1rem; /* 작은 전화기에서도 결과 제목이 첫 화면에 걸리게 */
   background: var(--felt); color: var(--paper); border-radius: 1.25rem;
   outline: 1.5px dashed var(--felt-soft); outline-offset: -0.7rem; /* 게임 매트의 박음질 */
   touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
@@ -121,9 +121,9 @@ button:active { transform: translateY(1px); }
 .step svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; }
 
 /* ---------- 결과 ---------- */
-.result { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+.result { margin-top: 1.75rem; scroll-margin-top: 1rem; }
 h2 { margin: 0 0 0.6rem; font-size: 1.375rem; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; scroll-margin-top: 1rem; }
-.result h2 { font-size: clamp(1.5rem, 5.8vw, 1.875rem); }
+.result h2 { font-size: clamp(1.3125rem, 6.4vw, 1.875rem); }
 h2:focus { outline: none; }
 h3 { margin: 2.75rem 0 0.5rem; font-size: 1.1875rem; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
 .how { margin: 0 0 1rem; max-width: 38rem; font-size: 0.9375rem; line-height: 1.6; color: var(--sub); }

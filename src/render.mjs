@@ -68,7 +68,7 @@ ${own(g)}</li>`;
   const SHOW = 8;
   const list = (rows) => rows.length <= SHOW ? `<ul class="games">${rows.join('')}</ul>`
     : `<ul class="games">${rows.slice(0, SHOW).join('')}</ul><details class="more"><summary>${rows.length - SHOW}개 더 보기</summary><ul class="games">${rows.slice(SHOW).join('')}</ul></details>`;
-  return `<h2 id="h-yes" tabindex="-1"><b class="num">${n}</b>명이 한 판에 할 수 있는 게임 <b class="num">${yes.length}</b>개</h2>
+  return `<h2 id="h-yes" tabindex="-1"><b class="num">${n}</b>명이 할 수 있는 게임 <b class="num">${yes.length}</b>개</h2>
 <p class="how">AI 답변 ${total}편에 나온 보드게임 가운데, 발매사가 적은 상자 인원에 ${n}명이 들어가는 것입니다. AI 답변에 많이 나온 순서입니다.</p>
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}

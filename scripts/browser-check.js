@@ -45,7 +45,7 @@ async (page) => {
   const state = () => page.evaluate(() => { const t = (q) => document.querySelector(q)?.textContent ?? `(${q} 없음: ${document.title})`; return { n: t('#n'), h2: t('#h-yes'), rows: document.querySelectorAll('#result > .games > li, #result > details:first-of-type .games > li').length,
     path: decodeURIComponent(location.pathname), ask: t('#ask'), rings: document.querySelectorAll('#pad .ring').length, text: document.querySelector('#result')?.innerText || '' }; });
   let s = await state();
-  check(s.n === '4' && /^4명이 한 판에 할 수 있는 게임 \d+개$/.test(s.h2), '첫 화면 4명: ' + s.h2);
+  check(s.n === '4' && /^4명이 할 수 있는 게임 \d+개$/.test(s.h2), '첫 화면 4명: ' + s.h2);
   await page.click('#more');
   s = await state();
   check(s.n === '5' && s.h2.startsWith('5명') && s.path.endsWith('/n/5/'), '+ 단추: ' + JSON.stringify([s.n, s.h2, s.path]));

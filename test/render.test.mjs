@@ -30,7 +30,7 @@ test('5명: AI가 4명까지라고 한 답을 알려 준다', () => {
 
 test('그린 결과', () => {
   const html = result(games, 7, '/b/', 527);
-  assert.match(html, /<b class="num">7<\/b>명이 한 판에 할 수 있는 게임 <b class="num">1<\/b>개/);
+  assert.match(html, /<b class="num">7<\/b>명이 할 수 있는 게임 <b class="num">1<\/b>개/);
   assert.match(html, /두 판으로 나눠 앉으면 <a href="\/b\/n\/4\/">4명이 하는 게임<\/a>과 <a href="\/b\/n\/3\/">3명/);
   assert.match(html, /할리갈리는 2~6명이라 7명은 안 됩니다/);
   assert.ok(!/undefined|NaN/.test(html));
