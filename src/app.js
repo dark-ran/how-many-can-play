@@ -67,9 +67,8 @@ if (pad) {
     const chosen = rings[Math.floor(Math.random() * rings.length)];
     for (const r of rings) r.classList.add(r === chosen ? 'first' : 'rest');
     navigator.vibrate?.([30, 60, 120]);
-    $('ask').textContent = '고리가 남은 사람이 먼저 합니다';
+    $('ask').textContent = '흰 동그라미가 된 사람이 먼저 합니다';
     picking = false;
-    pad.classList.remove('picking');
   }
 
   pad.addEventListener('pointerdown', (e) => {
@@ -98,6 +97,7 @@ if (pad) {
     fingers.delete(e.pointerId);
     if (picking) { ring.remove(); return; }
     ring.classList.add('left'); // 뗀 자리는 흐리게 남겨 몇 명이 셌는지 보이게 한다
+    if (!fingers.size) pad.classList.remove('picking');
     if (!fingers.size && peak) {
       $('ask').textContent = `${n}명으로 셌습니다. 다시 세려면 다 같이 올리세요`;
       $('h-yes')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });

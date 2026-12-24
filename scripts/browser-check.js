@@ -29,13 +29,13 @@ async (page) => {
         const pad = document.querySelector('#pad'), h2 = document.querySelector('#h-yes');
         const wide = [...document.querySelectorAll('.scroll')].filter((e) => vis(e) && e.scrollWidth > e.clientWidth + 1).length;
         return { wide, over: document.documentElement.scrollWidth > document.documentElement.clientWidth, font, tap,
-          first: pad ? pad.getBoundingClientRect().bottom <= innerHeight && h2.getBoundingClientRect().top < innerHeight + 140 : true,
+          first: pad ? pad.getBoundingClientRect().bottom <= innerHeight && h2.getBoundingClientRect().bottom <= innerHeight : true,
           src: document.body.textContent.includes('출처: GenRank.com'), bad: /undefined|NaN/.test(document.body.innerText) };
       });
       const at = `${w}px ${p}`;
       check(r.status() === (p === '/nope/' ? 404 : 200), at + ' 상태 ' + r.status());
       check(!m.over, at + ' 가로 넘침'); check(w > 480 || !m.wide, at + ' 표가 칸 밖으로 나감 ' + m.wide + '개'); check(m.font >= 12, at + ' 글자 ' + m.font); check(m.tap >= 44, at + ' 누름 높이 ' + m.tap);
-      check(m.first, at + ' 세는 판이 첫 화면 밖'); check(m.src, at + ' 출처 없음'); check(!m.bad, at + ' undefined·NaN');
+      check(m.first, at + ' 세는 판이나 결과 제목이 첫 화면 밖'); check(m.src, at + ' 출처 없음'); check(!m.bad, at + ' undefined·NaN');
     }
   }
 

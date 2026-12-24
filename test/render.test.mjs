@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { split, result, josa, shareText } from '../src/render.mjs';
+import { split, result, josa, shareText, says } from '../src/render.mjs';
 
 const box = (min, max) => ({ min, max, age: 6, minutes: [15, 15] });
 const games = [
@@ -35,6 +35,17 @@ test('그린 결과', () => {
   assert.match(html, /할리갈리는 2~6명이라 7명은 안 됩니다/);
   assert.ok(!/undefined|NaN/.test(html));
   assert.match(result(games, 12, '/b/', 527), /찾지 못했습니다/);
+});
+
+test('열린 표기는 말하지 않은 쪽을 판단하지 않는다', () => {
+  const b = { min: 4, max: 7 };
+  assert.equal(says({ min: 4, max: null }, 11, b), null); // "4명 이상"은 11명이 된다는 말이 아니다
+  assert.equal(says({ min: 4, max: null }, 3, b), false);
+  assert.equal(says({ min: null, max: 8 }, 8, b), true); // "최대 8명"은 8명이 된다는 말이다
+  assert.equal(says({ min: null, max: 8 }, 2, b), null);
+  assert.equal(says({ min: null, max: 6 }, 7, b), false);
+  const bang = [{ name: '뱅', slug: '뱅', box: { ...b, age: 8, minutes: [20, 40] }, named: 9, said: [{ min: 4, max: null, n: 1 }], sibs: [] }];
+  assert.deepEqual(split(bang, 11), { yes: [], near: [], ai: [] });
 });
 
 test('조사와 보내는 글', () => {

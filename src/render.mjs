@@ -17,6 +17,14 @@ export function seats(range, n, cls = '') {
   return `<span class="seats ${cls}" aria-hidden="true">${s}</span>`;
 }
 
+// AI가 n명을 두고 뭐라고 했나: 된다(true), 안 된다(false), 말하지 않았다(null).
+// "4명 이상"은 위쪽 끝을, "최대 8명"은 아래쪽 끝을 말하지 않은 것이므로 말하지 않은 쪽은 판단하지 않는다.
+export function says(c, n, box) {
+  if (c.min != null && c.max != null) return fits(c, n);
+  if (c.max == null) return n < c.min ? false : null;
+  return n > c.max ? false : n >= box.min ? true : null;
+}
+
 export function split(games, n) {
   const byName = Object.fromEntries(games.map((g) => [g.name, g]));
   const top = (g) => g.said[0]; // 가장 많은 답이 말한 인원
@@ -24,7 +32,7 @@ export function split(games, n) {
   for (const g of games) {
     if (!g.box) { if (g.said.length && top(g).max != null && fits(top(g), n)) ai.push(g); continue; } // "2명 이상"처럼 위쪽 끝이 없는 말로는 된다고 하지 않는다
     const sibs = g.sibs.map((s) => byName[s]).filter((s) => s.box);
-    const differ = g.said.filter((c) => fits(c, n) !== fits(g.box, n)); // n명을 두고 상자와 다르게 말한 답
+    const differ = g.said.filter((c) => { const s = says(c, n, g.box); return s != null && s !== fits(g.box, n); }); // n명을 두고 상자와 다르게 말한 답
     if (fits(g.box, n)) yes.push({ g, differ, others: sibs.filter((s) => !fits(s.box, n)) });
     else {
       const instead = sibs.filter((s) => fits(s.box, n));
