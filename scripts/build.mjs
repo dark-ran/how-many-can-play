@@ -290,7 +290,7 @@ pages.push({
 <ul class="facts-list">
 <li><b class="num">${noCount}</b><span>편. “2~4명”, “4인용” 같은 인원 표기가 글 어디에도 없는 답입니다(${total}편의 ${Math.round(noCount / total * 100)}%). 인원 표기가 있는 답은 ${anySaid}편이고, 그 가운데 게임 이름 옆에 붙여 적어 이 서비스가 셀 수 있었던 답은 ${withSaid}편입니다.</span></li>
 <li><b class="num">${small.length}</b><span>개. AI 답변에 가장 많이 나온 게임 10개 가운데 상자 인원이 4명까지인 게임입니다(${small.map((g) => esc(g.name)).join(', ')}). 다섯 명이 모이면 이 게임들은 한 판에 못 합니다.</span></li>
-<li><b class="num">${yesCount(7)}</b><span>개. 상자 인원을 확인한 게임 ${boxed.length}개 가운데 일곱 명이 한 판에 할 수 있는 게임입니다. 네 명이면 ${yesCount(4)}개, 다섯 명이면 ${yesCount(5)}개로 줄어듭니다.</span></li>
+<li><b class="num">${yesCount(7)}</b><span>개. 상자 인원을 확인한 게임 ${boxed.length}개 가운데 일곱 명이 한 판에 할 수 있는 게임입니다. 네 명일 때 ${yesCount(4)}개, 다섯 명일 때 ${yesCount(5)}개에서 줄어든 수입니다.</span></li>
 <li><b class="num">${wrong.length}</b><span>개. 상자 인원을 확인한 게임에 대해 AI가 적은 인원 문장 ${onBoxed.length}개 가운데 상자와 다른 것입니다(한 답에 게임을 여럿 적기도 해서 문장 수는 답 ${withSaid}편보다 많습니다). 인원을 적었을 때는 대체로 맞았습니다. 다른 문장은 아래에 전부 실었습니다.</span></li>
 <li><b class="num">${editions.length}</b><span>개. 이름이 비슷한 다른 판과 인원이 다른 게임입니다. 예를 들면 ${editions.slice(0, 3).map((g) => { const s = g.sibs.map((x) => bySlug[x]).find((x) => x?.box && label(x.box) !== label(g.box)); return `${esc(josa(g.name, '은', '는'))} ${label(g.box)}, ${esc(josa(s.name, '은', '는'))} ${label(s.box)}`; }).join('. ')}. 전체는 아래 표에 있습니다.</span></li>
 </ul>
