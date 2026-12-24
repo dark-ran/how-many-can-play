@@ -138,6 +138,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "블로커스",
@@ -155,6 +156,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "아웃폭스드",
@@ -170,6 +172,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "마이 퍼스트 카르카손",
     "아웃폭스드",
@@ -203,6 +206,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -224,6 +228,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "다빈치 코드",
@@ -255,6 +260,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -268,6 +274,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "도블",
@@ -313,6 +320,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "티켓 투 라이드",
     "카탄",
@@ -366,6 +374,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -388,6 +397,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "블로커스",
@@ -406,6 +416,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "티켓 투 라이드: 퍼스트 저니",
@@ -446,6 +457,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리 컵스",
@@ -463,6 +475,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "할리갈리",
@@ -476,6 +489,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "셈셈 피자가게",
@@ -500,6 +514,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -514,6 +529,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "우봉고",
@@ -530,6 +546,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블",
@@ -548,6 +565,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드",
     "젠가",
@@ -564,6 +582,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "도블 키즈",
     "아웃폭스드",
@@ -576,6 +595,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블",
@@ -591,6 +611,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니",
     "도블",
@@ -604,6 +625,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "퍼니 버니",
@@ -619,6 +641,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "러시아워 주니어",
     "할리갈리",
@@ -633,6 +656,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "러시아워 주니어"
    ],
@@ -643,6 +667,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 주니어",
     "치킨 차차",
@@ -659,6 +684,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "동물 위의 동물",
@@ -671,6 +697,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원"
    ],
@@ -681,6 +708,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "할리갈리 주니어",
@@ -696,6 +724,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "퍼니 버니",
@@ -709,6 +738,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "펭귄 얼음 깨기",
@@ -721,6 +751,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "텀블링 몽키",
     "젠가"
@@ -739,6 +770,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "킹도미노",
     "아줄",
@@ -753,6 +785,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "사보타지",
@@ -769,6 +802,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "달무티",
@@ -799,6 +833,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "패치워크",
@@ -812,6 +847,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "다빈치 코드",
@@ -838,6 +874,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "러브레터",
@@ -870,6 +907,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "러브레터",
     "다빈치 코드",
@@ -883,6 +921,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "달무티",
     "우노",
@@ -911,6 +950,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "스플렌더",
     "코드네임"
@@ -922,6 +962,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "펭귄 얼음 깨기",
@@ -938,6 +979,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -955,6 +997,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고 미니",
     "우노",
@@ -1000,6 +1043,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -1017,6 +1061,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -1048,6 +1093,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -1063,6 +1109,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "할리갈리",
@@ -1088,6 +1135,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "할리갈리",
@@ -1100,6 +1148,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -1113,6 +1162,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "슬리핑 퀸즈",
@@ -1125,6 +1175,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -1133,6 +1184,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "징고"
@@ -1144,6 +1196,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "징고"
@@ -1155,6 +1208,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "치킨 차차",
@@ -1167,6 +1221,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블"
    ],
@@ -1177,6 +1232,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "블로커스"
    ],
@@ -1187,6 +1243,7 @@
    "week": "2026-10-25",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "루미큐브",
@@ -1204,6 +1261,7 @@
    "week": "2026-10-25",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "딕싯",
     "우봉고",
@@ -1219,6 +1277,7 @@
    "week": "2026-10-25",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드",
     "라비린스",
@@ -1233,6 +1292,7 @@
    "week": "2026-10-25",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "젠가",
@@ -1251,6 +1311,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "블로커스",
     "다빈치 코드",
@@ -1264,6 +1325,7 @@
    "week": "2026-10-25",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "우봉고",
     "루미큐브",
@@ -1277,6 +1339,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "아줄"
@@ -1288,6 +1351,7 @@
    "week": "2026-10-25",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블",
@@ -1302,6 +1366,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "도블",
@@ -1325,6 +1390,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "코코너츠",
@@ -1343,6 +1409,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "라비린스",
     "아웃폭스드",
@@ -1369,6 +1436,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "딕싯",
@@ -1388,6 +1456,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "스플렌더",
     "다빈치 코드",
@@ -1401,6 +1470,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -1416,6 +1486,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "러시아워 주니어",
@@ -1439,6 +1510,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "젠가",
     "도블",
@@ -1451,6 +1523,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "젠가",
@@ -1471,6 +1544,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "슬리핑 퀸즈",
@@ -1489,6 +1563,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "티켓 투 라이드: 퍼스트 저니",
@@ -1515,6 +1590,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "셈셈 피자가게",
@@ -1531,6 +1607,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "할리갈리 컵스",
@@ -1545,6 +1622,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루핑루이",
     "아웃폭스드",
@@ -1559,6 +1637,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "아줄",
     "할리갈리 딜럭스"
@@ -1589,6 +1668,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "서펜티나",
     "우봉고",
@@ -1604,6 +1684,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -1626,6 +1707,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "텀블링 몽키",
     "펭귄 얼음 깨기",
@@ -1643,6 +1725,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "동물 위의 동물",
     "아웃폭스드",
@@ -1663,6 +1746,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "징고",
     "서펜티나",
@@ -1685,6 +1769,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "도블",
@@ -1698,6 +1783,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "펭귄 얼음 깨기",
     "서펜티나"
@@ -1709,6 +1795,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스파팅톤",
     "스킵피티"
@@ -1733,6 +1820,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "러시아워 주니어",
     "도블 키즈",
@@ -1747,6 +1835,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "동물 위의 동물",
     "할리갈리 주니어",
@@ -1769,6 +1858,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "펭귄 얼음 깨기",
@@ -1782,6 +1872,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "마이 퍼스트 카르카손",
@@ -1794,6 +1885,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "도블",
@@ -1813,6 +1905,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "할리갈리 주니어",
@@ -1830,6 +1923,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "퍼니 버니",
@@ -1842,6 +1936,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "서펜티나",
@@ -1857,6 +1952,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "서펜티나"
@@ -1868,6 +1964,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "아줄",
     "스플렌더",
@@ -1888,6 +1985,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "젝스님트",
@@ -1907,6 +2005,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "도블",
@@ -1919,6 +2018,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "원카드",
     "러브레터",
@@ -1936,6 +2036,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "러브레터",
     "스플렌더"
@@ -1947,6 +2048,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "달무티",
     "로보77",
@@ -1992,6 +2094,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "도블 포켓몬",
@@ -2044,6 +2147,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "원카드"
    ],
@@ -2054,6 +2158,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -2072,6 +2177,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "펭귄 얼음 깨기",
     "텀블링 몽키",
@@ -2088,6 +2194,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리"
@@ -2106,6 +2213,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "쏙쏙 키재기 벌레",
     "할리갈리 주니어",
@@ -2120,6 +2228,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -2151,6 +2260,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "로보77"
@@ -2162,6 +2272,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "서펜티나",
     "달무티",
@@ -2214,6 +2325,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -2229,6 +2341,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -2241,6 +2354,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블",
@@ -2253,6 +2367,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -2261,6 +2376,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "징고",
@@ -2273,6 +2389,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "타코 캣 고트 치즈 피자"
@@ -2284,6 +2401,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블"
@@ -2295,6 +2413,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블"
    ],
@@ -2305,6 +2424,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차"
    ],
@@ -2315,6 +2435,7 @@
    "week": "2026-11-01",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -2335,6 +2456,7 @@
    "week": "2026-11-01",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "딕싯",
     "블로커스",
@@ -2349,6 +2471,7 @@
    "week": "2026-11-01",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "라비린스",
     "딕싯",
@@ -2361,6 +2484,7 @@
    "week": "2026-11-01",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "젠가",
@@ -2378,6 +2502,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "블로커스",
     "러시아워",
@@ -2399,6 +2524,7 @@
    "week": "2026-11-01",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "다빈치 코드"
@@ -2410,6 +2536,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니"
    ],
@@ -2420,6 +2547,7 @@
    "week": "2026-11-01",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "우봉고",
@@ -2432,6 +2560,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "도블",
@@ -2498,6 +2627,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "아웃폭스드",
@@ -2515,6 +2645,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "티켓 투 라이드: 퍼스트 저니",
@@ -2528,6 +2659,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "코코너츠",
@@ -2545,6 +2677,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우봉고",
@@ -2587,6 +2720,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -2601,6 +2735,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -2618,6 +2753,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "스플렌더"
@@ -2629,6 +2765,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "스플렌더",
@@ -2650,6 +2787,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "다빈치 코드",
@@ -2669,6 +2807,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -2702,6 +2841,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -2719,6 +2859,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "루미큐브",
@@ -2735,6 +2876,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "할리갈리",
@@ -2757,6 +2899,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "할리갈리 딜럭스"
@@ -2768,6 +2911,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "서펜티나",
     "우봉고",
@@ -2782,6 +2926,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -2804,6 +2949,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "치킨 차차",
@@ -2818,6 +2964,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "동물 위의 동물"
    ],
@@ -2835,6 +2982,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리 딜럭스",
@@ -2852,6 +3000,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "징고",
@@ -2869,6 +3018,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "서펜티나",
     "할리갈리 주니어"
@@ -2880,6 +3030,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스파팅톤",
     "스킵피티"
@@ -2904,6 +3055,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "러시아워 주니어",
     "도블 키즈",
@@ -2917,6 +3069,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -2936,6 +3089,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "동물 위의 동물"
@@ -2947,6 +3101,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "동물 위의 동물",
@@ -2960,6 +3115,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블",
@@ -2976,6 +3132,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "징고",
@@ -2988,6 +3145,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기"
    ],
@@ -2998,6 +3156,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "젠가"
    ],
@@ -3008,6 +3167,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "펭귄 얼음 깨기"
@@ -3019,6 +3179,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "티켓 투 라이드",
     "코드네임",
@@ -3042,6 +3203,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "젝스님트",
@@ -3060,6 +3222,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "우봉고 미니",
@@ -3073,6 +3236,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "원카드",
     "할리갈리",
@@ -3086,6 +3250,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "우노",
@@ -3110,6 +3275,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "할리갈리",
@@ -3132,6 +3298,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노"
    ],
@@ -3149,6 +3316,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기"
    ],
@@ -3159,6 +3327,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "할리갈리 딜럭스",
@@ -3179,6 +3348,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "도블 키즈",
@@ -3196,6 +3366,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "서펜티나",
     "할리갈리 딜럭스",
@@ -3223,6 +3394,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -3237,6 +3409,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "다빈치 코드",
@@ -3250,6 +3423,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -3265,6 +3439,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "우노",
     "할리갈리",
@@ -3279,6 +3454,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -3294,6 +3470,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -3302,6 +3479,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블",
@@ -3315,6 +3493,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "도블"
    ],
@@ -3325,6 +3504,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "아웃폭스드"
@@ -3336,6 +3516,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "코코너츠",
@@ -3348,6 +3529,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -3356,6 +3538,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -3364,6 +3547,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -3372,6 +3556,7 @@
    "week": "2026-11-08",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -3390,6 +3575,7 @@
    "week": "2026-11-08",
    "model": "google/gemini-3.6-flash",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "러시아워",
@@ -3405,6 +3591,7 @@
    "week": "2026-11-08",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드",
     "딕싯 키즈",
@@ -3419,6 +3606,7 @@
    "week": "2026-11-08",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "우봉고",
     "우봉고 3D",
@@ -3436,6 +3624,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "블로커스",
@@ -3464,6 +3653,7 @@
    "week": "2026-11-08",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "루미큐브",
     "러시아워",
@@ -3484,6 +3674,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니",
     "다빈치 코드"
@@ -3502,6 +3693,7 @@
    "week": "2026-11-08",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "딕싯",
@@ -3514,6 +3706,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "아웃폭스드",
@@ -3540,6 +3733,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -3554,6 +3748,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "서펜티나",
     "도블",
@@ -3568,6 +3763,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "코코너츠",
     "러시아워",
@@ -3584,6 +3780,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -3601,6 +3798,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "루핑루이",
@@ -3615,6 +3813,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "햄버거 타이쿤",
     "타코 캣 고트 치즈 피자",
@@ -3627,6 +3826,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "스컬킹",
     "햄버거 타이쿤"
@@ -3638,6 +3838,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -3657,6 +3858,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "할리갈리 컵스",
@@ -3676,6 +3878,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -3698,6 +3901,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -3714,6 +3918,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "스플렌더",
     "다빈치 코드",
@@ -3732,6 +3937,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우봉고",
@@ -3747,6 +3953,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -3759,6 +3966,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 컵스",
     "꼬치의 달인",
@@ -3773,6 +3981,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -3793,6 +4002,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "할리갈리 컵스",
@@ -3809,6 +4019,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "꼬마돼지 서커스",
     "징고",
@@ -3834,6 +4045,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드"
    ],
@@ -3844,6 +4056,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "펭귄 얼음 깨기",
@@ -3862,6 +4075,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "텀블링 몽키",
     "루핑루이",
@@ -3875,6 +4089,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스파팅톤",
     "스킵피티"
@@ -3899,6 +4114,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블 키즈",
     "젠가"
@@ -3910,6 +4126,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "펭귄 얼음 깨기",
     "할리갈리 주니어",
@@ -3936,6 +4153,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "젠가",
@@ -3949,6 +4167,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -3957,6 +4176,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "치킨 차차"
@@ -3968,6 +4188,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "징고"
    ],
@@ -3978,6 +4199,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "치킨 차차"
@@ -3989,6 +4211,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "서펜티나",
     "할리갈리 주니어",
@@ -4018,6 +4241,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "펭귄 얼음 깨기",
@@ -4031,6 +4255,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "카탄",
     "아줄",
@@ -4050,6 +4275,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "러브레터",
     "다빈치 코드",
@@ -4064,6 +4290,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "타코 캣 고트 치즈 피자",
     "스플렌더",
@@ -4095,6 +4322,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": false,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -4103,6 +4331,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "우노",
@@ -4117,6 +4346,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "다빈치 코드",
@@ -4155,6 +4385,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "루핑루이",
@@ -4219,6 +4450,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "원카드",
     "햄버거 타이쿤",
@@ -4238,6 +4470,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -4264,6 +4497,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "다빈치 코드",
     "도블",
@@ -4278,6 +4512,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "우봉고 미니",
@@ -4297,6 +4532,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -4312,6 +4548,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "우노",
     "펭귄 얼음 깨기",
@@ -4329,6 +4566,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -4341,6 +4579,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -4386,6 +4625,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -4403,6 +4643,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "우노"
    ],
@@ -4413,6 +4654,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차"
    ],
@@ -4423,6 +4665,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -4431,6 +4674,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -4439,6 +4683,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "치킨 차차"
@@ -4450,6 +4695,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "치킨 차차",
     "도블"
@@ -4461,6 +4707,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -4469,6 +4716,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "치킨 차차"
    ],
@@ -4479,6 +4727,7 @@
    "week": "2026-11-15",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "도블",
@@ -4499,6 +4748,7 @@
    "week": "2026-11-15",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고",
     "블로커스",
@@ -4514,6 +4764,7 @@
    "week": "2026-11-15",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "러시아워 주니어",
@@ -4537,6 +4788,7 @@
    "week": "2026-11-15",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "젠가",
@@ -4556,6 +4808,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "우봉고",
     "루미큐브",
@@ -4572,6 +4825,7 @@
    "week": "2026-11-15",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "블로커스",
@@ -4593,6 +4847,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니"
    ],
@@ -4603,6 +4858,7 @@
    "week": "2026-11-15",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "루미큐브",
     "딕싯",
@@ -4616,6 +4872,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "카르카손",
@@ -4641,6 +4898,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "다빈치 코드",
@@ -4657,6 +4915,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "티켓 투 라이드",
@@ -4669,6 +4928,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "젠가",
     "할리갈리",
@@ -4684,6 +4944,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "티켓 투 라이드",
@@ -4743,6 +5004,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "블로커스",
@@ -4781,6 +5043,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "꼬치의 달인",
     "루핑루이",
@@ -4796,6 +5059,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "우봉고",
     "슬리핑 퀸즈"
@@ -4807,6 +5071,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "루미큐브",
@@ -4825,6 +5090,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "스플렌더",
     "할리갈리",
@@ -4842,6 +5108,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -4876,6 +5143,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -4892,6 +5160,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -4909,6 +5178,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -4926,6 +5196,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -4940,6 +5211,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리 컵스",
@@ -4955,6 +5227,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -4974,6 +5247,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블 키즈",
@@ -4989,6 +5263,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "징고",
     "퍼니 버니",
@@ -5014,6 +5289,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "킹도미노",
     "도블",
@@ -5031,6 +5307,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "펭귄 얼음 깨기",
@@ -5046,6 +5323,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 주니어",
     "도블",
@@ -5072,6 +5350,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스파팅톤",
     "스킵피티"
@@ -5096,6 +5375,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블 키즈",
     "젠가",
@@ -5109,6 +5389,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 주니어",
     "할리갈리 컵스",
@@ -5135,6 +5416,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "펭귄 얼음 깨기",
@@ -5147,6 +5429,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "꼬마돼지 서커스"
@@ -5158,6 +5441,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "치킨 차차",
@@ -5171,6 +5455,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "징고",
@@ -5183,6 +5468,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "펭귄 얼음 깨기"
@@ -5194,6 +5480,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "젠가"
    ],
@@ -5204,6 +5491,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "코코너츠"
    ],
@@ -5214,6 +5502,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "코드네임",
     "티켓 투 라이드",
@@ -5230,6 +5519,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "로스트 시티",
@@ -5243,6 +5533,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "젝스님트",
@@ -5257,6 +5548,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "원카드",
     "할리갈리",
@@ -5282,6 +5574,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "러브레터",
     "원카드",
@@ -5302,6 +5595,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "보난자",
@@ -5314,6 +5608,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "다빈치 코드",
@@ -5372,6 +5667,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -5380,6 +5676,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -5397,6 +5694,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -5411,6 +5709,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 딜럭스",
     "달무티",
@@ -5450,6 +5749,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -5464,6 +5764,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "할리갈리",
@@ -5480,6 +5781,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -5493,6 +5795,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "서펜티나",
@@ -5531,6 +5834,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -5548,6 +5852,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "우노"
@@ -5559,6 +5864,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블"
@@ -5570,6 +5876,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -5578,6 +5885,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -5586,6 +5894,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차"
    ],
@@ -5596,6 +5905,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블"
    ],
@@ -5606,6 +5916,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -5614,6 +5925,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -5622,6 +5934,7 @@
    "week": "2026-11-22",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "블로커스",
@@ -5640,6 +5953,7 @@
    "week": "2026-11-22",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "러시아워",
     "우봉고",
@@ -5653,6 +5967,7 @@
    "week": "2026-11-22",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "딕싯 키즈",
@@ -5673,6 +5988,7 @@
    "week": "2026-11-22",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "딕싯",
@@ -5687,6 +6003,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고",
     "러시아워",
@@ -5710,6 +6027,7 @@
    "week": "2026-11-22",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "우봉고",
@@ -5723,6 +6041,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니"
    ],
@@ -5733,6 +6052,7 @@
    "week": "2026-11-22",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "딕싯",
@@ -5745,6 +6065,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "도블",
@@ -5803,6 +6124,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "동물 위의 동물",
@@ -5818,6 +6140,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "꼬마돼지 서커스",
     "퍼니 버니",
@@ -5848,6 +6171,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "킹도미노",
     "스플렌더",
@@ -5887,6 +6211,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "루미큐브",
@@ -5933,6 +6258,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 컵스",
     "우노",
@@ -5971,6 +6297,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리 주니어",
     "블로커스"
@@ -5982,6 +6309,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "슬리핑 퀸즈"
@@ -5993,6 +6321,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "루미큐브",
@@ -6013,6 +6342,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "치킨 차차",
@@ -6029,6 +6359,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "우노",
@@ -6062,6 +6393,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -6078,6 +6410,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "타코 캣 고트 치즈 피자",
     "우노",
@@ -6099,6 +6432,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "루미큐브",
@@ -6111,6 +6445,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "꼬치의 달인",
@@ -6125,6 +6460,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -6142,6 +6478,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -6167,6 +6504,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리 주니어",
@@ -6183,6 +6521,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "꼬마돼지 서커스"
    ],
@@ -6193,6 +6532,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드",
     "블로커스"
@@ -6204,6 +6544,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "퍼니 버니",
@@ -6219,6 +6560,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -6240,6 +6582,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "스파팅톤",
     "도블",
@@ -6254,6 +6597,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "펭귄 얼음 깨기",
@@ -6267,6 +6611,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리 주니어",
@@ -6290,6 +6635,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "동물 위의 동물"
@@ -6301,6 +6647,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "꼬마돼지 서커스"
@@ -6325,6 +6672,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "할리갈리 주니어",
@@ -6344,6 +6692,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "꼬마돼지 서커스",
@@ -6358,6 +6707,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "펭귄 얼음 깨기",
     "치킨 차차"
@@ -6376,6 +6726,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -6384,6 +6735,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블"
@@ -6395,6 +6747,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "팬데믹",
@@ -6417,6 +6770,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "러브레터",
@@ -6432,6 +6786,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "다빈치 코드",
@@ -6444,6 +6799,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": true,
    "names": [
     "패치워크",
     "아줄",
@@ -6489,6 +6845,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "러브레터",
     "스플렌더 대결",
@@ -6523,6 +6880,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "젝스님트",
@@ -6536,6 +6894,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "다빈치 코드",
@@ -6595,6 +6954,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "달무티",
     "스플렌더"
@@ -6606,6 +6966,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -6638,6 +6999,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "다빈치 코드",
@@ -6650,6 +7012,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "서펜티나",
     "꼬마돼지 서커스",
@@ -6695,6 +7058,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "다빈치 코드",
@@ -6710,6 +7074,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "펭귄 얼음 깨기",
@@ -6726,6 +7091,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -6738,6 +7104,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "도블",
@@ -6758,6 +7125,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "꼬치의 달인",
@@ -6774,6 +7142,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -6787,6 +7156,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차"
    ],
@@ -6797,6 +7167,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -6805,6 +7176,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -6813,6 +7185,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차"
    ],
@@ -6823,6 +7196,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "타코 캣 고트 치즈 피자"
    ],
@@ -6833,6 +7207,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -6841,6 +7216,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -6849,6 +7225,7 @@
    "week": "2026-11-29",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "루미큐브",
@@ -6868,6 +7245,7 @@
    "week": "2026-11-29",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "우봉고",
@@ -6882,6 +7260,7 @@
    "week": "2026-11-29",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "동물 위의 동물",
@@ -6896,6 +7275,7 @@
    "week": "2026-11-29",
    "model": "serpapi/bing-copilot",
    "ok": true,
+   "any": false,
    "names": [
     "딕싯",
     "도블",
@@ -6912,6 +7292,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고",
     "블로커스",
@@ -6929,6 +7310,7 @@
    "week": "2026-11-29",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "블로커스",
     "라비린스",
@@ -6974,6 +7356,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니",
     "루미큐브"
@@ -6985,6 +7368,7 @@
    "week": "2026-11-29",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "블로커스",
     "루미큐브",
@@ -7000,6 +7384,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -7039,6 +7424,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -7056,6 +7442,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "도블",
@@ -7070,6 +7457,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -7087,6 +7475,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "쿼클",
     "타코 캣 고트 치즈 피자",
@@ -7100,6 +7489,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "쿼클",
     "타코 캣 고트 치즈 피자"
@@ -7111,6 +7501,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "젠가",
@@ -7128,6 +7519,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -7145,6 +7537,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "라비린스 주니어",
@@ -7190,6 +7583,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "스플렌더",
@@ -7221,6 +7615,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -7241,6 +7636,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블",
@@ -7259,6 +7655,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "우노",
@@ -7273,6 +7670,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "할리갈리 주니어",
@@ -7289,6 +7687,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "꼬마돼지 서커스",
@@ -7309,6 +7708,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "텀블링 몽키",
@@ -7322,6 +7722,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스파팅톤",
     "루미큐브",
@@ -7335,6 +7736,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "도블 키즈",
@@ -7349,6 +7751,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "쏙쏙 키재기 벌레",
@@ -7365,6 +7768,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "동물 위의 동물",
@@ -7377,6 +7781,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원"
    ],
@@ -7387,6 +7792,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "코코너츠",
@@ -7399,6 +7805,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -7407,6 +7814,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리 주니어"
@@ -7418,6 +7826,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "스플렌더",
     "아줄",
@@ -7440,6 +7849,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "달무티",
     "다빈치 코드",
@@ -7454,6 +7864,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "다빈치 코드",
     "젝스님트",
@@ -7466,6 +7877,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "스컬킹",
     "다빈치 코드",
@@ -7478,6 +7890,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "젠가"
    ],
@@ -7488,6 +7901,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "원카드"
    ],
@@ -7498,6 +7912,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -7516,6 +7931,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -7530,6 +7946,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "우노",
     "할리갈리",
@@ -7545,6 +7962,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "할리갈리 주니어",
@@ -7583,6 +8001,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -7610,6 +8029,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -7632,6 +8052,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -7644,6 +8065,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "치킨 차차",
@@ -7656,6 +8078,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -7664,6 +8087,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "우노"
    ],
@@ -7674,6 +8098,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -7682,6 +8107,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -7690,6 +8116,7 @@
    "week": "2026-12-06",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "쿼클",
@@ -7714,6 +8141,7 @@
    "week": "2026-12-06",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고",
     "러시아워",
@@ -7726,6 +8154,7 @@
    "week": "2026-12-06",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "동물 위의 동물",
     "아웃폭스드",
@@ -7742,6 +8171,7 @@
    "week": "2026-12-06",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "라비린스",
@@ -7780,6 +8210,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "퍼니 버니",
     "펭귄 얼음 깨기"
@@ -7791,6 +8222,7 @@
    "week": "2026-12-06",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "스플렌더",
@@ -7808,6 +8240,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "젠가",
@@ -7845,6 +8278,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "도블",
@@ -7859,6 +8293,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "티켓 투 라이드: 퍼스트 저니",
@@ -7873,6 +8308,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -7890,6 +8326,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "도블",
@@ -7914,6 +8351,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "쿼클",
     "스파팅톤",
@@ -7929,6 +8367,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -7949,6 +8388,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -7967,6 +8407,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "딕싯 키즈",
@@ -8000,6 +8441,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -8017,6 +8459,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "상어 아일랜드"
    ],
@@ -8027,6 +8470,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -8043,6 +8487,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -8055,6 +8500,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "치킨 차차",
@@ -8071,6 +8517,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "꼬마돼지 서커스",
     "퍼니 버니",
@@ -8102,6 +8549,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "도블",
@@ -8116,6 +8564,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "스킵피티"
    ],
@@ -8133,6 +8582,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "젠가",
@@ -8146,6 +8596,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -8163,6 +8614,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원",
     "징고",
@@ -8175,6 +8627,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원",
     "징고",
@@ -8194,6 +8647,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -8202,6 +8656,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -8210,6 +8665,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리 주니어",
     "도블 키즈"
@@ -8221,6 +8677,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "코드네임",
     "티켓 투 라이드",
@@ -8237,6 +8694,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "젝스님트",
     "다빈치 코드",
@@ -8251,6 +8709,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "루미큐브",
@@ -8271,6 +8730,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "아줄"
    ],
@@ -8281,6 +8741,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "다빈치 코드",
@@ -8347,6 +8808,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "스킵피티"
    ],
@@ -8364,6 +8826,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "우노",
@@ -8379,6 +8842,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -8393,6 +8857,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -8406,6 +8871,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "할리갈리 딜럭스",
@@ -8426,6 +8892,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "할리갈리",
@@ -8458,6 +8925,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -8472,6 +8940,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리"
@@ -8483,6 +8952,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "타코 캣 고트 치즈 피자",
     "다빈치 코드"
@@ -8494,6 +8964,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블"
    ],
@@ -8511,6 +8982,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "치킨 차차"
@@ -8522,6 +8994,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -8530,6 +9003,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -8538,6 +9012,7 @@
    "week": "2026-12-13",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "도블",
@@ -8555,6 +9030,7 @@
    "week": "2026-12-13",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "딕싯",
     "우봉고",
@@ -8570,6 +9046,7 @@
    "week": "2026-12-13",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "아웃폭스드",
     "딕싯",
@@ -8582,6 +9059,7 @@
    "week": "2026-12-13",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -8590,6 +9068,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "슬리핑 퀸즈",
     "스킵피티"
@@ -8608,6 +9087,7 @@
    "week": "2026-12-13",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "스플렌더",
@@ -8622,6 +9102,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -8642,6 +9123,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "꼬치의 달인",
     "할리갈리",
@@ -8658,6 +9140,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "할리갈리",
@@ -8698,6 +9181,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "펭귄 얼음 깨기",
@@ -8721,6 +9205,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "루핑루이",
     "도블 포켓몬",
@@ -8774,6 +9259,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "쿼클",
     "다빈치 코드"
@@ -8785,6 +9271,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -8804,6 +9291,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "우봉고",
     "다빈치 코드",
@@ -8821,6 +9309,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "라비린스",
@@ -8834,6 +9323,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "도블",
     "우봉고",
@@ -8847,6 +9337,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "상어 아일랜드"
@@ -8865,6 +9356,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "스킵피티",
     "꼬치의 달인",
@@ -8880,6 +9372,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "루핑루이",
     "도블",
@@ -8897,6 +9390,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "퍼니 버니",
     "치킨 차차",
@@ -8914,6 +9408,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": false,
    "names": [
     "꼬마돼지 서커스",
     "징고",
@@ -8926,6 +9421,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "징고",
     "할리갈리 주니어",
@@ -8939,6 +9435,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -8947,6 +9444,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "펭귄 얼음 깨기",
@@ -8959,6 +9457,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "쏙쏙 키재기 벌레",
     "할리갈리 주니어"
@@ -8970,6 +9469,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "첫 과수원"
    ],
@@ -8980,6 +9480,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "첫 과수원"
    ],
@@ -8990,6 +9491,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기"
    ],
@@ -9000,6 +9502,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -9008,6 +9511,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "펭귄 얼음 깨기",
     "도블",
@@ -9020,6 +9524,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "코드네임",
     "할리갈리",
@@ -9036,6 +9541,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "러브레터",
     "다빈치 코드",
@@ -9049,6 +9555,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "보난자",
     "카르카손",
@@ -9061,6 +9568,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "패치워크",
@@ -9080,6 +9588,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "달무티",
     "우노",
@@ -9104,6 +9613,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -9112,6 +9622,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": true,
    "names": [
     "펭귄 얼음 깨기",
     "할리갈리",
@@ -9134,6 +9645,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "다빈치 코드",
@@ -9148,6 +9660,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "할리갈리",
     "우노",
@@ -9179,6 +9692,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "도블",
@@ -9199,6 +9713,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "우노",
     "도블",
@@ -9224,6 +9739,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "할리갈리",
     "도블",
@@ -9237,6 +9753,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블 키즈",
     "할리갈리",
@@ -9249,6 +9766,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": false,
    "names": [
     "치킨 차차",
     "도블"
@@ -9260,6 +9778,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [],
    "claims": []
   },
@@ -9268,6 +9787,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "타코 캣 고트 치즈 피자"
    ],
@@ -9278,6 +9798,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -9286,6 +9807,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [],
    "claims": []
   },
@@ -9294,6 +9816,7 @@
    "week": "2026-12-20",
    "model": "anthropic/claude-haiku-5.5",
    "ok": true,
+   "any": false,
    "names": [
     "도블",
     "할리갈리",
@@ -9311,6 +9834,7 @@
    "week": "2026-12-20",
    "model": "google/gemini-3.5-flash-lite",
    "ok": true,
+   "any": true,
    "names": [
     "우봉고",
     "러시아워",
@@ -9325,6 +9849,7 @@
    "week": "2026-12-20",
    "model": "openai/gpt-6-luna",
    "ok": true,
+   "any": true,
    "names": [
     "아웃폭스드",
     "쿼클",
@@ -9352,6 +9877,7 @@
    "week": "2026-12-20",
    "model": "serpapi/google-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "러시아워",
     "우봉고",
@@ -9364,6 +9890,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-mode",
    "ok": true,
+   "any": true,
    "names": [
     "러시아워 주니어",
     "우봉고",
@@ -9378,6 +9905,7 @@
    "week": "2026-12-20",
    "model": "serpapi/naver-ai-overview",
    "ok": true,
+   "any": false,
    "names": [
     "루미큐브",
     "딕싯",

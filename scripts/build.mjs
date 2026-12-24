@@ -61,7 +61,7 @@ const games = catalog.games.map((g) => {
 }).filter((g) => g.named > 0).sort((a, b) => b.named - a.named); // AI 답변에 한 번도 안 나온 게임은 싣지 않는다
 const bySlug = Object.fromEntries(games.map((g) => [g.name, g]));
 const lite = games.map((g) => ({
-  name: g.name, slug: g.slug, named: g.named, sibs: g.sibs.filter((s) => bySlug[s]),
+  name: g.name, slug: g.slug, named: g.named, sibs: g.sibs.filter((s) => bySlug[s]), gr: g.entity && `${GR}/e/${encodeURIComponent(g.entity)}`,
   box: g.box && { min: g.box.min, max: g.box.max, age: g.box.age, minutes: g.box.minutes },
   said: g.said.map(({ min, max, n }) => ({ min, max, n })),
 }));
@@ -69,6 +69,8 @@ const boxed = games.filter((g) => g.box);
 const withSaid = ok.filter((a) => a.claims.length).length;
 const onBoxed = allClaims.filter((c) => bySlug[c.game]?.box);
 const wrong = onBoxed.filter((c) => differs(c, bySlug[c.game].box));
+const anySaid = ok.filter((a) => a.any).length, noCount = total - anySaid; // 인원 표기가 글 어디에도 없는 답
+const top10 = games.slice(0, 10), small = top10.filter((g) => g.box && g.box.max <= 4); // 가장 많이 나온 10개 중 4명까지인 게임
 const editions = boxed.filter((g) => g.sibs.some((s) => bySlug[s]?.box && label(bySlug[s].box) !== label(g.box)) && rootOf(g.name) === g.name);
 
 // ---------- 화면 조각 ----------
@@ -115,9 +117,9 @@ ${banner}<main id="main">
 ${body}
 </main>
 <footer class="foot">
-  <p><strong>출처: GenRank.com</strong> · <a href="${GR}/c/${data.category.key}">${esc(data.category.name)} 카테고리</a>의 질문 ${data.questions.length}개에 AI 서비스들이 한 답변 ${total}편(${period} 측정)을 GenRank.com API로 받아 썼습니다. 게임이 답변 몇 편에 나왔는지, AI가 인원을 뭐라고 했는지는 이 서비스가 그 답변에서 규칙으로 센 값이고 GenRank.com이 낸 순위나 지수가 아닙니다.</p>
-  <p>상자 인원·나이·시간은 국내 발매사 <a href="https://www.koreaboardgames.com/">코리아보드게임즈</a> 상품 페이지의 「상품 주요 정보」에 적힌 값을 ${esc(catalog.games.find((g) => g.box).box.checked)}에 확인해 옮긴 것입니다. 같은 이름이라도 판과 발매 연도에 따라 다를 수 있으니, 사기 전에는 게임 화면의 발매사 링크와 상자 옆면을 확인하세요.</p>
-  <p><a href="${REPO}">GitHub 저장소</a> · <a href="${url('found/')}">세는 규칙과 고른 문장</a> · 글꼴 <a href="${url('licenses/Pretendard-OFL.txt')}">Pretendard</a>, <a href="${url('licenses/Barlow-OFL.txt')}">Barlow Condensed</a>(SIL OFL 1.1)</p>
+  <p><strong>출처: GenRank.com</strong> · <a href="${GR}/c/${data.category.key}">${esc(data.category.name)} 카테고리</a> 질문 ${data.questions.length}개의 AI 답변 ${total}편(${period} 측정). 편수와 인원은 이 서비스가 답변에서 규칙으로 센 값이고 GenRank.com의 순위나 지수가 아닙니다.</p>
+  <p>상자 인원은 한국어판을 낸 <a href="https://www.koreaboardgames.com/">코리아보드게임즈</a> 상품 페이지에서 ${esc(catalog.games.find((g) => g.box).box.checked)}에 확인했습니다. 판마다 다를 수 있으니 상자 옆면도 보세요.</p>
+  <p><a href="${REPO}">GitHub 저장소</a> · <a href="${url('found/')}#h-how">세는 규칙</a> · 글꼴 <a href="${url('licenses/Pretendard-OFL.txt')}">Pretendard</a>, <a href="${url('licenses/Barlow-OFL.txt')}">Barlow Condensed</a>(SIL OFL 1.1)</p>
 </footer>
 </body>
 </html>
@@ -159,6 +161,7 @@ function finder(n, home) {
 <section class="result" id="result" aria-labelledby="h-yes">
 ${result(lite, n, BASE, total)}
 </section>
+<p class="tease">AI 답변 ${total}편 가운데 ${noCount}편은 몇 명이 하는 게임인지 적지 않았습니다. <a href="${url('found/')}">답변에서 찾은 사실 보기</a></p>
 <section class="tools" aria-label="이어서 할 일">
   <label class="switch"><input type="checkbox" id="only-own"><span>집에 있는 게임만 보기</span></label>
   <p class="how" id="own-note">게임 옆 「집에 있음」을 한 번 눌러 두면 이 전화기에 기억해서, 다음에 모였을 때 집에 있는 게임 중에 되는 것만 볼 수 있습니다.</p>
@@ -175,16 +178,16 @@ const yesCount = (n) => boxed.filter((g) => fits(g.box, n)).length;
 pages.push({
   path: '', og: 'index', cls: 'home',
   title: `${NAME} — 손가락을 올린 만큼, 같이 할 수 있는 보드게임`,
-  desc: `모인 사람이 전화기에 손가락을 하나씩 올리면 그 인원을 세어, AI가 추천한 보드게임 ${games.length}개 가운데 상자 인원에 맞는 것만 남깁니다. AI 답변 ${total}편과 발매사 상자 인원을 맞대어 봤습니다. 출처: GenRank.com`,
+  desc: `모인 사람이 전화기에 손가락을 하나씩 올리면 그 인원을 세어, AI가 추천한 보드게임 ${games.length}개 가운데 상자 인원에 맞는 것만 남깁니다. AI 답변 ${total}편과 한국어판 상자 인원을 맞대어 봤습니다. 출처: GenRank.com`,
   body: finder(DEFAULT_N, true),
 });
-ogs.push({ name: 'index', big: '손가락을 올린 만큼', line1: '같이 할 수 있는 보드게임만 남깁니다', line2: `AI 답변 ${total}편 × 발매사 상자 인원`, range: { min: 1, max: 7 }, n: 7 });
+ogs.push({ name: 'index', big: '손가락을 올린 만큼', line1: '같이 할 수 있는 보드게임만 남깁니다', line2: `AI 답변 ${total}편 × 상자에 적힌 인원`, range: { min: 1, max: 7 }, n: 7 });
 for (let n = 1; n <= MAX_N; n++) {
   const k = yesCount(n), top = boxed.filter((g) => fits(g.box, n)).slice(0, 4).map((g) => g.name);
   pages.push({
     path: `n/${n}/`, og: `n${n}`,
     title: `${nTitle(n)} ${k}개 — ${NAME}`,
-    desc: `${n}명이 한 판에 할 수 있는 보드게임 ${k}개${top.length ? `: ${top.join(', ')} 등` : ''}. AI 답변 ${total}편에 나온 게임을 발매사 상자 인원으로 걸렀습니다. 출처: GenRank.com`,
+    desc: `${n}명이 한 판에 할 수 있는 보드게임 ${k}개${top.length ? `: ${top.join(', ')} 등` : ''}. AI 답변 ${total}편에 나온 게임을 한국어판 상자 인원으로 걸렀습니다. 출처: GenRank.com`,
     body: finder(n, false),
   });
   ogs.push({ name: `n${n}`, big: `${n}명이 할 수 있는 보드게임`, line1: `상자 인원에 ${n}명이 들어가는 게임 ${k}개`, line2: top.slice(0, 3).join(' · '), range: { min: n, max: n }, n });
@@ -195,8 +198,8 @@ games.forEach((g, i) => {
   const b = g.box, top = g.said[0];
   const lead = b
     ? `상자에는 <strong>${label(b)}</strong>, 만 ${b.age}세부터, ${minutes(b.minutes)}이라고 적혀 있습니다.`
-    : top ? `발매사 상품 페이지에서 인원을 찾지 못했습니다. AI 답변 ${top.n}편은 <strong>${label(top)}</strong>이라고 했습니다.`
-      : '발매사 상품 페이지에서 인원을 찾지 못했고, AI 답변에도 인원이 적혀 있지 않았습니다.';
+    : top ? `코리아보드게임즈 상품 페이지에서 인원을 찾지 못했습니다. AI 답변 ${top.n}편은 <strong>${label(top)}</strong>이라고 했습니다.`
+      : '코리아보드게임즈 상품 페이지에서 인원을 찾지 못했고, AI 답변에도 인원이 적혀 있지 않았습니다.';
   const range = b || top;
   const off = b ? g.claims.filter((c) => differs(c, b)).length : 0;
   const perQ = data.questions.map((q) => ({ q, n: ok.filter((a) => a.q === q.slug && a.names.includes(g.name)).length })).filter((x) => x.n).sort((a, b2) => b2.n - a.n);
@@ -204,13 +207,13 @@ games.forEach((g, i) => {
   pages.push({
     path: `game/${g.slug}/`, og: `g${i}`,
     title: `${g.name} 몇 명이 하나 — ${b ? `상자 ${label(b)}` : top ? `AI 답변 ${label(top)}` : '인원 확인 못 함'} · ${NAME}`,
-    desc: `${josa(g.name, '은', '는')} ${b ? `상자에 ${label(b)}, 만 ${b.age}세부터, ${minutes(b.minutes)}으로 적혀 있습니다.` : '발매사 상품 페이지에서 인원을 찾지 못했습니다.'} AI 답변 ${total}편 중 ${g.named}편에 나왔고${g.claims.length ? `, 인원을 적은 문장 ${g.claims.length}개 가운데 ${b ? `상자와 다른 것은 ${off}개` : `가장 많은 것은 ${label(top)}`}입니다` : ' 인원을 적은 답은 없었습니다'}. 출처: GenRank.com`,
+    desc: `${josa(g.name, '은', '는')} ${b ? `상자에 ${label(b)}, 만 ${b.age}세부터, ${minutes(b.minutes)}으로 적혀 있습니다.` : '코리아보드게임즈 상품 페이지에서 인원을 찾지 못했습니다.'} AI 답변 ${total}편 중 ${g.named}편에 나왔고${g.claims.length ? `, 인원을 적은 문장 ${g.claims.length}개 가운데 ${b ? `상자와 다른 것은 ${off}개` : `가장 많은 것은 ${label(top)}`}입니다` : ' 인원을 적은 답은 없었습니다'}. 출처: GenRank.com`,
     ld: b && { '@context': 'https://schema.org', '@type': 'Game', name: g.name, numberOfPlayers: { '@type': 'QuantitativeValue', minValue: b.min, maxValue: b.max }, typicalAgeRange: `${b.age}-`, url: abs(`game/${g.slug}/`) },
     body: `<h1>${esc(g.name)}, 몇 명이 하나요</h1>
 <p class="intro">${lead}</p>
 ${range ? `<div class="scale">${seats(range, null, b ? 'wide' : 'wide said')}<span class="ticks" aria-hidden="true">${Array.from({ length: 10 }, (_, k) => `<i>${k + 1}</i>`).join('')}</span></div>` : ''}
 ${b ? `<p class="src">상자 값 출처: 코리아보드게임즈 <a href="${esc(b.url)}">「${esc(b.product)}」 상품 페이지</a>의 상품 주요 정보 “${esc(b.line)}” · ${esc(b.checked)} 확인</p>` : ''}
-<label class="own solo"><input type="checkbox" data-own="${esc(g.name)}"><span>우리 집에 있음</span></label>
+<label class="own solo"><input type="checkbox" data-own="${esc(g.name)}"><span>집에 있음</span></label>
 <section class="block" aria-labelledby="h-ai">
 <h2 id="h-ai">AI는 몇 명이라고 했나</h2>
 ${g.claims.length ? `<p class="how">AI 답변 ${total}편 중 ${g.named}편이 ${esc(josa(g.name, '을', '를'))} 꼽았고, 그 가운데 인원을 적은 문장은 ${g.claims.length}개입니다.${b ? ` 상자와 다른 것은 ${off}개입니다.` : ''}</p>
@@ -243,7 +246,7 @@ pages.push({
 <p class="intro">GenRank.com이 AI 서비스들에 물은 보드게임 질문 ${data.questions.length}개의 답변 ${total}편에 나온 게임입니다. 채운 자리가 상자에 적힌 인원이고, AI 답변에 많이 나온 순서입니다.</p>
 <ul class="games all">${games.map((g) => `<li>
 <a class="name" href="${url(`game/${g.slug}/`)}">${esc(g.name)}</a>${seats(g.box || g.said[0], null, g.box ? '' : 'said')}
-<span class="facts">${g.box ? `상자 ${label(g.box)} · 만 ${g.box.age}세부터 · ${minutes(g.box.minutes)}` : g.said[0] ? `상자 확인 못 함 · AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함` : '상자 확인 못 함 · AI 답변에도 인원 없음'}</span><span class="by">AI 답변 ${g.named}편에 나옴</span>
+<span class="facts">${g.box ? `상자 ${label(g.box)} · 만 ${g.box.age}세부터 · ${minutes(g.box.minutes)}` : g.said[0] ? `상자 확인 못 함 · AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함` : '상자 확인 못 함 · AI 답변에도 인원 없음'}</span><span class="by">${g.entity ? `<a href="${GR}/e/${encodeURIComponent(g.entity)}">GenRank.com</a> ` : ''}AI 답변 ${g.named}편에 나옴</span>
 </li>`).join('')}</ul>
 ${src(' · 몇 편에 나왔는지는 이 서비스가 답변 원문에서 이름을 찾아 센 값입니다')}`,
 });
@@ -279,13 +282,15 @@ const svcRows = [...new Set(ok.map((a) => service(a.model)))].map((s) => {
 }).sort((a, b) => b.said - a.said);
 pages.push({
   path: 'found/', og: 'found',
-  title: `AI가 말한 보드게임 인원, 상자와 맞대어 보니 — 답변 ${total}편에서 찾은 사실`,
-  desc: `보드게임 질문 ${data.questions.length}개의 AI 답변 ${total}편 가운데 인원을 적은 답 ${withSaid}편. 상자 인원을 확인한 게임의 문장 ${onBoxed.length}개 중 상자와 다른 것은 ${wrong.length}개였고, 이름이 비슷한 다른 판이 섞여 나옵니다. 출처: GenRank.com`,
-  body: `<h1>AI가 말한 인원은 대체로 상자와 같고, 판 이름에서 갈립니다</h1>
-<p class="intro">GenRank.com이 ${period} 동안 AI 서비스들에 물은 보드게임 질문 ${data.questions.length}개의 답변 ${total}편을 받아, 게임 이름 옆에 적힌 인원을 규칙으로 골라 발매사 상자 인원과 맞대어 봤습니다. 아래 숫자는 GenRank.com이 낸 결과가 아니라 이 서비스가 센 값입니다.</p>
+  title: `AI는 보드게임을 권하며 몇 명이 하는지 말할까 — 답변 ${total}편에서 찾은 사실`,
+  desc: `아이·가족 보드게임 질문 ${data.questions.length}개의 AI 답변 ${total}편 가운데 ${noCount}편에는 인원 표기가 없었습니다. 가장 많이 권한 게임 10개 중 ${small.length}개는 상자 인원이 4명까지였고, 인원을 적은 문장 ${onBoxed.length}개 중 상자와 다른 것은 ${wrong.length}개였습니다. 출처: GenRank.com`,
+  body: `<h1>AI 답변 ${total}편 중 ${noCount}편은 몇 명이 하는 게임인지 적지 않았습니다</h1>
+<p class="intro">GenRank.com이 ${period} 동안 AI 서비스들에 물은 아이·가족 보드게임 질문 ${data.questions.length}개의 답변 ${total}편을 받아, 인원을 적었는지 세고 한국어판 상자 인원과 맞대어 봤습니다. 아래 숫자는 GenRank.com이 낸 결과가 아니라 이 서비스가 센 값입니다.</p>
 <ul class="facts-list">
-<li><b class="num">${withSaid}</b><span>편. 답변 ${total}편 가운데 게임 이름 옆에 인원을 적은 답입니다. 나머지 ${total - withSaid}편은 인원 없이 게임만 추천했습니다.</span></li>
-<li><b class="num">${wrong.length}</b><span>개. 상자 인원을 확인한 게임에 대해 AI가 적은 인원 문장 ${onBoxed.length}개 가운데 상자와 다른 것입니다. 아래에 전부 실었습니다.</span></li>
+<li><b class="num">${noCount}</b><span>편. “2~4명”, “4인용” 같은 인원 표기가 글 어디에도 없는 답입니다(${total}편의 ${Math.round(noCount / total * 100)}%). 인원 표기가 있는 답은 ${anySaid}편이고, 그 가운데 게임 이름 옆에 붙여 적어 이 서비스가 셀 수 있었던 답은 ${withSaid}편입니다.</span></li>
+<li><b class="num">${small.length}</b><span>개. AI 답변에 가장 많이 나온 게임 10개 가운데 상자 인원이 4명까지인 게임입니다(${small.map((g) => esc(g.name)).join(', ')}). 다섯 명이 모이면 이 게임들은 한 판에 못 합니다.</span></li>
+<li><b class="num">${yesCount(7)}</b><span>개. 상자 인원을 확인한 게임 ${boxed.length}개 가운데 일곱 명이 한 판에 할 수 있는 게임입니다. 네 명이면 ${yesCount(4)}개, 다섯 명이면 ${yesCount(5)}개로 줄어듭니다.</span></li>
+<li><b class="num">${wrong.length}</b><span>개. 상자 인원을 확인한 게임에 대해 AI가 적은 인원 문장 ${onBoxed.length}개 가운데 상자와 다른 것입니다. 인원을 적었을 때는 대체로 맞았습니다. 다른 문장은 아래에 전부 실었습니다.</span></li>
 <li><b class="num">${editions.length}</b><span>개. 이름이 비슷한 다른 판과 인원이 다른 게임입니다. ${editions.slice(0, 3).map((g) => { const s = g.sibs.map((x) => bySlug[x]).find((x) => x?.box && label(x.box) !== label(g.box)); return `${esc(josa(g.name, '은', '는'))} ${label(g.box)}, ${esc(josa(s.name, '은', '는'))} ${label(s.box)}`; }).join('. ')}.</span></li>
 </ul>
 <section class="block" aria-labelledby="h-off">
@@ -322,7 +327,7 @@ ${src()}
 <p>잘못 붙이는 것보다 놓치는 쪽을 택한 규칙이라, 인원을 적었는데 세지 못한 답이 있습니다. 이름을 등록해 둔 게임은 ${catalog.games.length}개이고 그 밖의 게임은 세지 않았습니다. 잘못 붙은 문장을 보시면 <a href="${REPO}/issues">저장소에 알려 주세요</a>.</p>
 </section>`,
 });
-ogs.push({ name: 'found', big: 'AI가 말한 인원, 상자와 맞대어 보니', line1: `인원을 적은 문장 ${onBoxed.length}개 중 상자와 다른 것 ${wrong.length}개`, line2: '이름이 비슷한 다른 판에서 갈립니다', range: { min: 2, max: 6 }, n: 7 });
+ogs.push({ name: 'found', big: `AI 답변 ${total}편 중 ${noCount}편은 인원이 없습니다`, line1: `가장 많이 권한 게임 10개 중 ${small.length}개는 4명까지`, line2: '상자에 적힌 인원과 맞대어 봤습니다', range: { min: 2, max: 4 }, n: 5 });
 
 // ---------- 쓰기 ----------
 const dist = new URL('dist/', root);

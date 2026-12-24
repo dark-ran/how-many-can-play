@@ -3,7 +3,7 @@
 // 키는 환경 변수 GENRANK_API_KEY로만 읽는다. 저장소와 화면에는 넣지 않는다.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { matcher, claims, mentioned, exactGame } from '../src/extract.mjs';
+import { matcher, claims, mentioned, exactGame, spans } from '../src/extract.mjs';
 
 const BASE = 'https://www.genrank.com/api/v2';
 const CATEGORY = 'products-baby-boardgames';
@@ -77,7 +77,9 @@ async function main() {
         const text = r.status === 'ok' ? r.response_text || '' : '';
         // GenRank.com이 붙인 엔티티 가운데 이 서비스가 다루는 게임만 주소를 남긴다
         for (const e of r.entities || []) { const g = exactGame(e.name, m); if (g) entities[g] ??= e.slug; }
-        answers.push({ q: q.slug, week, model: r.model_id, ok: !!text, names: mentioned(text, m), claims: claims(text, m) });
+        // any: 게임에 붙이지 못했더라도 "2~4명" 같은 인원 표기가 글 어디에든 있는가
+        const found = claims(text, m);
+        answers.push({ q: q.slug, week, model: r.model_id, ok: !!text, any: found.length > 0 || text.split('\n').some((l) => spans(l).length > 0), names: mentioned(text, m), claims: found });
       }
     }
   }

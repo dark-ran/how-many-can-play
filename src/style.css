@@ -171,6 +171,10 @@ details[open] > summary::after { transform: translateY(0.1rem) rotate(-135deg); 
 .acts { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.5rem; }
 .acts button { flex: 1 1 10rem; }
 #share { background: var(--ink); color: var(--paper); }
+#choose { width: 100%; margin-bottom: 0.5rem; }
+.games li.chosen { outline: 3px solid var(--felt); outline-offset: 0.4rem; border-radius: 0.25rem; }
+.games li.chosen::before { content: "오늘은 이 게임"; grid-column: 1 / -1; font-size: 0.875rem; font-weight: 600; color: var(--felt); }
+.tease { margin: 2rem 0 0; max-width: 38rem; font-size: 0.9375rem; line-height: 1.6; }
 #share:hover { background: var(--felt); border-color: var(--felt); }
 
 .src { font-size: 0.875rem; line-height: 1.6; color: var(--sub); }

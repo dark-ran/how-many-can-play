@@ -33,8 +33,9 @@ test('그린 결과', () => {
   assert.match(html, /<b class="num">7<\/b>명이 할 수 있는 게임 <b class="num">1<\/b>개/);
   assert.match(html, /두 판으로 나눠 앉으면 <a href="\/b\/n\/4\/">4명이 하는 게임<\/a>과 <a href="\/b\/n\/3\/">3명/);
   assert.match(html, /할리갈리는 2~6명이라 7명은 안 됩니다/);
-  assert.match(html, /AI 답변 19편에 나옴 · 인원을 적은 문장 3개 모두 상자와 같음/);
-  assert.match(result(games, 5, '/b/', 527), /AI 답변 200편에 나옴 · 인원을 적은 문장 16개 중 15개가 상자와 같음/);
+  assert.match(html, /AI 답변 19편에 나옴/);
+  assert.match(html, /<li class="y" data-game=/);
+  assert.match(result(games, 5, '/b/', 527), /AI 답변 200편에 나옴/);
   assert.ok(!/undefined|NaN/.test(html));
   assert.match(result(games, 12, '/b/', 527), /찾지 못했습니다/);
 });

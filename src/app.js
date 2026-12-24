@@ -28,6 +28,20 @@ document.addEventListener('change', (e) => {
 });
 markOwned();
 
+// ---------- 하나만 골라 주기: 집에 있는 게임이 있으면 그중에서 ----------
+document.addEventListener('click', (e) => {
+  if (e.target.id !== 'choose') return;
+  const all = [...document.querySelectorAll('#result li.y')], mine = all.filter((li) => li.classList.contains('owned')), from = mine.length ? mine : $('only-own')?.checked ? [] : all;
+  if (!from.length) return;
+  const pool = from.filter((li) => !li.classList.contains('chosen'));
+  const li = pool[Math.floor(Math.random() * pool.length)] || from[0];
+  for (const x of all) x.classList.toggle('chosen', x === li);
+  li.closest('details')?.setAttribute('open', '');
+  e.target.textContent = '다른 걸로 다시 고르기';
+  li.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  li.querySelector('a').focus({ preventScroll: true });
+});
+
 if (pad) {
   const { default: games } = await import('./data.mjs');
   let n = +pad.dataset.n;

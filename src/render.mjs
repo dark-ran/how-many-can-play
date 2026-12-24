@@ -47,14 +47,13 @@ const facts = (b) => `상자 ${label(b)} · 만 ${b.age}세부터 · ${minutes(b
 const own = (g) => `<label class="own"><input type="checkbox" data-own="${esc(g.name)}"><span>집에 있음</span></label>`;
 const link = (g, base) => `<a class="name" href="${base}game/${encodeURIComponent(g.slug)}/">${esc(g.name)}</a>`;
 const count = (list) => list.reduce((s, c) => s + c.n, 0);
-// AI가 그 게임의 인원을 적은 문장 가운데 상자와 같은 것이 몇 개인지
-const agree = (g) => { const k = count(g.said), same = count(g.said.filter((c) => (c.min == null || c.min === g.box.min) && (c.max == null || c.max === g.box.max))); return !k ? ' · 인원을 적은 문장은 없음' : same === k ? ` · 인원을 적은 문장 ${k}개 모두 상자와 같음` : ` · 인원을 적은 문장 ${k}개 중 ${same}개가 상자와 같음`; };
+const by = (g) => `<span class="by">${g.gr ? `<a href="${esc(g.gr)}">GenRank.com</a> ` : ''}AI 답변 ${g.named}편에 나옴</span>`;
 
 export function result(games, n, base, total) {
   const { yes, near, ai } = split(games, n);
-  const row = ({ g, differ, others }) => `<li data-game="${esc(g.name)}">
+  const row = ({ g, differ, others }) => `<li class="y" data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.box, n)}
-<span class="facts">${facts(g.box)}</span><span class="by">AI 답변 ${g.named}편에 나옴${agree(g)}</span>
+<span class="facts">${facts(g.box)}</span>${by(g)}
 ${differ.length ? `<span class="warn">AI 답변 ${count(differ)}편은 ${differ.map(label).join(', ')}이라고 했습니다. 상자는 ${label(g.box)}입니다.</span>` : ''}${others.length ? `<span class="warn">${others.map((s) => `${esc(josa(s.name, '은', '는'))} ${label(s.box)}`).join(', ')}이라 ${n}명은 안 됩니다. 상자 이름을 확인하세요.</span>` : ''}
 ${own(g)}</li>`;
   const nearRow = ({ g, differ, instead }) => `<li data-game="${esc(g.name)}">
@@ -64,19 +63,20 @@ ${instead.length ? `<span class="warn">${instead.map((s) => `<a href="${base}gam
 </li>`;
   const aiRow = (g) => `<li data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.said[0], n, 'said')}
-<span class="facts">AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함</span><span class="by">AI 답변 ${g.named}편에 나옴</span>
+<span class="facts">AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함</span>${by(g)}
 ${own(g)}</li>`;
   const a = Math.ceil(n / 2), b = n - a;
   const SHOW = 8;
   const list = (rows) => rows.length <= SHOW ? `<ul class="games">${rows.join('')}</ul>`
     : `<ul class="games">${rows.slice(0, SHOW).join('')}</ul><details class="more"><summary>${rows.length - SHOW}개 더 보기</summary><ul class="games">${rows.slice(SHOW).join('')}</ul></details>`;
   return `<h2 id="h-yes" tabindex="-1"><b class="num">${n}</b>명이 할 수 있는 게임 <b class="num">${yes.length}</b>개</h2>
-<p class="how">AI 답변 ${total}편에 나온 보드게임 가운데, 발매사가 적은 상자 인원에 ${n}명이 들어가는 것입니다. AI 답변에 많이 나온 순서입니다.</p>
+<p class="how">아이·가족 보드게임을 묻는 질문에 AI가 한 답변 ${total}편에 나온 게임 가운데, 한국어판 상자에 적힌 인원에 ${n}명이 들어가는 것입니다. AI 답변에 많이 나온 순서이고, 채운 점이 그 게임을 할 수 있는 인원, 초록 고리가 지금 인원입니다.</p>
+${yes.length > 1 ? '<button type="button" id="choose">이 중에 하나만 골라 주세요</button>' : ''}
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}
 ${near.length ? `<section class="grp"><h3>이름만 보고 꺼내면 안 되는 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
 ${ai.length ? `<section class="grp"><h3>AI가 ${n}명도 된다고 했지만 상자를 확인하지 못한 게임</h3>
-<p class="how">발매사 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원은 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
+<p class="how">코리아보드게임즈 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원은 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
 ${list(ai.map(aiRow))}</section>` : ''}`;
 }
 

@@ -1,6 +1,6 @@
 // 브라우저 회귀 시험. Playwright의 page를 받는 함수 하나입니다(Playwright MCP의 run_code나 page를 넘기는 스크립트로 실행).
 // 배포 주소나 `npm start`로 띄운 주소를 BASE에 적습니다. 돌려주는 글의 마지막 줄이 "실패 0"이어야 합니다.
-// 손가락은 크롬 개발자 도구 규약(Input.dispatchTouchEvent)으로 여러 점을 동시에 눌러 흉내 냅니다. 실제 전화기 확인은 docs/phone-check.md.
+// 손가락은 크롬 개발자 도구 규약(Input.dispatchTouchEvent)으로 여러 점을 동시에 눌러 흉내 냅니다. 잰 값은 docs/phone-check.md.
 async (page) => {
   const BASE = 'https://dark-ran.github.io/how-many-can-play'; // 로컬은 http://127.0.0.1:4174/how-many-can-play
   const fail = [], note = [];
@@ -86,6 +86,8 @@ async (page) => {
   await page.locator('#result .games li .own').first().click();
   await page.reload({ waitUntil: 'load' });
   check(await page.locator('#result .games li input').first().isChecked(), '집에 있음 표시가 새로 열면 사라짐');
+  await page.locator('#choose').click();
+  check(await page.evaluate(() => { const c = document.querySelectorAll('#result li.chosen'); return c.length === 1 && c[0].classList.contains('owned'); }), '하나만 골라 주기: 집에 있는 게임을 고르지 않음');
   await page.locator('label.switch').click();
   const shown = await page.evaluate(() => [...document.querySelectorAll('#result .games li')].filter((e) => e.getBoundingClientRect().height > 0).map((e) => e.dataset.game));
   check(shown.length === 1 && shown[0] === first, '집에 있는 게임만 보기: ' + shown.join(','));
