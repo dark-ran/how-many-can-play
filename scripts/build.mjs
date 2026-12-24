@@ -76,7 +76,7 @@ const editions = boxed.filter((g) => g.sibs.some((s) => bySlug[s]?.box && label(
 // ---------- 화면 조각 ----------
 const VERSION = `${lastWeek}.${today}.${Date.now().toString(36)}`; // 만들 때마다 달라야 서비스 워커가 저장분을 새로 받는다
 const banner = status.ok ? '' : `<p class="notice">GenRank.com에서 새 측정 주를 받지 못해 ${weekLabel(lastWeek)}까지 받아 둔 답변으로 보여 드립니다. (${esc(String(status.checked_at || '').slice(0, 10))} 확인)</p>\n`;
-const src = (extra = '') => `<p class="src">출처: GenRank.com <a href="${GR}/c/${data.category.key}">${esc(data.category.name)} 카테고리</a> · 측정 주 ${weekLabel(firstWeek)} ~ ${weekLabel(lastWeek)}${extra}</p>`;
+const src = (extra = '') => `<p class="src">출처: GenRank.com <a href="${GR}/c/${data.category.key}">${esc(data.category.name)} 카테고리</a> · 측정 기간 ${weekFull(firstWeek)} ~ ${weekLabel(lastWeek)}${extra}</p>`;
 const gameLink = (g) => `<a href="${url(`game/${g.slug}/`)}">${esc(g.name)}</a>`;
 
 function page({ path, title, desc, og, body, cls = '', ld }) {
@@ -155,7 +155,7 @@ function finder(n, home) {
   </div>
   <div class="step">
     <button type="button" id="less" aria-label="한 명 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-    <span id="step-note">손가락 대신 − +로 바꿀 수도 있습니다</span>
+    <span id="step-note">${home ? `지금 ${n}명은 보기입니다. ` : ''}−&nbsp;+&nbsp;단추로도 바꿀 수 있습니다</span>
     <button type="button" id="more" aria-label="한 명 늘리기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
   </div>
 </section>
@@ -179,7 +179,7 @@ const yesCount = (n) => boxed.filter((g) => fits(g.box, n)).length;
 pages.push({
   path: '', og: 'index', cls: 'home',
   title: `${NAME} — 손가락을 올린 만큼, 같이 할 수 있는 보드게임`,
-  desc: `모인 사람이 전화기에 손가락을 하나씩 올리면 그 인원을 세어, AI가 추천한 보드게임 ${games.length}개 가운데 상자 인원에 맞는 것만 남깁니다. AI 답변 ${total}편과 한국어판 상자 인원을 맞대어 봤습니다. 출처: GenRank.com`,
+  desc: `모인 사람이 전화기에 손가락을 하나씩 올리면 그 인원을 세어, AI 답변 ${total}편에 나온 보드게임 가운데 한국어판 상자 인원에 맞는 게임을 보여 줍니다. 상자 인원을 확인한 게임은 ${boxed.length}개입니다. 출처: GenRank.com`,
   body: finder(DEFAULT_N, true),
 });
 ogs.push({ name: 'index', big: '손가락을 올린 만큼', line1: '같이 할 수 있는 보드게임만 남깁니다', line2: `AI 답변 ${total}편 × 상자에 적힌 인원`, range: { min: 1, max: 7 }, n: 7 });
@@ -288,7 +288,7 @@ pages.push({
   body: `<h1>AI 답변 ${total}편 중 ${noCount}편은 몇 명이 하는 게임인지 적지 않았습니다</h1>
 <p class="intro">GenRank.com이 ${period} 동안 AI 서비스들에 물은 아이·가족 보드게임 질문 ${data.questions.length}개의 답변 ${total}편을 받아, 인원을 적었는지 세고 한국어판 상자 인원과 맞대어 봤습니다. 아래 숫자는 GenRank.com이 낸 결과가 아니라 이 서비스가 센 값입니다.</p>
 <ul class="facts-list">
-<li><b class="num">${noCount}</b><span>편. “2~4명”, “4인용” 같은 인원 표기가 글 어디에도 없는 답입니다(${total}편의 ${Math.round(noCount / total * 100)}%). 인원 표기가 있는 답은 ${anySaid}편이고, 그 가운데 게임 이름 옆에 붙여 적어 이 서비스가 셀 수 있었던 답은 ${withSaid}편입니다.</span></li>
+<li><b class="num">${noCount}</b><span>편. “2~4명”, “4인용” 같은 인원 표기가 글 어디에도 없는 답입니다(${total}편의 ${Math.round(noCount / total * 100)}%). 인원 표기가 있는 답은 ${anySaid}편이고, 그 가운데 게임 이름 옆에 붙여 적어 이 서비스가 셀 수 있었던 답은 ${withSaid}편입니다. 한 답에 게임을 여럿 적기도 해서, 이 ${withSaid}편에서 나온 인원 문장은 ${allClaims.length}개이고, 그중 상자 인원을 확인한 게임의 문장이 ${onBoxed.length}개입니다.</span></li>
 <li><b class="num">${small.length}</b><span>개. AI 답변에 가장 많이 나온 게임 10개 가운데 상자 인원이 4명까지인 게임입니다(${small.map((g) => esc(g.name)).join(', ')}). 다섯 명이 모이면 이 게임들은 한 판에 못 합니다.</span></li>
 <li><b class="num">${yesCount(7)}</b><span>개. 상자 인원을 확인한 게임 ${boxed.length}개 가운데 일곱 명이 한 판에 할 수 있는 게임입니다. 네 명이면 ${yesCount(4)}개, 다섯 명이면 ${yesCount(5)}개로 줄어듭니다.</span></li>
 <li><b class="num">${wrong.length}</b><span>개. 상자 인원을 확인한 게임에 대해 AI가 적은 인원 문장 ${onBoxed.length}개 가운데 상자와 다른 것입니다. 인원을 적었을 때는 대체로 맞았습니다. 다른 문장은 아래에 전부 실었습니다.</span></li>

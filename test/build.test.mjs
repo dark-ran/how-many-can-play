@@ -34,7 +34,7 @@ test('첫 화면: 세는 판과 결과가 첫 HTML에 있다', { skip }, () => {
   const t = html.find((h) => h.f === 'index.html').t;
   assert.match(t, /id="pad" data-n="4"/);
   assert.match(t, /<b class="num">4<\/b>명이 할 수 있는 게임 <b class="num">\d+<\/b>개/);
-  assert.ok(t.includes(`측정 주 ${+data.weeks[0].slice(5, 7)}월`));
+  assert.ok(t.includes(`측정 기간 ${data.weeks[0].slice(0, 4)}년 ${+data.weeks[0].slice(5, 7)}월`));
 });
 
 test('인원 화면 12개, 사이트맵과 404', { skip }, () => {

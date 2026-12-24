@@ -61,6 +61,7 @@ if (pad) {
     history.replaceState(null, '', `${base}n/${n}/`);
     for (const a of document.querySelectorAll('.ns a')) a.toggleAttribute('aria-current', a.textContent === `${n}명`);
     markOwned();
+    $('step-note').textContent = '−\u00a0+\u00a0단추로도 바꿀 수 있습니다';
     if (!byTouch) live('');
   }
   // 저장분으로 열린 첫 화면이 다른 인원 주소를 대신하고 있으면 주소의 인원으로 맞춘다
@@ -72,24 +73,25 @@ if (pad) {
 
   // ---------- 손가락 세기 ----------
   const fingers = new Map(); // pointerId → 고리
-  let peak = 0, picking = false, settled = false, timer;
+  let peak = 0, picking = false, settled = false, hold = false, timer;
   const limit = navigator.maxTouchPoints || 0;
   const place = (ring, e) => { const r = pad.getBoundingClientRect(); ring.style.left = `${e.clientX - r.left}px`; ring.style.top = `${e.clientY - r.top}px`; };
 
   function pickOne() {
     const rings = [...fingers.values()];
-    if (rings.length < 2) { $('ask').textContent = '두 명 이상 올려야 뽑을 수 있습니다'; return; }
+    picking = false;
+    hold = rings.length > 0; // 뽑기가 끝난 뒤 손을 다 뗄 때까지는 인원을 다시 세지 않는다
+    if (rings.length < 2) { pad.classList.remove('picking'); $('ask').textContent = '두 명 이상 올려야 뽑을 수 있습니다. 다시 하려면 「먼저 할 사람 뽑기」를 누르세요'; return; }
     const chosen = rings[Math.floor(Math.random() * rings.length)];
     for (const r of rings) r.classList.add(r === chosen ? 'first' : 'rest');
     navigator.vibrate?.([30, 60, 120]);
     $('ask').textContent = '흰 동그라미가 된 사람이 먼저 합니다';
-    picking = false;
   }
 
   pad.addEventListener('pointerdown', (e) => {
     if (e.pointerType === 'mouse') { live('마우스로는 손가락을 셀 수 없습니다. 아래 − + 단추로 인원을 바꾸세요.'); return; }
     e.preventDefault();
-    if (fingers.has(e.pointerId)) return;
+    if (fingers.has(e.pointerId) || hold) return;
     if (!fingers.size) { peak = 0; settled = false; pad.querySelectorAll('.ring').forEach((r) => r.remove()); }
     const ring = Object.assign(document.createElement('i'), { className: 'ring' });
     place(ring, e);
@@ -110,6 +112,7 @@ if (pad) {
     const ring = fingers.get(e.pointerId);
     if (!ring) return;
     fingers.delete(e.pointerId);
+    if (!fingers.size) hold = false;
     if (picking) { ring.remove(); return; }
     if (!fingers.size) pad.classList.remove('picking');
     if (!fingers.size && peak && !settled) { clearTimeout(timer); ring.remove(); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; return; } // 스치기만 한 손가락
@@ -126,6 +129,7 @@ if (pad) {
   // ---------- 먼저 할 사람 뽑기 ----------
   $('pick').addEventListener('click', () => {
     picking = true;
+    hold = false;
     peak = 0;
     pad.classList.add('picking');
     pad.querySelectorAll('.ring').forEach((r) => r.remove());

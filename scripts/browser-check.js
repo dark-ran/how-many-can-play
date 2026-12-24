@@ -104,7 +104,20 @@ async (page) => {
   await page.waitForTimeout(2400);
   const picked = await page.evaluate(() => [document.querySelectorAll('.ring.first').length, document.querySelectorAll('.ring.rest').length, document.querySelector('#n').textContent]);
   check(picked[0] === 1 && picked[1] === 2 && picked[2] === '3', '뽑기: ' + picked.join('/'));
+  // 뽑은 뒤 손을 든 채 한 손가락을 더 올려도 인원이 바뀌지 않는다
+  const four = [0, 1, 2, 3].map((i) => ({ x: Math.round(b2.x + 40 + i * 80), y: Math.round(b2.y + 150), id: i }));
+  await touch('touchStart', four);
+  check(await page.textContent('#n') === '3', '뽑기 뒤 손가락을 더 올리자 인원이 바뀜: ' + await page.textContent('#n'));
   await touch('touchEnd', []);
+  // 한 손가락만 올려 뽑지 못한 뒤에는 다시 손가락 세기로 돌아온다
+  await page.click('#pick');
+  await touch('touchStart', four.slice(0, 1));
+  await page.waitForTimeout(2200);
+  await touch('touchEnd', []);
+  await touch('touchStart', four);
+  check(await page.textContent('#n') === '4', '뽑기에 실패한 뒤 손가락 세기가 안 됨: ' + await page.textContent('#n'));
+  await touch('touchEnd', []);
+  await page.click('#less');
 
   // 7. 결과 보내기(공유 창이 없는 브라우저는 복사)
   await page.evaluate(() => { delete Navigator.prototype.share; });

@@ -63,7 +63,7 @@ ${instead.length ? `<span class="warn">이름이 비슷한 ${instead.map((s) => 
 </li>`;
   const aiRow = (g) => `<li data-game="${esc(g.name)}">
 ${link(g, base)}${seats(g.said[0], n, 'said')}
-<span class="facts">AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 함</span>${by(g)}
+<span class="facts">AI 답변 ${g.said[0].n}편이 ${label(g.said[0])}이라고 했습니다</span>${by(g)}
 ${own(g)}</li>`;
   const a = Math.ceil(n / 2), b = n - a;
   const SHOW = 8;
@@ -74,9 +74,9 @@ ${own(g)}</li>`;
 ${yes.length > 1 ? '<button type="button" id="choose">하나 골라 주기</button>' : ''}
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}
-${near.length ? `<section class="grp"><h3>이름이 비슷해 헷갈리기 쉬운 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
+${near.length ? `<section class="grp"><h3>인원을 헷갈리기 쉬운 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
 ${ai.length ? `<section class="grp"><h3>AI가 ${n}명도 된다고 했지만 상자를 확인하지 못한 게임</h3>
-<p class="how">코리아보드게임즈 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원은 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
+<p class="how">코리아보드게임즈 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원과 점선 동그라미는 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
 ${list(ai.map(aiRow))}</section>` : ''}`;
 }
 
