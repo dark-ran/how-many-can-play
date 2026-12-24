@@ -125,7 +125,8 @@ button:active { transform: translateY(1px); }
 h2 { margin: 0 0 0.6rem; font-size: 1.375rem; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; scroll-margin-top: 1rem; }
 .result h2 { font-size: clamp(1.3125rem, 6.4vw, 1.875rem); }
 h2:focus { outline: none; }
-h3 { margin: 2.75rem 0 0.5rem; font-size: 1.1875rem; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
+.grp { margin-top: 2.75rem; }
+h3 { margin: 0 0 0.5rem; font-size: 1.1875rem; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
 .how { margin: 0 0 1rem; max-width: 38rem; font-size: 0.9375rem; line-height: 1.6; color: var(--sub); }
 .none, .halve { margin: 1rem 0 0; max-width: 36rem; font-weight: 600; }
 
@@ -135,14 +136,14 @@ details.more .games { border-top: 0; }
 .name { font-weight: 700; font-size: 1.125rem; line-height: 1.4; padding-block: 0.2rem; }
 .facts, .warn { grid-column: 1 / -1; }
 .facts { font-size: 0.9375rem; line-height: 1.5; }
-.by { grid-column: 1; font-size: 0.875rem; line-height: 1.5; color: var(--sub); }
+.by { grid-column: 1 / -1; font-size: 0.875rem; line-height: 1.5; color: var(--sub); }
 .warn { margin-top: 0.25rem; font-size: 0.9375rem; line-height: 1.5; font-weight: 600; }
 .warn::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin: 0 0.5rem 0.08rem 0.1rem; background: var(--felt); transform: rotate(45deg); }
-.own { grid-column: 2; grid-row: 3; justify-self: end; display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding-left: 0.5rem; font-size: 0.875rem; cursor: pointer; white-space: nowrap; }
+.own { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding-right: 0.75rem; font-size: 0.875rem; cursor: pointer; white-space: nowrap; }
 .own input, .switch input { width: 1.3rem; height: 1.3rem; margin: 0; flex: none; }
 .own.solo { margin-top: 0.75rem; font-size: 1rem; font-weight: 600; padding-left: 0; }
 .owned .name::after { content: "집에 있음"; margin-left: 0.6rem; padding: 0.05rem 0.4rem; font-size: 0.75rem; font-weight: 600; background: var(--felt); color: var(--paper); border-radius: 0.25rem; vertical-align: 0.15em; text-decoration: none; display: inline-block; }
-.only-own .games li:not(.owned), .only-own details.more > summary { display: none; }
+.only-own .games li:not(.owned), .only-own details.more > summary, .only-own .grp:not(:has(li.owned)) { display: none; }
 .only-own details.more > .games { display: block; }
 
 /* 자리 열 개 */

@@ -90,6 +90,7 @@ async (page) => {
   const shown = await page.evaluate(() => [...document.querySelectorAll('#result .games li')].filter((e) => e.getBoundingClientRect().height > 0).map((e) => e.dataset.game));
   check(shown.length === 1 && shown[0] === first, '집에 있는 게임만 보기: ' + shown.join(','));
   check(/1개 가운데 이 인원이 되는 것은 1개/.test(await page.locator('#own-note').innerText()), '집에 있는 게임 수 안내');
+  check(await page.evaluate(() => [...document.querySelectorAll('#result h3')].every((h) => h.getBoundingClientRect().height === 0 || h.parentElement.querySelector('li.owned'))), '집에 있는 게임만 볼 때 빈 구역 제목이 남음');
   await page.goto(BASE + `/game/${encodeURIComponent(first.replace(/[:\s]+/g, '-'))}/`, { waitUntil: 'load' });
   check(await page.locator('.own.solo input').isChecked(), '게임 화면에 집에 있음이 이어지지 않음');
 

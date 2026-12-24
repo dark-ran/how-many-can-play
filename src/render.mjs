@@ -48,7 +48,7 @@ const own = (g) => `<label class="own"><input type="checkbox" data-own="${esc(g.
 const link = (g, base) => `<a class="name" href="${base}game/${encodeURIComponent(g.slug)}/">${esc(g.name)}</a>`;
 const count = (list) => list.reduce((s, c) => s + c.n, 0);
 // AI가 그 게임의 인원을 적은 문장 가운데 상자와 같은 것이 몇 개인지
-const agree = (g) => { const k = count(g.said), same = count(g.said.filter((c) => (c.min == null || c.min === g.box.min) && (c.max == null || c.max === g.box.max))); return k ? ` · 인원을 적은 문장 ${k}개 중 ${same}개가 상자와 같음` : ' · 인원을 적은 문장은 없음'; };
+const agree = (g) => { const k = count(g.said), same = count(g.said.filter((c) => (c.min == null || c.min === g.box.min) && (c.max == null || c.max === g.box.max))); return !k ? ' · 인원을 적은 문장은 없음' : same === k ? ` · 인원을 적은 문장 ${k}개 모두 상자와 같음` : ` · 인원을 적은 문장 ${k}개 중 ${same}개가 상자와 같음`; };
 
 export function result(games, n, base, total) {
   const { yes, near, ai } = split(games, n);
@@ -74,10 +74,10 @@ ${own(g)}</li>`;
 <p class="how">AI 답변 ${total}편에 나온 보드게임 가운데, 발매사가 적은 상자 인원에 ${n}명이 들어가는 것입니다. AI 답변에 많이 나온 순서입니다.</p>
 ${yes.length ? list(yes.map(row)) : `<p class="none">상자 인원에 ${n}명이 들어가는 게임을 찾지 못했습니다.</p>`}
 ${yes.length < 3 && n >= 4 ? `<p class="halve">두 판으로 나눠 앉으면 <a href="${base}n/${a}/">${a}명이 하는 게임</a>${a !== b ? `과 <a href="${base}n/${b}/">${b}명이 하는 게임</a>` : ''}을 할 수 있습니다.</p>` : ''}
-${near.length ? `<h3>이름만 보고 꺼내면 안 되는 게임</h3>\n${list(near.map(nearRow))}` : ''}
-${ai.length ? `<h3>AI가 ${n}명도 된다고 했지만 상자를 확인하지 못한 게임</h3>
+${near.length ? `<section class="grp"><h3>이름만 보고 꺼내면 안 되는 게임</h3>\n${list(near.map(nearRow))}</section>` : ''}
+${ai.length ? `<section class="grp"><h3>AI가 ${n}명도 된다고 했지만 상자를 확인하지 못한 게임</h3>
 <p class="how">발매사 상품 페이지에서 인원을 찾지 못한 게임입니다. 아래 인원은 AI 답변에 적힌 것이니 상자 옆면을 직접 보세요.</p>
-${list(ai.map(aiRow))}` : ''}`;
+${list(ai.map(aiRow))}</section>` : ''}`;
 }
 
 export const title = (n) => `${n}명이 할 수 있는 보드게임`;

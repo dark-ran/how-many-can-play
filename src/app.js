@@ -10,10 +10,8 @@ const live = (msg) => { const el = $('live'); if (el) { el.textContent = msg; el
 const load = () => { try { return new Set(JSON.parse(localStorage.getItem('own') || '[]')); } catch { return new Set(); } };
 let owned = load();
 function markOwned() {
-  for (const box of document.querySelectorAll('[data-own]')) {
-    box.checked = owned.has(box.dataset.own);
-    box.closest('li')?.classList.toggle('owned', box.checked);
-  }
+  for (const box of document.querySelectorAll('[data-own]')) box.checked = owned.has(box.dataset.own);
+  for (const li of document.querySelectorAll('li[data-game]')) li.classList.toggle('owned', owned.has(li.dataset.game)); // 안 되는 게임 줄에도 표시한다
   const only = $('only-own');
   if (!only) return;
   const mine = document.querySelectorAll('#result li.owned').length;
