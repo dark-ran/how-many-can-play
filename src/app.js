@@ -9,14 +9,15 @@ const live = (msg) => { const el = $('live'); if (el) { el.textContent = msg; el
 // ---------- 집에 있는 게임 (이 전화기에만 저장) ----------
 const load = () => { try { return new Set(JSON.parse(localStorage.getItem('own') || '[]')); } catch { return new Set(); } };
 let owned = load();
+const ownHelp = $('own-note')?.textContent;
 function markOwned() {
   for (const box of document.querySelectorAll('[data-own]')) box.checked = owned.has(box.dataset.own);
   for (const li of document.querySelectorAll('li[data-game]')) li.classList.toggle('owned', owned.has(li.dataset.game)); // 안 되는 게임 줄에도 표시한다
   const only = $('only-own');
   if (!only) return;
-  const mine = document.querySelectorAll('#result li.owned').length;
+  const mine = document.querySelectorAll('#result li.y.owned').length; // 상자 인원으로 된다고 확인한 줄만 센다
   $('result').classList.toggle('only-own', only.checked);
-  if (owned.size) $('own-note').textContent = only.checked && !mine ? '집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.' : `집에 있다고 표시한 게임 ${owned.size}개 가운데 이 인원이 되는 것은 ${mine}개입니다.`;
+  $('own-note').textContent = !owned.size ? ownHelp : !mine ? '집에 있다고 표시한 게임 가운데 이 인원이 되는 것이 없습니다.' : `집에 있다고 표시한 게임 ${owned.size}개 가운데 이 인원이 되는 것은 ${mine}개입니다.`;
 }
 document.addEventListener('change', (e) => {
   const name = e.target.dataset?.own;
@@ -37,7 +38,7 @@ document.addEventListener('click', (e) => {
   const li = pool[Math.floor(Math.random() * pool.length)] || from[0];
   for (const x of all) x.classList.toggle('chosen', x === li);
   li.closest('details')?.setAttribute('open', '');
-  e.target.textContent = '다른 걸로 다시 고르기';
+  e.target.textContent = '다른 게임으로 다시 고르기';
   li.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   li.querySelector('a').focus({ preventScroll: true });
 });
@@ -51,6 +52,7 @@ if (pad) {
     if (next === n) return;
     n = next;
     pad.dataset.n = n;
+    pad.classList.add('counted');
     $('n').textContent = n;
     $('tops').textContent = tops(games, n);
     $('result').innerHTML = result(games, n, base, total);
@@ -70,13 +72,13 @@ if (pad) {
 
   // ---------- 손가락 세기 ----------
   const fingers = new Map(); // pointerId → 고리
-  let peak = 0, picking = false, timer;
+  let peak = 0, picking = false, settled = false, timer;
   const limit = navigator.maxTouchPoints || 0;
   const place = (ring, e) => { const r = pad.getBoundingClientRect(); ring.style.left = `${e.clientX - r.left}px`; ring.style.top = `${e.clientY - r.top}px`; };
 
   function pickOne() {
     const rings = [...fingers.values()];
-    if (rings.length < 2) return;
+    if (rings.length < 2) { $('ask').textContent = '두 명 이상 올려야 뽑을 수 있습니다'; return; }
     const chosen = rings[Math.floor(Math.random() * rings.length)];
     for (const r of rings) r.classList.add(r === chosen ? 'first' : 'rest');
     navigator.vibrate?.([30, 60, 120]);
@@ -88,7 +90,7 @@ if (pad) {
     if (e.pointerType === 'mouse') { live('마우스로는 손가락을 셀 수 없습니다. 아래 − + 단추로 인원을 바꾸세요.'); return; }
     e.preventDefault();
     if (fingers.has(e.pointerId)) return;
-    if (!fingers.size) { peak = 0; pad.querySelectorAll('.ring').forEach((r) => r.remove()); }
+    if (!fingers.size) { peak = 0; settled = false; pad.querySelectorAll('.ring').forEach((r) => r.remove()); }
     const ring = Object.assign(document.createElement('i'), { className: 'ring' });
     place(ring, e);
     pad.append(ring);
@@ -99,7 +101,7 @@ if (pad) {
       peak = fingers.size;
       // 한 손가락은 스치기만 해도 닿으므로, 0.4초 넘게 올리고 있을 때만 1명으로 센다
       clearTimeout(timer);
-      if (peak > 1) show(peak, true); else timer = setTimeout(() => fingers.size === 1 && show(1, true), 400);
+      if (peak > 1) { settled = true; show(peak, true); } else timer = setTimeout(() => { if (fingers.size === 1) { settled = true; show(1, true); } }, 400);
       $('ask').textContent = limit && peak >= limit && limit < MAX_N ? `이 전화기는 손가락 ${limit}개까지만 셉니다. 더 있으면 아래 +를 누르세요` : '다 올렸으면 손을 떼세요';
     }
   });
@@ -109,8 +111,9 @@ if (pad) {
     if (!ring) return;
     fingers.delete(e.pointerId);
     if (picking) { ring.remove(); return; }
-    ring.classList.add('left'); // 뗀 자리는 흐리게 남겨 몇 명이 셌는지 보이게 한다
     if (!fingers.size) pad.classList.remove('picking');
+    if (!fingers.size && peak && !settled) { clearTimeout(timer); ring.remove(); $('ask').textContent = '한 사람에 손가락 하나씩, 다 같이 올리세요'; return; } // 스치기만 한 손가락
+    ring.classList.add('left'); // 뗀 자리는 흐리게 남겨 몇 명이 셌는지 보이게 한다
     if (!fingers.size && peak) {
       $('ask').textContent = `${n}명으로 셌습니다. 다시 세려면 다 같이 올리세요`;
       $('h-yes')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });

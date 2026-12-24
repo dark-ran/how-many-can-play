@@ -155,7 +155,7 @@ function finder(n, home) {
   </div>
   <div class="step">
     <button type="button" id="less" aria-label="한 명 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-    <span id="step-note">손가락 대신 눌러서 바꿀 수도 있습니다</span>
+    <span id="step-note">손가락 대신 − +로 바꿀 수도 있습니다</span>
     <button type="button" id="more" aria-label="한 명 늘리기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
   </div>
 </section>
@@ -188,7 +188,7 @@ for (let n = 1; n <= MAX_N; n++) {
   pages.push({
     path: `n/${n}/`, og: `n${n}`,
     title: `${nTitle(n)} ${k}개 — ${NAME}`,
-    desc: `${n}명이 한 판에 할 수 있는 보드게임 ${k}개${top.length ? `: ${top.join(', ')} 등` : ''}. AI 답변 ${total}편에 나온 게임을 한국어판 상자 인원으로 걸렀습니다. 출처: GenRank.com`,
+    desc: `${n}명이 한 판에 할 수 있는 보드게임 ${k}개${top.length ? `: ${top.join(', ')}${k > top.length ? ' 등' : ''}` : ''}. AI 답변 ${total}편에 나온 게임을 한국어판 상자 인원으로 걸렀습니다. 출처: GenRank.com`,
     body: finder(n, false),
   });
   ogs.push({ name: `n${n}`, big: `${n}명이 할 수 있는 보드게임`, line1: `상자 인원에 ${n}명이 들어가는 게임 ${k}개`, line2: top.slice(0, 3).join(' · '), range: { min: n, max: n }, n });
@@ -263,7 +263,7 @@ for (const q of data.questions) {
     title: `“${q.text}”에 AI가 꼽은 보드게임과 인원 — ${NAME}`,
     desc: `“${q.text}” 질문의 AI 답변 ${rows.length}편에 나온 보드게임 ${top.length}개와, 그 가운데 인원을 적은 문장 ${cl.length}개를 상자 인원과 맞대어 봤습니다. 출처: GenRank.com`,
     body: `<h1>“${esc(q.text)}”</h1>
-<p class="intro">이 질문에 AI 서비스들이 한 답변 ${rows.length}편에서, 이 서비스가 이름을 알아본 보드게임은 ${top.length}개이고 인원을 적은 답은 ${rows.filter((a) => a.claims.length).length}편입니다.</p>
+<p class="intro">이 질문에 AI 서비스들이 한 답변 ${rows.length}편에서, 이 서비스가 이름을 알아본 보드게임은 ${top.length}개이고 게임 옆에 인원을 적은 답은 ${rows.filter((a) => a.claims.length).length}편입니다.</p>
 ${src(` · <a href="${GR}/q/${q.slug}">GenRank.com에서 이 질문 보기</a>`)}
 <section class="block" aria-labelledby="h-g">
 <h2 id="h-g">이 질문에 나온 게임</h2>
@@ -307,14 +307,14 @@ ${src()}
 </section>
 <section class="block" aria-labelledby="h-svc">
 <h2 id="h-svc">AI 서비스마다</h2>
-<div class="scroll"><table><thead><tr><th scope="col">AI 서비스</th><th scope="col">답변</th><th scope="col">인원을 적은 답</th><th scope="col">상자와 다른 문장</th></tr></thead>
+<div class="scroll"><table><thead><tr><th scope="col">AI 서비스</th><th scope="col">답변</th><th scope="col">게임 옆에 인원을 적은 답</th><th scope="col">상자와 다른 문장</th></tr></thead>
 <tbody>${svcRows.map((r) => `<tr><th scope="row">${esc(r.s)}</th><td>${r.n}편</td><td>${r.said}편</td><td>${r.off}개</td></tr>`).join('')}
 <tr class="sum"><th scope="row">합계</th><td>${total}편</td><td>${withSaid}편</td><td>${wrong.length}개</td></tr></tbody></table></div>
 ${src()}
 </section>
 <section class="block" aria-labelledby="h-qs">
 <h2 id="h-qs">질문마다</h2>
-<ul class="rows">${data.questions.map((q) => `<li><a href="${url(`q/${q.slug}/`)}">${esc(q.text)}</a><span>답변 ${ok.filter((a) => a.q === q.slug).length}편 · 인원을 적은 답 ${ok.filter((a) => a.q === q.slug && a.claims.length).length}편</span></li>`).join('')}</ul>
+<ul class="rows">${data.questions.map((q) => `<li><a href="${url(`q/${q.slug}/`)}">${esc(q.text)}</a><span>답변 ${ok.filter((a) => a.q === q.slug).length}편 · 게임 옆에 인원을 적은 답 ${ok.filter((a) => a.q === q.slug && a.claims.length).length}편</span></li>`).join('')}</ul>
 </section>
 <section class="block prose" aria-labelledby="h-how">
 <h2 id="h-how">문장을 고르는 규칙</h2>
